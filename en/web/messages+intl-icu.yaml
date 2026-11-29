@@ -2184,11 +2184,15 @@ settings.smtp.flash.test_failed: "Could not send the test email. Check the trans
 settings.smtp.flash.test_sendmail_timeout: "Local sendmail timed out (often blocked outbound TCP/25). Switch to SMTP/SMTPS with a relay, or ensure the MTA can deliver."
 settings.smtp.flash.test_sent: "Test email sent successfully. Check the inbox for the signed-in account."
 settings.smtp.templates.title: Email templates
-settings.smtp.templates.help: Preview placeholder rendering or send a test copy to your admin email (separate from the transport test above).
+settings.smtp.templates.help: "Pick a template, then preview placeholders, send a test to your admin email, or edit the stored copy. Transport test stays in the buttons below."
 settings.smtp.templates.welcome: Welcome
 settings.smtp.templates.password_reset: Password reset
+settings.smtp.templates.registration_confirm: Registration confirm
+settings.smtp.templates.registration_confirm_body_note: "Body uses the built-in confirmation HTML template (only the subject is customizable)."
 settings.smtp.templates.preview: Preview
-settings.smtp.templates.send_test: Send test template
+settings.smtp.templates.send_test: Send test
+settings.smtp.templates.edit: Edit
+settings.smtp.templates.select_label: Template
 settings.smtp.delivery_log: Delivery log
 settings.smtp.delivery_at: When
 settings.smtp.delivery_kind: Kind

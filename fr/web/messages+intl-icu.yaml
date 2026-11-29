@@ -2183,11 +2183,15 @@ settings.smtp.flash.test_failed: "Impossible d’envoyer l’email de test. Vér
 settings.smtp.flash.test_sendmail_timeout: "Sendmail local a expiré (souvent le port TCP/25 sortant est bloqué). Passez en SMTP/SMTPS avec un relais, ou vérifiez que le MTA peut livrer."
 settings.smtp.flash.test_sent: "Email de test envoyé. Vérifiez la boîte de réception du compte connecté."
 settings.smtp.templates.title: Modèles d’e-mail
-settings.smtp.templates.help: Prévisualisez le rendu des placeholders ou envoyez un essai à votre e-mail admin (distinct du test de transport ci-dessus).
+settings.smtp.templates.help: "Choisissez un modèle, puis prévisualisez les placeholders, envoyez un essai à votre e-mail admin, ou modifiez la copie enregistrée. Le test de transport reste dans les boutons ci-dessous."
 settings.smtp.templates.welcome: Bienvenue
 settings.smtp.templates.password_reset: Réinitialisation du mot de passe
+settings.smtp.templates.registration_confirm: Confirmation d’inscription
+settings.smtp.templates.registration_confirm_body_note: "Le corps utilise le modèle HTML intégré (seul l’objet est personnalisable)."
 settings.smtp.templates.preview: Aperçu
-settings.smtp.templates.send_test: Envoyer un modèle de test
+settings.smtp.templates.send_test: Envoyer un essai
+settings.smtp.templates.edit: Modifier
+settings.smtp.templates.select_label: Modèle
 settings.smtp.delivery_log: Journal d’envoi
 settings.smtp.delivery_at: Quand
 settings.smtp.delivery_kind: Type
