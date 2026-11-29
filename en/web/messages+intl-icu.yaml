@@ -2109,10 +2109,12 @@ settings.services.col.actions: Actions
 settings.services.col.enabled: Enabled
 settings.services.col.name: Service
 settings.services.col.state: State
+settings.services.column.jobs: Jobs
+settings.services.column.jobs_help: Oneshot units run by a timer or started manually. Idle between runs is expected.
 settings.services.column.services: Services
-settings.services.column.services_help: Long-running workers, oneshot jobs, and the support daemon. Linked chips jump to the related timer or peer.
+settings.services.column.services_help: Long-running workers and the support daemon. Linked chips jump to the related timer or peer.
 settings.services.column.timers: Timers
-settings.services.column.timers_help: Schedulers that trigger matching oneshot jobs. Use the chips to open the paired service.
+settings.services.column.timers_help: Schedulers that trigger matching oneshot jobs. Use the chips to open the paired job.
 settings.services.enabled.no: No
 settings.services.enabled.yes: Yes
 settings.services.empty_group: No units in this column.

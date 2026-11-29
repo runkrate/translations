@@ -2109,10 +2109,12 @@ settings.services.col.actions: Actions
 settings.services.col.enabled: Activé
 settings.services.col.name: Service
 settings.services.col.state: État
+settings.services.column.jobs: Jobs
+settings.services.column.jobs_help: Unités oneshot lancées par un timer ou à la main. L’état inactif entre deux exécutions est normal.
 settings.services.column.services: Services
-settings.services.column.services_help: Workers persistants, jobs oneshot et démon d’assistance. Les pastilles ouvrent le timer ou le pair lié.
+settings.services.column.services_help: Workers persistants et démon d’assistance. Les pastilles ouvrent le timer ou le pair lié.
 settings.services.column.timers: Timers
-settings.services.column.timers_help: Planificateurs qui déclenchent le job oneshot correspondant. Utilisez les pastilles pour ouvrir le service lié.
+settings.services.column.timers_help: Planificateurs qui déclenchent le job oneshot correspondant. Utilisez les pastilles pour ouvrir le job lié.
 settings.services.enabled.no: Non
 settings.services.enabled.yes: Oui
 settings.services.empty_group: Aucune unité dans cette colonne.
