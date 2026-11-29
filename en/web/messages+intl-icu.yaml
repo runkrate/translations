@@ -499,6 +499,11 @@ playback.view.categorical: Grouped
 playback.view.table: Table
 playback.settings.heading: Automation
 playback.settings.help: "Automate idle pause handling, purge stale transcoder temps, and keep activity history tidy."
+playback.settings.panel.portal: Portal
+playback.settings.panel.capacity: Capacity
+playback.settings.panel.bandwidth: Bandwidth
+playback.settings.panel.data: Data
+playback.settings.panel.access: Access
 playback.settings.open: Settings
 playback.settings.close: Close settings
 playback.settings.load_failed: "Could not load automation settings."
@@ -1144,6 +1149,9 @@ firewall.fail2ban.allowlist_failed: "Could not update allowlist."
 firewall.fail2ban.allowlist_saving: Saving…
 firewall.fail2ban.allowlist_source: Source
 firewall.fail2ban.allowlist_readonly: "Allowlist is read-only on this host (edit jail.local / zen)."
+firewall.fail2ban.open_access_logs: "Sign-in activity"
+firewall.fail2ban.open_access_logs_help: "Review HarmonyUI sign-in events in the Activity timeline before deciding to ban."
+firewall.fail2ban.deep_link_ban_hint: "IP {ip} was copied from the Activity timeline. Choose a jail, then ban — or review the matrix and ledger first."
 vpn.title: VPN Control
 vpn.purpose: "Manage WireGuard system peers, gateway enrollment, and app-scoped routes."
 vpn.error.heading: "VPN status unavailable"
@@ -1642,6 +1650,10 @@ license.validity: Validity
 logs.access.infobox_body: "Search sign-in events stored locally: successful and failed web logins and failed API-key authentication. For raw service log files (sshd, Caddy, apps), use Application Logs instead."
 logs.access.infobox_title: "HarmonyUI access audit log"
 logs.access.purpose: "HarmonyUI sign-in audit trail (web login and API key failures)."
+logs.access.firewall_bridge_help: "Suspicious IPs can be reviewed and banned from Firewall → Fail2ban. Click an IP or Ban to open the ban form prefilled."
+logs.access.open_firewall: "Open Firewall / Fail2ban"
+logs.access.ban_ip: Ban
+logs.access.ban_ip_title: "Open Firewall and prepare a Fail2ban ban for this IP"
 logs.application.infobox_body: "Tail a log file path or a systemd journal unit with live refresh and line filtering. Use this to diagnose runtime errors outside the HarmonyUI audit database."
 logs.application.infobox_title: "Service and application logs"
 logs.application.purpose: "Tail log files or systemd journals for apps and services."
@@ -3586,12 +3598,12 @@ logs.admin_audit.col.ip: IP
 logs.admin_audit.col.context: Context
 logs.admin_audit.empty: No audit events yet.
 logs.timeline.title: Activity timeline
-logs.timeline.purpose: Merged host activity from audit, access, firewall, and notifications.
-logs.timeline.help: Newest events first. Open jumps to the source page for that event.
+logs.timeline.purpose: Merged host activity from audit, sign-ins, firewall, and notifications. Search events and ban suspicious IPs.
+logs.timeline.help: Newest events first by default. Click a column header to sort. Filter by source, search the loaded rows, and Ban opens Firewall with the IP ready.
 logs.timeline.filter: Source
 logs.timeline.source.all: All sources
 logs.timeline.source.audit: Admin audit
-logs.timeline.source.access: Access logs
+logs.timeline.source.access: Sign-in activity
 logs.timeline.source.fail2ban: Firewall ledger
 logs.timeline.source.notifications: Notifications
 logs.timeline.source.mail: Mail delivery
@@ -3601,6 +3613,12 @@ logs.timeline.col.severity: Severity
 logs.timeline.col.summary: Summary
 logs.timeline.col.detail: Detail
 logs.timeline.col.link: Link
+logs.timeline.col.actions: Actions
+logs.timeline.open: Open
+logs.timeline.ban_ip: Ban
+logs.timeline.ban_ip_title: "Open Firewall and prepare a Fail2ban ban for this IP"
+logs.timeline.open_firewall: "Open Firewall / Fail2ban"
+logs.timeline.load_failed: "Failed to load timeline."
 logs.timeline.loading: Loading…
 logs.timeline.empty: No events yet.
 logs.timeline.export_jsonl: "Export JSONL"
@@ -3608,6 +3626,7 @@ logs.timeline.export_csv: "Export CSV"
 command_palette.firewall_ledger: Firewall ledger
 command_palette.firewall_jail_matrix: Fail2ban jail matrix
 command_palette.firewall_allowlist: Fail2ban allowlist
+command_palette.firewall_ban_form: Fail2ban ban form
 command_palette.notifications_history: Notifications history
 command_palette.playback_sessions: Playback · Live sessions
 command_palette.playback_intelligence: Playback · Intelligence

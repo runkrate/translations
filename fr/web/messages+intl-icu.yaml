@@ -499,6 +499,11 @@ playback.view.categorical: Groupé
 playback.view.table: Tableau
 playback.settings.heading: Automatisation
 playback.settings.help: "Automatisez la gestion des pauses, purgez les fichiers de transcodage périmés et conservez l’historique d’activité."
+playback.settings.panel.portal: Portail
+playback.settings.panel.capacity: Capacité
+playback.settings.panel.bandwidth: Bande passante
+playback.settings.panel.data: Données
+playback.settings.panel.access: Accès
 playback.settings.open: Réglages
 playback.settings.close: Fermer les réglages
 playback.settings.load_failed: "Impossible de charger les réglages d’automatisation."
@@ -1144,6 +1149,9 @@ firewall.fail2ban.allowlist_failed: "Impossible de mettre à jour la liste d’e
 firewall.fail2ban.allowlist_saving: Enregistrement…
 firewall.fail2ban.allowlist_source: Source
 firewall.fail2ban.allowlist_readonly: "Liste en lecture seule sur cet hôte (éditer jail.local / zen)."
+firewall.fail2ban.open_access_logs: "Activité de connexion"
+firewall.fail2ban.open_access_logs_help: "Consulter les connexions HarmonyUI dans la chronologie d’activité avant de décider d’un ban."
+firewall.fail2ban.deep_link_ban_hint: "L’IP {ip} a été reprise depuis la chronologie d’activité. Choisissez une jail, puis bannez — ou consultez d’abord la matrice et l’historique."
 vpn.title: Contrôle VPN
 vpn.purpose: "Gérer les peers WireGuard système, l’enrollment gateway et les routes par application."
 vpn.error.heading: "Statut VPN indisponible"
@@ -1642,6 +1650,10 @@ license.validity: Validité
 logs.access.infobox_body: "Recherchez les événements de connexion stockés localement : connexions web réussies ou échouées et échecs d'authentification par clé API. Pour les fichiers logs bruts (sshd, Caddy, apps), utilisez Journaux applicatifs."
 logs.access.infobox_title: "Journal d'audit d'accès HarmonyUI"
 logs.access.purpose: "Journal d'audit des connexions HarmonyUI (web et clés API)."
+logs.access.firewall_bridge_help: "Les IP suspectes peuvent être examinées et bannies depuis Pare-feu → Fail2ban. Cliquez une IP ou Ban pour ouvrir le formulaire prérempli."
+logs.access.open_firewall: "Ouvrir Pare-feu / Fail2ban"
+logs.access.ban_ip: Ban
+logs.access.ban_ip_title: "Ouvrir le pare-feu et préparer un ban Fail2ban pour cette IP"
 logs.application.infobox_body: "Suivez un fichier log ou une unité systemd (journal) avec rafraîchissement live et filtres. Utilisez cette vue pour diagnostiquer des erreurs runtime hors base d'audit HarmonyUI."
 logs.application.infobox_title: "Journaux des services et applications"
 logs.application.purpose: "Suivre les fichiers log ou journaux systemd des apps et services."
@@ -3585,12 +3597,12 @@ logs.admin_audit.col.ip: IP
 logs.admin_audit.col.context: Contexte
 logs.admin_audit.empty: Aucun événement d’audit pour l’instant.
 logs.timeline.title: Chronologie d’activité
-logs.timeline.purpose: Activité hôte fusionnée depuis l’audit, les accès, le pare-feu et les notifications.
-logs.timeline.help: Plus récent en premier. Ouvrir mène à la page source de l’événement.
+logs.timeline.purpose: Activité hôte fusionnée depuis l’audit, les connexions, le pare-feu et les notifications. Recherchez les événements et bannez les IP suspectes.
+logs.timeline.help: Plus récent en premier par défaut. Cliquez un en-tête de colonne pour trier. Filtrez par source, cherchez dans les lignes chargées, et Ban ouvre le pare-feu avec l’IP prête.
 logs.timeline.filter: Source
 logs.timeline.source.all: Toutes les sources
 logs.timeline.source.audit: Audit admin
-logs.timeline.source.access: Journaux d’accès
+logs.timeline.source.access: Activité de connexion
 logs.timeline.source.fail2ban: Journal pare-feu
 logs.timeline.source.notifications: Notifications
 logs.timeline.source.mail: Livraison mail
@@ -3600,6 +3612,12 @@ logs.timeline.col.severity: Sévérité
 logs.timeline.col.summary: Résumé
 logs.timeline.col.detail: Détail
 logs.timeline.col.link: Lien
+logs.timeline.col.actions: Actions
+logs.timeline.open: Ouvrir
+logs.timeline.ban_ip: Ban
+logs.timeline.ban_ip_title: "Ouvrir le pare-feu et préparer un ban Fail2ban pour cette IP"
+logs.timeline.open_firewall: "Ouvrir Pare-feu / Fail2ban"
+logs.timeline.load_failed: "Impossible de charger la chronologie."
 logs.timeline.loading: Chargement…
 logs.timeline.empty: Aucun événement pour l’instant.
 logs.timeline.export_jsonl: "Exporter JSONL"
@@ -3607,6 +3625,7 @@ logs.timeline.export_csv: "Exporter CSV"
 command_palette.firewall_ledger: Journal pare-feu
 command_palette.firewall_jail_matrix: Matrice des jails Fail2ban
 command_palette.firewall_allowlist: Liste d’exclusion Fail2ban
+command_palette.firewall_ban_form: Formulaire de ban Fail2ban
 command_palette.notifications_history: Historique des notifications
 command_palette.playback_sessions: Playback · Sessions live
 command_palette.playback_intelligence: Playback · Intelligence
