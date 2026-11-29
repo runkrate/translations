@@ -2133,6 +2133,7 @@ settings.services.restart_core_confirm: "Restart all essential workers now? The 
 settings.services.state.active: Active
 settings.services.state.failed: Failed
 settings.services.state.inactive: Inactive
+settings.services.state.missing: Not installed
 settings.services.status.action_failed: Service action failed.
 settings.services.status.action_ok: "{action} completed for {id}."
 settings.services.status.load_failed: Could not load background services.

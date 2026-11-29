@@ -2132,6 +2132,7 @@ settings.services.restart_core_confirm: "Redémarrer maintenant tous les workers
 settings.services.state.active: Actif
 settings.services.state.failed: En échec
 settings.services.state.inactive: Inactif
+settings.services.state.missing: Non installé
 settings.services.status.action_failed: L’action sur le service a échoué.
 settings.services.status.action_ok: "{action} terminé pour {id}."
 settings.services.status.load_failed: Impossible de charger les services d’arrière-plan.
