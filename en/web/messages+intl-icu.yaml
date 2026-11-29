@@ -3891,7 +3891,7 @@ api_control.sandbox.auth_read: Instance Read key
 api_control.sandbox.auth_write: Instance Write key
 api_control.sandbox.auth_hint: "Read/Write auth uses the plaintext from the last rotate in this browser tab (sessionStorage). All sandbox calls still use the cloned database."
 api_control.sandbox.send: Send request
-api_control.sandbox.save: Save favorite
+api_control.sandbox.save: Bookmark
 api_control.sandbox.tag: OpenAPI tag
 api_control.sandbox.endpoint: Operation
 api_control.sandbox.endpoint_placeholder: Pick OpenAPI operation…

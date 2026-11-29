@@ -3890,7 +3890,7 @@ api_control.sandbox.auth_read: Clé Lecture instance
 api_control.sandbox.auth_write: Clé Écriture instance
 api_control.sandbox.auth_hint: "Lecture/Écriture utilise le texte en clair de la dernière rotation dans cet onglet (sessionStorage). Tous les appels sandbox utilisent la base clonée."
 api_control.sandbox.send: Envoyer
-api_control.sandbox.save: Sauver le favori
+api_control.sandbox.save: Favori
 api_control.sandbox.tag: Tag OpenAPI
 api_control.sandbox.endpoint: Opération
 api_control.sandbox.endpoint_placeholder: Choisir une opération OpenAPI…
