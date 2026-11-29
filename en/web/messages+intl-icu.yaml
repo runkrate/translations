@@ -1152,6 +1152,14 @@ firewall.fail2ban.allowlist_readonly: "Allowlist is read-only on this host (edit
 firewall.fail2ban.open_access_logs: "Sign-in activity"
 firewall.fail2ban.open_access_logs_help: "Review HarmonyUI sign-in events in the Event log before deciding to ban."
 firewall.fail2ban.deep_link_ban_hint: "IP {ip} was copied from the Event log. Choose a jail, then ban — or review the matrix and ledger first."
+firewall.fail2ban.jail.sshd.label: SSH login
+firewall.fail2ban.jail.sshd.help: Blocks repeated SSH authentication failures.
+firewall.fail2ban.jail.recidive.label: Repeat offenders
+firewall.fail2ban.jail.recidive.help: Re-bans IPs that keep getting banned across other jails.
+firewall.fail2ban.jail.caddy-404.label: HTTP 404 flood
+firewall.fail2ban.jail.caddy-404.help: Blocks IPs that hammer unknown URLs on the reverse proxy.
+firewall.fail2ban.jail.caddy-probe.label: Web probe / scanner
+firewall.fail2ban.jail.caddy-probe.help: "Blocks scanners hitting sensitive paths (.env, admin panels, exploits)."
 vpn.title: VPN Control
 vpn.purpose: "Manage WireGuard system peers, gateway enrollment, and app-scoped routes."
 vpn.error.heading: "VPN status unavailable"

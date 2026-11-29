@@ -1152,6 +1152,14 @@ firewall.fail2ban.allowlist_readonly: "Liste en lecture seule sur cet hôte (éd
 firewall.fail2ban.open_access_logs: "Activité de connexion"
 firewall.fail2ban.open_access_logs_help: "Consulter les connexions HarmonyUI dans le journal des événements avant de décider d’un ban."
 firewall.fail2ban.deep_link_ban_hint: "L’IP {ip} a été reprise depuis le journal des événements. Choisissez une jail, puis bannez — ou consultez d’abord la matrice et l’historique."
+firewall.fail2ban.jail.sshd.label: Connexions SSH
+firewall.fail2ban.jail.sshd.help: Bloque les échecs d’authentification SSH répétés.
+firewall.fail2ban.jail.recidive.label: Récidivistes
+firewall.fail2ban.jail.recidive.help: Re-ban automatiquement les IP déjà bannies dans d’autres jails.
+firewall.fail2ban.jail.caddy-404.label: Flood HTTP 404
+firewall.fail2ban.jail.caddy-404.help: Bloque les IP qui martèlent des URLs inexistantes sur le reverse proxy.
+firewall.fail2ban.jail.caddy-probe.label: Sondes / scanners web
+firewall.fail2ban.jail.caddy-probe.help: "Bloque les scanners qui touchent des chemins sensibles (.env, panels admin, exploits)."
 vpn.title: Contrôle VPN
 vpn.purpose: "Gérer les peers WireGuard système, l’enrollment gateway et les routes par application."
 vpn.error.heading: "Statut VPN indisponible"
