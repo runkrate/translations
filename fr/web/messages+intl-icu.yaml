@@ -2099,6 +2099,8 @@ settings.shell.user_title: "Politique shell — {username}"
 settings.shell.user_warning_not_writable: "/etc/lshell.d/ n’est pas modifiable par l’utilisateur web. Relancez setup ou appliquez le mode root:www-data 2775."
 settings.shell.warning_not_writable: "/etc/lshell.conf n’est pas modifiable par l’utilisateur web. Relancez setup ou appliquez le mode root:www-data 660."
 settings.shell.warning_template_only: "/etc/lshell.conf n’est pas lisible par l’utilisateur web. L’éditeur affiche le modèle d’installation tant que les permissions ne sont pas corrigées."
+settings.services.action.disable: Désactiver
+settings.services.action.enable: Activer
 settings.services.action.reload: Recharger
 settings.services.action.restart: Redémarrer
 settings.services.action.start: Démarrer

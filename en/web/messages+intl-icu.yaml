@@ -2099,6 +2099,8 @@ settings.shell.user_title: "Shell policy — {username}"
 settings.shell.user_warning_not_writable: "/etc/lshell.d/ is not writable by the web user. Re-run setup or set root:www-data mode 2775."
 settings.shell.warning_not_writable: "/etc/lshell.conf is not writable by the web user. Re-run setup or set root:www-data mode 660."
 settings.shell.warning_template_only: "/etc/lshell.conf is not readable by the web user. The editor shows the install template until permissions are fixed."
+settings.services.action.disable: Disable
+settings.services.action.enable: Enable
 settings.services.action.reload: Reload
 settings.services.action.restart: Restart
 settings.services.action.start: Start
