@@ -1140,15 +1140,19 @@ firewall.fail2ban.matrix_status: État
 firewall.fail2ban.matrix_last_ban: Dernier ban
 firewall.fail2ban.matrix_active: Actif
 firewall.fail2ban.matrix_inactive: Inactif
-firewall.fail2ban.allowlist: Liste d’exclusion (ignoreip)
-firewall.fail2ban.allowlist_help: "IP et CIDR que Fail2ban ne bannit jamais (ignoreip). Mise à jour runtime via fail2ban-client ; persistance via jail.local ou zen fail2ban::ignoreip."
+firewall.fail2ban.allowlist: IP de confiance
+firewall.fail2ban.allowlist_help: "Adresses et réseaux que Fail2ban ne bannira jamais (bureau, domicile…). Les changements s’appliquent tout de suite aux jails actives."
 firewall.fail2ban.allowlist_cidrs: Liste IP / CIDR
 firewall.fail2ban.allowlist_save: Enregistrer la liste
-firewall.fail2ban.allowlist_ok: Liste d’exclusion mise à jour.
-firewall.fail2ban.allowlist_failed: "Impossible de mettre à jour la liste d’exclusion."
+firewall.fail2ban.allowlist_ok: Liste mise à jour.
+firewall.fail2ban.allowlist_failed: "Impossible de mettre à jour la liste."
 firewall.fail2ban.allowlist_saving: Enregistrement…
-firewall.fail2ban.allowlist_source: Source
-firewall.fail2ban.allowlist_readonly: "Liste en lecture seule sur cet hôte (éditer jail.local / zen)."
+firewall.fail2ban.allowlist_source: Chargée depuis
+firewall.fail2ban.allowlist_source_config: la config hôte
+firewall.fail2ban.allowlist_source_client: les jails actives
+firewall.fail2ban.allowlist_source_none: aucune encore
+firewall.fail2ban.allowlist_meta_runtime: Prise en compte immédiate ; un redémarrage complet de Fail2ban peut nécessiter une resynchronisation de la config.
+firewall.fail2ban.allowlist_readonly: "Cette liste ne peut pas être modifiée ici sur cet hôte."
 firewall.fail2ban.open_access_logs: "Activité de connexion"
 firewall.fail2ban.open_access_logs_help: "Consulter les connexions HarmonyUI dans le journal des événements avant de décider d’un ban."
 firewall.fail2ban.deep_link_ban_hint: "L’IP {ip} a été reprise depuis le journal des événements. Choisissez une jail, puis bannez — ou consultez d’abord la matrice et l’historique."

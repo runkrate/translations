@@ -1140,15 +1140,19 @@ firewall.fail2ban.matrix_status: Status
 firewall.fail2ban.matrix_last_ban: Last ban
 firewall.fail2ban.matrix_active: Active
 firewall.fail2ban.matrix_inactive: Inactive
-firewall.fail2ban.allowlist: Ignoreip allowlist
-firewall.fail2ban.allowlist_help: "IPs and CIDRs that Fail2ban never bans (ignoreip). Runtime update via fail2ban-client; persist with jail.local or zen fail2ban::ignoreip."
+firewall.fail2ban.allowlist: Trusted IPs
+firewall.fail2ban.allowlist_help: "Addresses and networks that Fail2ban will never ban (for example your office or home). Changes apply immediately to active jails."
 firewall.fail2ban.allowlist_cidrs: IP / CIDR list
 firewall.fail2ban.allowlist_save: Save allowlist
 firewall.fail2ban.allowlist_ok: Allowlist updated.
 firewall.fail2ban.allowlist_failed: "Could not update allowlist."
 firewall.fail2ban.allowlist_saving: Saving…
-firewall.fail2ban.allowlist_source: Source
-firewall.fail2ban.allowlist_readonly: "Allowlist is read-only on this host (edit jail.local / zen)."
+firewall.fail2ban.allowlist_source: Loaded from
+firewall.fail2ban.allowlist_source_config: host config
+firewall.fail2ban.allowlist_source_client: live jails
+firewall.fail2ban.allowlist_source_none: none yet
+firewall.fail2ban.allowlist_meta_runtime: Applies right away; may need a package or config sync to survive a full Fail2ban restart.
+firewall.fail2ban.allowlist_readonly: "This allowlist cannot be edited here on this host."
 firewall.fail2ban.open_access_logs: "Sign-in activity"
 firewall.fail2ban.open_access_logs_help: "Review HarmonyUI sign-in events in the Event log before deciding to ban."
 firewall.fail2ban.deep_link_ban_hint: "IP {ip} was copied from the Event log. Choose a jail, then ban — or review the matrix and ledger first."
