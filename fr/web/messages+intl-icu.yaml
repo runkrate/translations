@@ -1150,8 +1150,8 @@ firewall.fail2ban.allowlist_saving: Enregistrement…
 firewall.fail2ban.allowlist_source: Source
 firewall.fail2ban.allowlist_readonly: "Liste en lecture seule sur cet hôte (éditer jail.local / zen)."
 firewall.fail2ban.open_access_logs: "Activité de connexion"
-firewall.fail2ban.open_access_logs_help: "Consulter les connexions HarmonyUI dans la chronologie d’activité avant de décider d’un ban."
-firewall.fail2ban.deep_link_ban_hint: "L’IP {ip} a été reprise depuis la chronologie d’activité. Choisissez une jail, puis bannez — ou consultez d’abord la matrice et l’historique."
+firewall.fail2ban.open_access_logs_help: "Consulter les connexions HarmonyUI dans le journal des événements avant de décider d’un ban."
+firewall.fail2ban.deep_link_ban_hint: "L’IP {ip} a été reprise depuis le journal des événements. Choisissez une jail, puis bannez — ou consultez d’abord la matrice et l’historique."
 vpn.title: Contrôle VPN
 vpn.purpose: "Gérer les peers WireGuard système, l’enrollment gateway et les routes par application."
 vpn.error.heading: "Statut VPN indisponible"
@@ -1994,10 +1994,12 @@ settings.install_path: "Chemin d'installation"
 settings.logo: Logo
 settings.logs.absolute_path_hint: "Indiquez un chemin absolu sur ce serveur (ex. /var/log/nginx/error.log). La lecture passe par le CLI zen (mêmes droits NOPASSWD que les installs d’apps) ; seuls les chemins .log et .log.N sont acceptés."
 settings.logs.empty_access_logs: "Aucun événement d'accès/audit n'est encore stocké dans la base KRATE."
-settings.logs.journal_hint: "Utilise zen service log (journalctl) pour cette unité — mêmes règles NOPASSWD zen que l’App Store. L’auto-refresh répète l’instantané. Le niveau de log dans Options filtre toujours les lignes côté navigateur."
+settings.logs.journal_hint: "Impossible de lire le journal de cette unité systemd. Vérifiez le nom de l’unité et que le service a produit des logs récents."
 settings.logs.journal_unit_toggle: "Unité systemd (journalctl)"
 settings.logs.placeholder_file: /var/log/nginx/error.log
 settings.logs.placeholder_journal: "radarr@trevor ou radarr@trevor.service"
+settings.logs.empty_hint: "Choisissez une application installée ou saisissez une unité / un chemin, puis chargez les logs."
+settings.logs.inspector: "Inspecteur de logs"
 settings.logs.type.app.manage.add: "Demande d'installation d'app"
 settings.logs.type.app.manage.remove: "Demande de suppression d'app"
 settings.logs.type.auth.api.failure: "Échec d'auth API key"
@@ -3605,8 +3607,8 @@ logs.admin_audit.col.actor: Acteur
 logs.admin_audit.col.ip: IP
 logs.admin_audit.col.context: Contexte
 logs.admin_audit.empty: Aucun événement d’audit pour l’instant.
-logs.timeline.title: Chronologie d’activité
-logs.timeline.purpose: Activité hôte fusionnée depuis l’audit, les connexions, le pare-feu et les notifications. Recherchez les événements et bannez les IP suspectes.
+logs.timeline.title: Journal des événements
+logs.timeline.purpose: Événements hôte fusionnés depuis les actions admin, les connexions, le pare-feu, les notifications et le mail. Recherchez les événements et bannez les IP suspectes.
 logs.timeline.help: Plus récent en premier par défaut. Cliquez un en-tête de colonne pour trier. Filtrez par source, cherchez dans les lignes chargées, et Ban ouvre le pare-feu avec l’IP prête.
 logs.timeline.filter: Source
 logs.timeline.source.all: Toutes les sources
@@ -3626,7 +3628,7 @@ logs.timeline.open: Ouvrir
 logs.timeline.ban_ip: Ban
 logs.timeline.ban_ip_title: "Ouvrir le pare-feu et préparer un ban Fail2ban pour cette IP"
 logs.timeline.open_firewall: "Ouvrir Pare-feu / Fail2ban"
-logs.timeline.load_failed: "Impossible de charger la chronologie."
+logs.timeline.load_failed: "Impossible de charger le journal des événements."
 logs.timeline.loading: Chargement…
 logs.timeline.empty: Aucun événement pour l’instant.
 logs.timeline.export_jsonl: "Exporter JSONL"
@@ -3899,7 +3901,7 @@ settings.logs.live_stream_stop: Arrêter le flux
 settings.logs.export: Exporter
 settings.logs.purge: Purger le fichier
 settings.logs.purge_confirm: Tronquer ce fichier journal ? Action irréversible.
-settings.logs.timeline: Chronologie
+settings.logs.timeline: Journal des événements
 settings.logs.timeline_all: Toutes les sources
 settings.logs.timeline_audit: Audit admin
 settings.logs.timeline_app: Journal app
@@ -3915,9 +3917,9 @@ troubleshooting.health_hub.title: "Hub santé hôte"
 troubleshooting.health_hub.help: "Une seule histoire : score → facteurs → chronologie → zip diagnostics, sans quitter le dépannage."
 troubleshooting.health_hub.loading: Chargement…
 troubleshooting.health_hub.factors: "Facteurs du score"
-troubleshooting.health_hub.open_timeline: "Ouvrir la chronologie"
+troubleshooting.health_hub.open_timeline: "Ouvrir le journal des événements"
 troubleshooting.health_hub.download_diagnostics: "Télécharger les diagnostics"
-troubleshooting.health_hub.factor_timeline: Chronologie
+troubleshooting.health_hub.factor_timeline: Journal des événements
 troubleshooting.health_hub.diagnostics_guided: "Les sections zip suggérées correspondent aux facteurs qui tirent le score vers le bas."
 command_palette.why_score_low: "Pourquoi mon score est bas ?"
 command_palette.playback_control_center: "Playback · Control Center"

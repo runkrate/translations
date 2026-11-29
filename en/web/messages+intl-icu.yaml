@@ -1150,8 +1150,8 @@ firewall.fail2ban.allowlist_saving: Saving…
 firewall.fail2ban.allowlist_source: Source
 firewall.fail2ban.allowlist_readonly: "Allowlist is read-only on this host (edit jail.local / zen)."
 firewall.fail2ban.open_access_logs: "Sign-in activity"
-firewall.fail2ban.open_access_logs_help: "Review HarmonyUI sign-in events in the Activity timeline before deciding to ban."
-firewall.fail2ban.deep_link_ban_hint: "IP {ip} was copied from the Activity timeline. Choose a jail, then ban — or review the matrix and ledger first."
+firewall.fail2ban.open_access_logs_help: "Review HarmonyUI sign-in events in the Event log before deciding to ban."
+firewall.fail2ban.deep_link_ban_hint: "IP {ip} was copied from the Event log. Choose a jail, then ban — or review the matrix and ledger first."
 vpn.title: VPN Control
 vpn.purpose: "Manage WireGuard system peers, gateway enrollment, and app-scoped routes."
 vpn.error.heading: "VPN status unavailable"
@@ -1994,10 +1994,12 @@ settings.install_path: "Install Path"
 settings.logo: Logo
 settings.logs.absolute_path_hint: "Use an absolute path on this server (e.g. /var/log/nginx/error.log). File reads run via the zen CLI (same NOPASSWD as app installs); only .log and .log.N paths are accepted."
 settings.logs.empty_access_logs: "No access/audit events are stored yet in the Krate database."
-settings.logs.journal_hint: "Uses zen service log (journalctl) for this unit — same NOPASSWD zen rules as the App Store. Auto-refresh repeats the snapshot. Log level in Options still filters lines in the browser."
+settings.logs.journal_hint: "Could not read the journal for this systemd unit. Check that the unit name is correct and the service has recent log output."
 settings.logs.journal_unit_toggle: "Systemd unit (journalctl)"
 settings.logs.placeholder_file: /var/log/nginx/error.log
 settings.logs.placeholder_journal: "radarr@trevor or radarr@trevor.service"
+settings.logs.empty_hint: "Select an installed application or enter a unit / file path, then fetch logs."
+settings.logs.inspector: "Log inspector"
 settings.logs.type.app.manage.add: "App install requested"
 settings.logs.type.app.manage.remove: "App removal requested"
 settings.logs.type.auth.api.failure: "API key auth failure"
@@ -3606,8 +3608,8 @@ logs.admin_audit.col.actor: Actor
 logs.admin_audit.col.ip: IP
 logs.admin_audit.col.context: Context
 logs.admin_audit.empty: No audit events yet.
-logs.timeline.title: Activity timeline
-logs.timeline.purpose: Merged host activity from audit, sign-ins, firewall, and notifications. Search events and ban suspicious IPs.
+logs.timeline.title: Event log
+logs.timeline.purpose: Merged host events from admin actions, sign-ins, firewall, notifications, and mail. Search events and ban suspicious IPs.
 logs.timeline.help: Newest events first by default. Click a column header to sort. Filter by source, search the loaded rows, and Ban opens Firewall with the IP ready.
 logs.timeline.filter: Source
 logs.timeline.source.all: All sources
@@ -3627,7 +3629,7 @@ logs.timeline.open: Open
 logs.timeline.ban_ip: Ban
 logs.timeline.ban_ip_title: "Open Firewall and prepare a Fail2ban ban for this IP"
 logs.timeline.open_firewall: "Open Firewall / Fail2ban"
-logs.timeline.load_failed: "Failed to load timeline."
+logs.timeline.load_failed: "Failed to load the event log."
 logs.timeline.loading: Loading…
 logs.timeline.empty: No events yet.
 logs.timeline.export_jsonl: "Export JSONL"
@@ -3900,7 +3902,7 @@ settings.logs.live_stream_stop: Stop stream
 settings.logs.export: Export
 settings.logs.purge: Purge file
 settings.logs.purge_confirm: Truncate this log file? This cannot be undone.
-settings.logs.timeline: Timeline
+settings.logs.timeline: Event log
 settings.logs.timeline_all: All sources
 settings.logs.timeline_audit: Admin audit
 settings.logs.timeline_app: App log
@@ -3916,9 +3918,9 @@ troubleshooting.health_hub.title: "Host health hub"
 troubleshooting.health_hub.help: "One story from score to factors to timeline to a diagnostics zip — without leaving Troubleshooting."
 troubleshooting.health_hub.loading: Loading…
 troubleshooting.health_hub.factors: "Score factors"
-troubleshooting.health_hub.open_timeline: "Open timeline"
+troubleshooting.health_hub.open_timeline: "Open event log"
 troubleshooting.health_hub.download_diagnostics: "Download diagnostics"
-troubleshooting.health_hub.factor_timeline: Timeline
+troubleshooting.health_hub.factor_timeline: Event log
 troubleshooting.health_hub.diagnostics_guided: "Suggested zip sections match the factors dragging the score down."
 command_palette.why_score_low: "Why is my score low?"
 command_palette.playback_control_center: "Playback · Control Center"
