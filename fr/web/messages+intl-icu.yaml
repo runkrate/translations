@@ -1160,6 +1160,10 @@ firewall.fail2ban.jail.caddy-404.label: Flood HTTP 404
 firewall.fail2ban.jail.caddy-404.help: Bloque les IP qui martèlent des URLs inexistantes sur le reverse proxy.
 firewall.fail2ban.jail.caddy-probe.label: Sondes / scanners web
 firewall.fail2ban.jail.caddy-probe.help: "Bloque les scanners qui touchent des chemins sensibles (.env, panels admin, exploits)."
+firewall.fail2ban.copy_path_hint: Cliquer pour copier le chemin du filtre
+firewall.fail2ban.copy_name_hint: Cliquer pour copier le nom de la jail
+firewall.fail2ban.copy_path_ok: "Copié {path}"
+firewall.fail2ban.copy_path_failed: Impossible de copier le chemin.
 vpn.title: Contrôle VPN
 vpn.purpose: "Gérer les peers WireGuard système, l’enrollment gateway et les routes par application."
 vpn.error.heading: "Statut VPN indisponible"
