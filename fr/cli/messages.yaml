@@ -519,6 +519,7 @@ errors.prompt.invalid_raid_level: Niveau RAID invalide.
 errors.prompt.no_selection_made: Aucune sélection effectuée.
 errors.prompt.no_valid_selections: Aucune sélection valide.
 errors.prompt.invalid_password_format: Le mot de passe doit contenir au moins 6 caractères sans symboles spéciaux.
+errors.prompt.invalid_secret_format: La valeur ne peut pas être vide.
 errors.prompt.invalid_username_format: Le nom d'utilisateur doit contenir au moins 3 caractères sans symboles spéciaux.
 errors.prompt.invalid_database_format: Le nom de base doit contenir au moins 3 caractères sans symboles spéciaux.
 errors.prompt.invalid_email_format: Adresse e-mail invalide.
