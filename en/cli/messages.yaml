@@ -1603,8 +1603,15 @@ errors.service.start_timeout: Service did not become active after start.
 errors.service.stop_failed: Failed to stop service.
 errors.service.stop_timeout: Service did not stop within the expected time.
 messages.dependency.apt_platform_grouped_header: Installing platform packages by phase.
-messages.dependency.apt_platform_phase_start: "Installing phase {arg0}…"
-messages.dependency.apt_platform_phase_done: "Phase {arg0} completed in {arg1} ms"
+messages.dependency.apt_platform_phase_start: "Installing {arg0}…"
+messages.dependency.apt_platform_phase_done: "{arg0} completed in {arg1} ms"
+messages.dependency.apt_phase.group.core: core system packages
+messages.dependency.apt_phase.group.services: system services
+messages.dependency.apt_phase.group.python: Python runtime
+messages.dependency.apt_phase.group.dev: build tools
+messages.dependency.apt_phase.group.php: PHP runtime
+messages.dependency.apt_phase.section.packages: distribution packages
+messages.dependency.apt_phase.section.overlay: platform overlay packages
 messages.service.manage_started: "{arg0} service {arg1}"
 success.service.started: "{arg0} service started"
 success.service.stopped: "{arg0} service stopped"
