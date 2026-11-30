@@ -1285,7 +1285,7 @@ errors.setup.caddy_hash_password_failed: Failed to hash Caddy user password.
 errors.setup.dashboard_install_failed: "HarmonyUI install failed (exit {arg0}): {arg1}"
 errors.setup.dashboard_install_failed_no_detail: "HarmonyUI install failed (exit {arg0})."
 errors.dashboard.command_failed: "{arg0} failed (exit {arg1}): {arg2}"
-errors.dashboard.cli_missing: "Required CLI not found on PATH (with PNPM_HOME): {arg0} — run zenfw workspace::node::upgrade_version for node"
+errors.dashboard.cli_missing: "Outil requis introuvable dans le PATH : {arg0}"
 errors.dashboard.chown_failed: "Failed to chown HarmonyUI tree at {arg0}"
 errors.dashboard.harmony_path_not_found: "HarmonyUI path not found: {arg0}"
 errors.dashboard.runtime_dir_create_failed: "Failed to create dashboard runtime dir {arg0}: {arg1}"
