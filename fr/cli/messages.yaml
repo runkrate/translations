@@ -1605,6 +1605,8 @@ errors.service.stop_timeout: Service did not stop within the expected time.
 messages.dependency.apt_platform_grouped_header: Installation des paquets plateforme par phase.
 messages.dependency.apt_platform_phase_start: "Installation — {arg0}…"
 messages.dependency.apt_platform_phase_done: "{arg0} terminé en {arg1} ms"
+messages.dependency.apt_platform_phase_failed: "{arg0} a échoué après {arg1} ms"
+errors.dependency.install_failed_detail: "{arg0}"
 messages.dependency.apt_phase.group.core: paquets système de base
 messages.dependency.apt_phase.group.services: services système
 messages.dependency.apt_phase.group.python: runtime Python
