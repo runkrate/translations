@@ -1058,7 +1058,7 @@ messages.prompt.show_input_error: Invalid input. Please try again.
 messages.prompt.show_reboot_prompt: System reboot required. Reboot now?
 messages.provider.configure_ovh_started: OVH configuration started
 messages.provider.configure_started: Provider configuration started
-messages.provider.detect_started: "Starting provider detection"
+messages.provider.detect_started: "Détection de l'hébergeur…"
 messages.system.check_dotdot_path: Path starting with ".." detected
 messages.system.check_path_traversal: Path traversal attempt detected
 messages.system.create_user_salt: User salt.
@@ -1078,7 +1078,7 @@ messages.setup.configure_raid_storage: Setting Up Raid
 messages.setup.configure_sendmail: Configuring Sendmail
 messages.setup.detect_hosting_provider: Detecting Provider
 messages.setup.detect_ip_address: Ip Detected
-messages.setup.detect_provider: Provider Detected
+messages.setup.detect_provider: "Hébergeur détecté : {arg0}."
 messages.setup.download_files: Downloading
 messages.setup.fetch_package_sources: Fetching Sources
 messages.setup.generate_metapackage: Generating Metapackage
@@ -1508,7 +1508,7 @@ messages.setup.phase_configure_journald: Configuring systemd-journald.
 messages.setup.phase_configure_php: Configuring PHP.
 messages.setup.php_alternatives_skipped: Could not switch default PHP via update-alternatives (single version or group not registered).
 messages.setup.phase_configure_sendmail: Configuring sendmail.
-messages.setup.phase_detect_provider: Detecting hosting provider.
+messages.setup.phase_detect_provider: Détection de l'hébergeur…
 messages.setup.phase_generate_proxy: Generating reverse proxy configuration.
 messages.setup.phase_generate_system_config: Generating system configuration.
 messages.setup.phase_init_environment: Initializing install environment.
@@ -1519,7 +1519,7 @@ messages.setup.phase_kernel_lpe_mitigations: Applying kernel LPE mitigations.
 messages.setup.phase_secure_ssh: Securing SSH and FTP.
 messages.setup.phase_setup_igpu: Setting up Intel GPU.
 messages.setup.postinstall_user_nonfatal: "Post-install user step failed (non-fatal): {arg0}"
-messages.setup.provider_unknown: Hosting provider could not be determined; using generic profile.
+messages.setup.provider_unknown: Hébergeur non identifié ; profil générique utilisé.
 messages.setup.proxy_user_seed_nonfatal: "Proxy user seed failed (non-fatal): {arg0}"
 messages.setup.raid_builtin_declined: Built-in RAID defaults declined.
 messages.setup.raid_builtin_skipped_unattended: "RAID ignoré : set_raid est actif mais le détail du volume manque (mode --yes)"
