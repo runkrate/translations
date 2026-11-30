@@ -2301,11 +2301,11 @@ system.update.changelog_view_next: "View update changelog ({version})"
 system.update.changelog_when_available: "Check for updates to see the changelog when a new version is available."
 system.update.channel: Channel
 system.update.channel_heading: Update channel
-system.update.channel_help: "Choose stable (main) or beta releases. Beta may require a matching license."
+system.update.channel_help: "Choose stable (main) or beta releases. The beta channel is limited to Beta and Dev licenses; other licenses stay on main (automatic fallback)."
 system.update.channel_main: Main (stable)
 system.update.channel_main_note: "Main tracks stable releases recommended for production hosts."
 system.update.channel_beta: Beta
-system.update.channel_beta_note: "Beta receives earlier builds; expect faster change and occasional rough edges."
+system.update.channel_beta_note: "Earlier builds. Beta and Dev licenses only; Free/Pro fall back to Main."
 system.update.channel_save: Save channel
 system.update.channel_saving: Saving channel…
 system.update.channel_saved: Update channel saved.
