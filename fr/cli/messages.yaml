@@ -507,15 +507,45 @@ errors.permission.harden_acl_failed: "Échec de l’application des ACL POSIX su
 errors.permission.harden_no_roots: "Aucun arbre /home|/opt trouvé pour l’utilisateur {arg0}"
 errors.permission.validation_directory_format: Format de répertoire invalide.
 errors.permission.validation_file_format: Format de fichier invalide.
-errors.prompt.choose_requires_arguments: Choose requires Arguments.
-errors.prompt.validation_choice: Invalid Choice.
-errors.prompt.validation_default_option: Default Must Be Option.
-errors.prompt.validation_default_yn: Default Must Be Yn.
-errors.prompt.validation_multi_select_args: Multi Select requires Arguments.
-errors.prompt.validation_raid_argument: Raid requires Argument.
-errors.prompt.validation_raid_level: Invalid Raid Level.
-errors.prompt.validation_selection: No Selection Made.
-errors.prompt.validation_selections: No Valid Selections.
+errors.prompt.choose_requires_arguments: Des arguments sont requis pour ce choix.
+errors.prompt.empty_input: Veuillez saisir une valeur.
+errors.prompt.insufficient_arguments: Pas assez d'arguments pour cette invite.
+errors.prompt.too_many_arguments: Trop d'arguments pour cette invite.
+errors.prompt.invalid_default_value: Valeur par défaut invalide.
+errors.prompt.invalid_default_option: La valeur par défaut doit être une des options listées.
+errors.prompt.invalid_option_selection: Sélection d'option invalide.
+errors.prompt.invalid_yes_no_input: Répondez par oui ou non.
+errors.prompt.invalid_raid_level: Niveau RAID invalide.
+errors.prompt.no_selection_made: Aucune sélection effectuée.
+errors.prompt.no_valid_selections: Aucune sélection valide.
+errors.prompt.invalid_password_format: Le mot de passe doit contenir au moins 6 caractères sans symboles spéciaux.
+errors.prompt.invalid_username_format: Le nom d'utilisateur doit contenir au moins 3 caractères sans symboles spéciaux.
+errors.prompt.invalid_database_format: Le nom de base doit contenir au moins 3 caractères sans symboles spéciaux.
+errors.prompt.invalid_email_format: Adresse e-mail invalide.
+errors.prompt.invalid_hostname_format: Nom d'hôte invalide.
+errors.prompt.invalid_domain_format: Nom de domaine invalide.
+errors.prompt.invalid_fqdn_format: Nom de domaine pleinement qualifié invalide.
+errors.prompt.invalid_url_format: URL invalide.
+errors.prompt.invalid_ip_format: Adresse IP invalide.
+errors.prompt.invalid_ipv4_format: Adresse IPv4 invalide.
+errors.prompt.invalid_ipv6_format: Adresse IPv6 invalide.
+errors.prompt.invalid_port_format: Numéro de port invalide.
+errors.prompt.invalid_port_range_format: Plage de ports invalide.
+errors.prompt.invalid_mac_format: Adresse MAC invalide.
+errors.prompt.invalid_numeric_format: Nombre invalide.
+errors.prompt.invalid_github_format: Référence GitHub invalide.
+errors.prompt.invalid_docs_format: Référence de documentation invalide.
+errors.prompt.invalid_group_format: Nom de groupe invalide.
+errors.prompt.invalid_quota_format: Quota invalide (ex. 500MB, 10GB, 1TB).
+errors.prompt.invalid_version_format: Format de version invalide.
+errors.prompt.validation_choice: Choix invalide.
+errors.prompt.validation_default_option: La valeur par défaut doit être une option.
+errors.prompt.validation_default_yn: La valeur par défaut doit être Y ou N.
+errors.prompt.validation_multi_select_args: La sélection multiple nécessite des arguments.
+errors.prompt.validation_raid_argument: RAID nécessite un argument.
+errors.prompt.validation_raid_level: Niveau RAID invalide.
+errors.prompt.validation_selection: Aucune sélection effectuée.
+errors.prompt.validation_selections: Aucune sélection valide.
 errors.provider.detect_failed: "Unable to detect cloud provider"
 errors.provider.install_kernel: "Failed to install official kernel"
 errors.proxy.check_caddy_installation: caddy is not installed.

@@ -508,6 +508,36 @@ errors.permission.harden_no_roots: "No /home|/opt trees found for user {arg0}"
 errors.permission.validation_directory_format: Invalid Dir Format.
 errors.permission.validation_file_format: Invalid File Format.
 errors.prompt.choose_requires_arguments: Choose requires Arguments.
+errors.prompt.empty_input: Please enter a value.
+errors.prompt.insufficient_arguments: Not enough arguments for this prompt.
+errors.prompt.too_many_arguments: Too many arguments for this prompt.
+errors.prompt.invalid_default_value: Invalid default value.
+errors.prompt.invalid_default_option: Default must be one of the listed options.
+errors.prompt.invalid_option_selection: Invalid option selection.
+errors.prompt.invalid_yes_no_input: Please answer yes or no.
+errors.prompt.invalid_raid_level: Invalid RAID level.
+errors.prompt.no_selection_made: No selection made.
+errors.prompt.no_valid_selections: No valid selections.
+errors.prompt.invalid_password_format: Password must be at least 6 characters and must not contain special symbols.
+errors.prompt.invalid_username_format: Username must be at least 3 characters and must not contain special symbols.
+errors.prompt.invalid_database_format: Database name must be at least 3 characters and must not contain special symbols.
+errors.prompt.invalid_email_format: Invalid email address.
+errors.prompt.invalid_hostname_format: Invalid hostname.
+errors.prompt.invalid_domain_format: Invalid domain name.
+errors.prompt.invalid_fqdn_format: Invalid fully qualified domain name.
+errors.prompt.invalid_url_format: Invalid URL.
+errors.prompt.invalid_ip_format: Invalid IP address.
+errors.prompt.invalid_ipv4_format: Invalid IPv4 address.
+errors.prompt.invalid_ipv6_format: Invalid IPv6 address.
+errors.prompt.invalid_port_format: Invalid port number.
+errors.prompt.invalid_port_range_format: Invalid port range.
+errors.prompt.invalid_mac_format: Invalid MAC address.
+errors.prompt.invalid_numeric_format: Invalid number.
+errors.prompt.invalid_github_format: Invalid GitHub reference.
+errors.prompt.invalid_docs_format: Invalid documentation reference.
+errors.prompt.invalid_group_format: Invalid group name.
+errors.prompt.invalid_quota_format: Invalid quota (use e.g. 500MB, 10GB, 1TB).
+errors.prompt.invalid_version_format: Invalid version format.
 errors.prompt.validation_choice: Invalid Choice.
 errors.prompt.validation_default_option: Default Must Be Option.
 errors.prompt.validation_default_yn: Default Must Be Yn.
