@@ -1437,6 +1437,7 @@ messages.setup.finalizing: Finalizing setup.
 messages.setup.harmonyui_app_env_prod: Setting HarmonyUI APP_ENV to production.
 messages.setup.harmonyui_cache_clear: Clearing HarmonyUI cache.
 messages.setup.harmonyui_cache_clear_prod: Clearing HarmonyUI cache for production.
+messages.setup.harmonyui_composer_no_dev: Suppression des paquets Composer de développement HarmonyUI.
 messages.setup.harmonyui_db_settings: Applying HarmonyUI database settings.
 messages.setup.harmonyui_first_user: Creating first HarmonyUI user.
 messages.setup.harmonyui_fixtures: Loading HarmonyUI fixtures.
