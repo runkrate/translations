@@ -323,6 +323,8 @@ errors.dependency.find_sources: No sources found in configuration.
 errors.dependency.failed_packages: "Échec : {arg0}"
 errors.dependency.handle_failed_packages: "', Failed: {arg1}'"
 errors.dependency.install_failed: "Failed to install APT dependencies."
+errors.dependency.external_install_failed: "Échec de l'installation de la dépendance externe '{arg0}' : {arg1}"
+errors.dependency.external_install_exception: "Erreur lors de l'installation de la dépendance externe '{arg0}' : {arg1}"
 errors.dependency.not_found: "No APT dependencies defined for {arg0}."
 errors.dependency.install_package: Installation failed
 errors.dependency.remove_resource: Failed to remove dependencies.
@@ -1117,6 +1119,7 @@ success.dependency.configure_sendmail: Sendmail configured.
 success.dependency.extract_deb_package: "{arg0} unpacked."
 success.dependency.generate_metapackage: Metapackage generated.
 success.dependency.install_external_dependencies: External dependencies installed successfully
+success.dependency.install_external_dependencies_for: "Dépendances externes installées avec succès pour {arg0}"
 success.dependency.install_metapackage: Metapackage installed.
 success.dependency.inline_install: "{arg0} paquet(s) installé(s) sur {arg1}."
 success.dependency.remove_dependencies: Dependencies removed successfully
