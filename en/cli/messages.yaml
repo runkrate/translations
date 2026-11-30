@@ -1420,6 +1420,7 @@ messages.setup.locale_region_persist_failed: "Failed to persist locale.region={a
 messages.setup.caddy_jwt_fallback: Using fallback JWT secret for Caddy.
 messages.setup.caddy_using_tls_internal: "Using internal TLS for domain: {arg0}"
 messages.setup.caddy_using_tls_public: "Using public TLS for domain: {arg0}"
+warnings.setup.caddy_cookie_domain_sync_failed: Could not sync Caddy COOKIE_DOMAIN (Auth portal cookies may fail).
 messages.setup.cli_starting: Starting Krate setup.
 messages.setup.install_declined: Setup cancelled.
 messages.setup.prompt_mode: Interactive setup; /root/krate.conf is ignored.
@@ -1587,6 +1588,7 @@ errors.dependency.pin_failed: "Failed to pin package: {arg0}"
 errors.dependency.source_not_found: "APT source not found: {arg0}"
 info.dependency.recovering_locks: Recovering incomplete dpkg configuration.
 info.dependency.updating: Updating APT package lists.
+info.dependency.upgrading: Upgrading installed packages.
 success.dependency.pinned: "Package pinned: {arg0}"
 success.dependency.sources_added: "Added {arg0} of {arg1} APT source(s)."
 success.dependency.update_complete: APT package lists updated.
@@ -1600,8 +1602,13 @@ errors.service.start_timeout: Service did not become active after start.
 errors.service.stop_failed: Failed to stop service.
 errors.service.stop_timeout: Service did not stop within the expected time.
 messages.dependency.apt_platform_grouped_header: Installing platform packages by phase.
+messages.dependency.apt_platform_phase_start: "Installing phase {arg0}…"
 messages.dependency.apt_platform_phase_done: "Phase {arg0} completed in {arg1} ms"
 messages.service.manage_started: "{arg0} service {arg1}"
+success.service.started: "{arg0} service started"
+success.service.stopped: "{arg0} service stopped"
+success.service.restarted: "{arg0} service restarted"
+success.service.reloaded: "{arg0} service reloaded"
 success.dependency.no_apt_packages: "No APT packages required for {arg0}."
 success.dependency.installed: "{arg0} dependencies installed."
 success.dependency.upgraded: System packages upgraded.
