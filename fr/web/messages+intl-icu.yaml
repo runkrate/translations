@@ -1359,8 +1359,9 @@ forms.general.help.netInterface: "L'interface réseau à utiliser pour les requ�
 forms.general.help.rootUrl: "L'URL de votre instance KRATE."
 forms.general.help.siteDescription: "Une brève description de votre instance KRATE."
 forms.general.help.siteName: "Le nom de votre instance KRATE."
-forms.group.help.name: "Le nom du nouveau groupe."
+forms.group.help.name: "Choisissez un nom distinct des groupes officiels (Full, Standard, Restricted, Media)."
 forms.group.label.name: "Nom du groupe"
+forms.group.placeholder.name: "Ex. Équipe média"
 forms.login.enter_details: "Entrez les informations de connexion"
 forms.logs.level_alert: Alerte
 forms.logs.level_all: Tout
@@ -1879,6 +1880,8 @@ settings.access_groups.all_except_monitoring: "Catalogue complet sauf apps de mo
 settings.access_groups.app_count: "{count, plural, one {# app} other {# apps}}"
 settings.access_groups.apps_heading: "Apps incluses"
 settings.access_groups.categories: "Catégories du catalogue"
+settings.access_groups.categories_help: "Les membres pourront installer et utiliser les apps de ces catégories du catalogue."
+settings.access_groups.edit_help: "Ajustez les catégories du catalogue et les droits Demandes Playback pour ce groupe."
 settings.access_groups.no_apps: "Aucune app du catalogue ne correspond aux catégories sélectionnées."
 settings.access_groups.no_categories: "Aucune catégorie"
 settings.access_groups.official_badge: "Groupe officiel"

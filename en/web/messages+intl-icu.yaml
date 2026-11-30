@@ -1359,8 +1359,9 @@ forms.general.help.netInterface: "The network interface to use for network reque
 forms.general.help.rootUrl: "The URL of your Krate instance."
 forms.general.help.siteDescription: "A brief description of your Krate instance."
 forms.general.help.siteName: "The name of your Krate instance."
-forms.group.help.name: "The name of the new group."
+forms.group.help.name: "Pick a name that is not reserved by official groups (Full, Standard, Restricted, Media)."
 forms.group.label.name: "Group Name"
+forms.group.placeholder.name: "e.g. Media team"
 forms.login.enter_details: "Enter Login Details"
 forms.logs.level_alert: Alert
 forms.logs.level_all: All
@@ -1879,6 +1880,8 @@ settings.access_groups.all_except_monitoring: "Full catalog except monitoring ap
 settings.access_groups.app_count: "{count, plural, one {# app} other {# apps}}"
 settings.access_groups.apps_heading: "Included apps"
 settings.access_groups.categories: "Catalog categories"
+settings.access_groups.categories_help: "Members can install and use catalog apps from these categories."
+settings.access_groups.edit_help: "Adjust catalog categories and Playback requests permissions for this group."
 settings.access_groups.no_apps: "No catalog apps match the selected categories."
 settings.access_groups.no_categories: "No categories"
 settings.access_groups.official_badge: "Official group"
