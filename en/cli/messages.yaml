@@ -1179,7 +1179,7 @@ success.git.clone_complete: "Repository {arg0} cloned successfully."
 success.git.sync_pulled: "Repository {arg0} updated successfully."
 success.git.download_extract_release: Release {arg0} downloaded and extracted to {arg1}.
 success.git.download_folder: Folder {arg0} downloaded to {arg1}.
-success.git.release_downloaded: Release {arg0} downloaded successfully.
+success.git.release_downloaded: "{arg0} {arg1} downloaded and extracted to {arg2}."
 success.git.verify_prerelease_version: Version {arg0} is a prerelease.
 success.intl.load_locale: "Locale file loaded for language: {arg0}."
 success.intl.set_timezone: Timezone Set.
