@@ -1580,6 +1580,7 @@ messages.setup.widget_telemetry_timer_enabled: Widget telemetry timer enabled.
 messages.setup.widget_telemetry_timer_enable_failed: Failed to enable widget telemetry timer.
 messages.setup.zenfw_log_level_persist_failed: "Failed to persist zenfw log level: {arg0}"
 messages.setup.update_channel_persist_failed: "Failed to persist update channel: {arg0}"
+messages.setup.update_channel_from_license: "Update channel set to {arg0} from the active license."
 prompts.setup.confirm_install: Proceed with this configuration?
 prompts.setup.enable_raid: Configure RAID during setup?
 prompts.setup.enable_webdav: Enable WebDAV?

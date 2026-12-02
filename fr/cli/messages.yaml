@@ -1579,7 +1579,8 @@ messages.setup.vm_reload_shell_hint: Reload your shell or log out to refresh env
 messages.setup.widget_telemetry_timer_enabled: Widget telemetry timer enabled.
 messages.setup.widget_telemetry_timer_enable_failed: Failed to enable widget telemetry timer.
 messages.setup.zenfw_log_level_persist_failed: "Failed to persist zenfw log level: {arg0}"
-messages.setup.update_channel_persist_failed: "Failed to persist update channel: {arg0}"
+messages.setup.update_channel_persist_failed: "Échec de la persistance du canal de mise à jour : {arg0}"
+messages.setup.update_channel_from_license: "Canal de mise à jour défini sur {arg0} d’après la licence active."
 prompts.setup.confirm_install: Continuer avec cette configuration ?
 prompts.setup.enable_raid: "Configurer le RAID pendant l'installation ?"
 prompts.setup.enable_webdav: Activer WebDAV ?
