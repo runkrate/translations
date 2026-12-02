@@ -1589,6 +1589,7 @@ prompts.setup.field_email: E-mail administrateur
 prompts.setup.field_hostname: "Nom d'hôte"
 prompts.setup.field_lang: Langue
 prompts.setup.field_license_key: Clé de licence
+prompts.setup.field_log_level: Niveau de détail des logs
 prompts.setup.field_password: Mot de passe administrateur
 prompts.setup.field_reboot: "Redémarrer après l'installation"
 prompts.setup.field_username: "Nom d'utilisateur administrateur"
