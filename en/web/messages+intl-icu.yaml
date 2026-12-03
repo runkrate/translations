@@ -2726,7 +2726,8 @@ user.widgets.cancel: Cancel
 user.widgets.catalog_type.alerts: Alerts
 user.widgets.catalog_type.backups: Backups
 user.widgets.catalog_type.calendar: Calendar
-user.widgets.catalog_type.clients: Clients
+user.widgets.catalog_type.clients: "Downloads"
+user.widgets.catalog_type.fleet: Fleet
 user.widgets.catalog_type.clock: Clock
 user.widgets.catalog_type.cpu: CPU
 user.widgets.catalog_type.datacap: "Data cap"
@@ -3588,6 +3589,20 @@ downloads.filters.all: "All"
 downloads.filters.active: "Active"
 downloads.filters.idle: "Idle"
 downloads.filters.error: "Errors"
+
+downloads.native.clients_count: "{count, plural, one {# client} other {# clients}}"
+downloads.native.no_transfers: "No transfers to show."
+downloads.native.empty: "No download clients installed."
+downloads.native.open_client: "Open"
+downloads.native.open_apps: "Open dashboard apps"
+downloads.native.show_detail: "Details"
+downloads.native.detail_help: "Live status from installed clients on this host."
+downloads.native.detail_title: "Download clients"
+downloads.native.title: "Downloads"
+downloads.filters.downloading: "Downloading"
+downloads.filters.seeding: "Seeding"
+downloads.filters.paused: "Paused"
+downloads.filters.stopped: "Stopped"
 downloads.intro_fleet: "Live transfers from Fleet, with NZB clients alongside."
 downloads.widget.search: "Search by name"
 downloads.widget.quick_view: "Quick view"
@@ -3599,6 +3614,8 @@ downloads.widget.active: "{count, plural, =0 {Active: 0} one {Active: #} other {
 downloads.widget.no_transfers: "No active transfers."
 downloads.widget.fleet_inactive: "Enable Fleet to monitor transfers in this widget."
 downloads.widget.enable_fleet: "Enable Fleet"
+
+fleet.widget.title: "Fleet"
 downloads.widget.queue: "Queue"
 downloads.widget.remaining: "Remaining"
 downloads.widget.eta: "ETA"
