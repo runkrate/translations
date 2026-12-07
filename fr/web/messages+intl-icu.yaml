@@ -1919,6 +1919,10 @@ settings.appearance.card_chrome.auto: Auto
 settings.appearance.card_chrome.glass: Glass
 settings.appearance.card_chrome.solid: Opaque
 settings.appearance.card_chrome_help: "Auto : glass avec un fond d’écran, cartes opaques sur un fond uni. Glass et Opaque forcent le rendu."
+settings.appearance.card_corners: "Coins des cartes"
+settings.appearance.card_corners.rounded: "Arrondis"
+settings.appearance.card_corners.square: "Droits"
+settings.appearance.card_corners_help: "Arrondis utilise des coins doux sur les widgets et cartes; Droits utilise des coins plus anguleux."
 settings.appearance.seasonal.christmas: Noël
 settings.appearance.seasonal.halloween: Halloween
 settings.appearance.seasonal.none: Désactivé

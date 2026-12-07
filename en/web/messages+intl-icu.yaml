@@ -1919,6 +1919,10 @@ settings.appearance.card_chrome.auto: Auto
 settings.appearance.card_chrome.glass: Glass
 settings.appearance.card_chrome.solid: Solid
 settings.appearance.card_chrome_help: "Auto uses glass when you have a wallpaper, and solid cards on a plain background. Glass and Solid override that."
+settings.appearance.card_corners: "Card corners"
+settings.appearance.card_corners.rounded: "Rounded"
+settings.appearance.card_corners.square: "Square"
+settings.appearance.card_corners_help: "Rounded uses soft corners on dashboard widgets and cards; Square uses sharper corners."
 settings.appearance.seasonal.christmas: Christmas
 settings.appearance.seasonal.halloween: Halloween
 settings.appearance.seasonal.none: Off
