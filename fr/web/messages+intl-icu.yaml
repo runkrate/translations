@@ -2757,7 +2757,7 @@ user.widgets.catalog_type.uptime: Uptime
 user.widgets.catalog_type.vpn: VPN
 user.widgets.catalog_type.weather: Météo
 user.widgets.column_width: "{count, plural, =1 {1 col.} other {# col.}}"
-user.widgets.columns_hint: "Largeur sur une rangée de la grille (6 colonnes par rangée sur grand écran)"
+user.widgets.columns_hint: "Largeur sur une rangée de la grille (10 colonnes par rangée sur grand écran)"
 user.widgets.custom_widgets_heading: "Widgets individuels"
 user.widgets.custom_widgets_intro: "Si vous choisissez Personnalisé, cochez les widgets à afficher sur l’accueil."
 user.widgets.dashboard_order.hint: "Déplacez les éléments vers le haut ou le bas pour modifier leur ordre sur le tableau de bord."
@@ -2774,12 +2774,12 @@ user.widgets.dashboard_order.title: "Réorganiser les widgets du tableau de bord
 user.widgets.dashboard_row2_summary: "Autres widgets"
 user.widgets.display_heading: "Affichage du tableau de bord"
 user.widgets.flash_csrf: "Votre session a expiré. Veuillez réessayer."
-user.widgets.flash_grid_overflow: "Cette sélection ne tient pas en deux rangées maximum sur le tableau de bord (6 colonnes par rangée sur grand écran). Retirez des widgets ou choisissez des largeurs plus faibles."
+user.widgets.flash_grid_overflow: "Cette sélection ne tient pas en deux rangées maximum sur le tableau de bord (10 colonnes par rangée sur grand écran). Retirez des widgets ou choisissez des largeurs plus faibles."
 user.widgets.flash_none_selected: "Sélectionnez au moins un widget."
 user.widgets.flash_saved: "Widgets du tableau de bord mis à jour."
 user.widgets.flash_status_navbar_purged: "Les cartes horloge, météo et calendrier ont été retirées car la barre d’état est activée."
 user.widgets.heading: "Widgets du tableau de bord"
-user.widgets.hint_grid_overflow: "Utilisez au plus deux rangées de 6 colonnes (les widgets larges comptent pour 3). Ajustez votre sélection."
+user.widgets.hint_grid_overflow: "Utilisez au plus deux rangées de 10 colonnes (les widgets larges comptent pour 4). Ajustez votre sélection."
 user.widgets.hint_none_selected: "Sélectionnez au moins un widget."
 user.widgets.grid_preview: "Aperçu du tableau de bord"
 user.widgets.grid_preview_empty: "Cochez des widgets pour voir comment ils s’organisent sur la grille."
@@ -2811,7 +2811,7 @@ user.widgets.row2_collapsible: "Replier les widgets supplémentaires dans un men
 user.widgets.row2_collapsible_help: "Lorsque cette option est activée, les widgets au-delà de la première rangée sont masqués derrière un menu déroulant sur le tableau de bord. Lorsqu'elle est désactivée, tous les widgets sont toujours visibles."
 user.widgets.save: "Enregistrer la sélection"
 user.widgets.selector_heading: "Widgets à afficher"
-user.widgets.selector_intro: "Cochez les widgets à afficher. L’accueil tient au plus deux rangées de 6 colonnes (les widgets larges en occupent 3)."
+user.widgets.selector_intro: "Cochez les widgets à afficher. L’accueil tient au plus deux rangées de 10 colonnes (les widgets larges en occupent 4)."
 user.widgets.status_navbar: "Afficher météo, date et horloge dans la barre du haut"
 user.widgets.status_navbar.aria: "Météo, date et heure"
 user.widgets.status_navbar.calendar_aria: Date
