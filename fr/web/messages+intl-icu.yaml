@@ -1853,6 +1853,8 @@ monitoring.weather.not_configured: "Le lieu météo n'est pas configuré."
 monitoring.weather.wind: Vent
 monitoring.widget_flip_hint: "Survolez la carte pour plus de détails"
 network.download_speed: "Vitesse de téléchargement"
+network.down_short: Desc.
+network.up_short: Mont.
 network.general: Réseau
 network.interface: Interface
 network.ip_address: "Adresse IP"
