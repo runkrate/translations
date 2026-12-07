@@ -1908,7 +1908,9 @@ settings.app_listing.enable_hint: "Si activé, les catégories non autorisées a
 settings.available_mounts: "Montages disponibles"
 settings.backdrop.use_blur: "Utiliser le fond flouté"
 settings.appearance: Apparence
-settings.appearance.intro: "Thème, densité des cartes, rendu des cartes et overlays saisonniers sur les logos pour votre compte. Les changements s’appliquent immédiatement."
+settings.appearance.intro: "Thème, densité des cartes, rendu des cartes et overlays saisonniers sur les logos pour votre compte."
+settings.appearance.saved: "Apparence enregistrée."
+settings.appearance.save_failed: "Impossible d’enregistrer l’apparence."
 settings.appearance.theme: Thème
 settings.appearance.theme.light: Clair
 settings.appearance.theme.dark: Sombre

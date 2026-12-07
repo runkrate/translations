@@ -1908,7 +1908,9 @@ settings.app_listing.enable_hint: "When enabled, unauthorized categories appear 
 settings.available_mounts: "Available mounts"
 settings.backdrop.use_blur: "Use blur backdrop"
 settings.appearance: Appearance
-settings.appearance.intro: "Theme, card density, card chrome, and seasonal logo overlays for your account. Changes apply immediately."
+settings.appearance.intro: "Theme, card density, card chrome, and seasonal logo overlays for your account."
+settings.appearance.saved: "Appearance saved."
+settings.appearance.save_failed: "Could not save appearance."
 settings.appearance.theme: Theme
 settings.appearance.theme.light: Light
 settings.appearance.theme.dark: Dark
