@@ -1906,7 +1906,7 @@ settings.app_listing.enable_hint: "Si activé, les catégories non autorisées a
 settings.available_mounts: "Montages disponibles"
 settings.backdrop.use_blur: "Utiliser le fond flouté"
 settings.appearance: Apparence
-settings.appearance.intro: "Thème, densité des cartes et overlays saisonniers sur les logos pour votre compte. Les changements s’appliquent immédiatement."
+settings.appearance.intro: "Thème, densité des cartes, rendu des cartes et overlays saisonniers sur les logos pour votre compte. Les changements s’appliquent immédiatement."
 settings.appearance.theme: Thème
 settings.appearance.theme.light: Clair
 settings.appearance.theme.dark: Sombre
@@ -1914,6 +1914,11 @@ settings.appearance.density: Densité des cartes d’apps
 settings.appearance.density_help: "Le mode compact affiche plus d’applications dans la grille."
 settings.appearance.density.comfortable: Confortable
 settings.appearance.density.compact: Compact
+settings.appearance.card_chrome: Cartes
+settings.appearance.card_chrome.auto: Auto
+settings.appearance.card_chrome.glass: Glass
+settings.appearance.card_chrome.solid: Opaque
+settings.appearance.card_chrome_help: "Auto : glass avec un fond d’écran, cartes opaques sur un fond uni. Glass et Opaque forcent le rendu."
 settings.appearance.seasonal.christmas: Noël
 settings.appearance.seasonal.halloween: Halloween
 settings.appearance.seasonal.none: Désactivé

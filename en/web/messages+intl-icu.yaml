@@ -1906,7 +1906,7 @@ settings.app_listing.enable_hint: "When enabled, unauthorized categories appear 
 settings.available_mounts: "Available mounts"
 settings.backdrop.use_blur: "Use blur backdrop"
 settings.appearance: Appearance
-settings.appearance.intro: "Theme, card density, and seasonal logo overlays for your account. Changes apply immediately."
+settings.appearance.intro: "Theme, card density, card chrome, and seasonal logo overlays for your account. Changes apply immediately."
 settings.appearance.theme: Theme
 settings.appearance.theme.light: Light
 settings.appearance.theme.dark: Dark
@@ -1914,6 +1914,11 @@ settings.appearance.density: App card density
 settings.appearance.density_help: "Compact packs more apps into the dashboard grid."
 settings.appearance.density.comfortable: Comfortable
 settings.appearance.density.compact: Compact
+settings.appearance.card_chrome: Cards
+settings.appearance.card_chrome.auto: Auto
+settings.appearance.card_chrome.glass: Glass
+settings.appearance.card_chrome.solid: Solid
+settings.appearance.card_chrome_help: "Auto uses glass when you have a wallpaper, and solid cards on a plain background. Glass and Solid override that."
 settings.appearance.seasonal.christmas: Christmas
 settings.appearance.seasonal.halloween: Halloween
 settings.appearance.seasonal.none: Off
