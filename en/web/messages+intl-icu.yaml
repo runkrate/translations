@@ -2569,6 +2569,7 @@ user.auth.back_to_login: "Back to login"
 user.auth.forgot_password: "Forgot Password ?"
 user.auth.login: Login
 user.auth.logout: Logout
+user.auth.logout_confirm: Sign out of this session?
 user.auth.no_account: "Don't have an account yet?"
 user.auth.register: "Create an account"
 user.auth.register_admin: "An administrator will approve the account before you can sign in."

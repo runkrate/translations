@@ -2568,6 +2568,7 @@ user.auth.back_to_login: "Retour à la connexion"
 user.auth.forgot_password: "Mot de passe oublié ?"
 user.auth.login: Connexion
 user.auth.logout: Déconnexion
+user.auth.logout_confirm: Se déconnecter de cette session ?
 user.auth.no_account: "Vous n'avez pas encore de compte ?"
 user.auth.register: "Créer un compte"
 user.auth.register_admin: "Un administrateur validera le compte avant que vous puissiez vous connecter."
