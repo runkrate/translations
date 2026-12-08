@@ -1588,7 +1588,7 @@ prompts.setup.field_domain: Nom de domaine
 prompts.setup.field_email: E-mail administrateur
 prompts.setup.field_hostname: "Nom d'hôte"
 prompts.setup.field_lang: Langue
-prompts.setup.field_license_key: Clé de licence
+prompts.setup.field_license_key: Entrez votre clé de licence (laissez vide pour l'offre gratuite)
 prompts.setup.field_log_level: Niveau de détail des logs
 prompts.setup.field_password: Mot de passe administrateur
 prompts.setup.field_reboot: "Redémarrer après l'installation"
@@ -1596,7 +1596,6 @@ prompts.setup.field_username: "Nom d'utilisateur administrateur"
 prompts.setup.raid_builtin_defaults_question: Apply built-in RAID defaults for this provider?
 prompts.setup.raid_create_confirm_question: Create RAID array with the settings above?
 prompts.setup.set_domain: Définir un domaine maintenant ?
-prompts.setup.set_license_key: Saisir une clé de licence ?
 prompts.setup.virtual_machine: Installation dans une machine virtuelle ?
 success.setup.cli_completed: Setup completed successfully.
 success.validate.database_valid: Database name is valid.
