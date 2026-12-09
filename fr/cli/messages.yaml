@@ -323,6 +323,8 @@ errors.dependency.find_sources: No sources found in configuration.
 errors.dependency.failed_packages: "Échec : {arg0}"
 errors.dependency.handle_failed_packages: "', Failed: {arg1}'"
 errors.dependency.install_failed: "Failed to install APT dependencies."
+errors.dependency.external_install_failed: "Échec de l'installation de la dépendance externe '{arg0}' : {arg1}"
+errors.dependency.external_install_exception: "Erreur lors de l'installation de la dépendance externe '{arg0}' : {arg1}"
 errors.dependency.not_found: "No APT dependencies defined for {arg0}."
 errors.dependency.install_package: Installation failed
 errors.dependency.remove_resource: Failed to remove dependencies.
@@ -505,15 +507,46 @@ errors.permission.harden_acl_failed: "Échec de l’application des ACL POSIX su
 errors.permission.harden_no_roots: "Aucun arbre /home|/opt trouvé pour l’utilisateur {arg0}"
 errors.permission.validation_directory_format: Format de répertoire invalide.
 errors.permission.validation_file_format: Format de fichier invalide.
-errors.prompt.choose_requires_arguments: Choose requires Arguments.
-errors.prompt.validation_choice: Invalid Choice.
-errors.prompt.validation_default_option: Default Must Be Option.
-errors.prompt.validation_default_yn: Default Must Be Yn.
-errors.prompt.validation_multi_select_args: Multi Select requires Arguments.
-errors.prompt.validation_raid_argument: Raid requires Argument.
-errors.prompt.validation_raid_level: Invalid Raid Level.
-errors.prompt.validation_selection: No Selection Made.
-errors.prompt.validation_selections: No Valid Selections.
+errors.prompt.choose_requires_arguments: Des arguments sont requis pour ce choix.
+errors.prompt.empty_input: Veuillez saisir une valeur.
+errors.prompt.insufficient_arguments: Pas assez d'arguments pour cette invite.
+errors.prompt.too_many_arguments: Trop d'arguments pour cette invite.
+errors.prompt.invalid_default_value: Valeur par défaut invalide.
+errors.prompt.invalid_default_option: La valeur par défaut doit être une des options listées.
+errors.prompt.invalid_option_selection: Sélection d'option invalide.
+errors.prompt.invalid_yes_no_input: Répondez par oui ou non.
+errors.prompt.invalid_raid_level: Niveau RAID invalide.
+errors.prompt.no_selection_made: Aucune sélection effectuée.
+errors.prompt.no_valid_selections: Aucune sélection valide.
+errors.prompt.invalid_password_format: Le mot de passe doit contenir au moins 6 caractères sans symboles spéciaux.
+errors.prompt.invalid_secret_format: La valeur ne peut pas être vide.
+errors.prompt.invalid_username_format: Le nom d'utilisateur doit contenir au moins 3 caractères sans symboles spéciaux.
+errors.prompt.invalid_database_format: Le nom de base doit contenir au moins 3 caractères sans symboles spéciaux.
+errors.prompt.invalid_email_format: Adresse e-mail invalide.
+errors.prompt.invalid_hostname_format: Nom d'hôte invalide.
+errors.prompt.invalid_domain_format: Nom de domaine invalide.
+errors.prompt.invalid_fqdn_format: Nom de domaine pleinement qualifié invalide.
+errors.prompt.invalid_url_format: URL invalide.
+errors.prompt.invalid_ip_format: Adresse IP invalide.
+errors.prompt.invalid_ipv4_format: Adresse IPv4 invalide.
+errors.prompt.invalid_ipv6_format: Adresse IPv6 invalide.
+errors.prompt.invalid_port_format: Numéro de port invalide.
+errors.prompt.invalid_port_range_format: Plage de ports invalide.
+errors.prompt.invalid_mac_format: Adresse MAC invalide.
+errors.prompt.invalid_numeric_format: Nombre invalide.
+errors.prompt.invalid_github_format: Référence GitHub invalide.
+errors.prompt.invalid_docs_format: Référence de documentation invalide.
+errors.prompt.invalid_group_format: Nom de groupe invalide.
+errors.prompt.invalid_quota_format: Quota invalide (ex. 500MB, 10GB, 1TB).
+errors.prompt.invalid_version_format: Format de version invalide.
+errors.prompt.validation_choice: Choix invalide.
+errors.prompt.validation_default_option: La valeur par défaut doit être une option.
+errors.prompt.validation_default_yn: La valeur par défaut doit être Y ou N.
+errors.prompt.validation_multi_select_args: La sélection multiple nécessite des arguments.
+errors.prompt.validation_raid_argument: RAID nécessite un argument.
+errors.prompt.validation_raid_level: Niveau RAID invalide.
+errors.prompt.validation_selection: Aucune sélection effectuée.
+errors.prompt.validation_selections: Aucune sélection valide.
 errors.provider.detect_failed: "Unable to detect cloud provider"
 errors.provider.install_kernel: "Failed to install official kernel"
 errors.proxy.check_caddy_installation: caddy is not installed.
@@ -1026,7 +1059,7 @@ messages.prompt.show_input_error: Invalid input. Please try again.
 messages.prompt.show_reboot_prompt: System reboot required. Reboot now?
 messages.provider.configure_ovh_started: OVH configuration started
 messages.provider.configure_started: Provider configuration started
-messages.provider.detect_started: "Starting provider detection"
+messages.provider.detect_started: "Détection de l'hébergeur…"
 messages.system.check_dotdot_path: Path starting with ".." detected
 messages.system.check_path_traversal: Path traversal attempt detected
 messages.system.create_user_salt: User salt.
@@ -1046,7 +1079,7 @@ messages.setup.configure_raid_storage: Setting Up Raid
 messages.setup.configure_sendmail: Configuring Sendmail
 messages.setup.detect_hosting_provider: Detecting Provider
 messages.setup.detect_ip_address: Ip Detected
-messages.setup.detect_provider: Provider Detected
+messages.setup.detect_provider: "Hébergeur détecté : {arg0}."
 messages.setup.download_files: Downloading
 messages.setup.fetch_package_sources: Fetching Sources
 messages.setup.generate_metapackage: Generating Metapackage
@@ -1117,6 +1150,7 @@ success.dependency.configure_sendmail: Sendmail configured.
 success.dependency.extract_deb_package: "{arg0} unpacked."
 success.dependency.generate_metapackage: Metapackage generated.
 success.dependency.install_external_dependencies: External dependencies installed successfully
+success.dependency.install_external_dependencies_for: "Dépendances externes installées avec succès pour {arg0}"
 success.dependency.install_metapackage: Metapackage installed.
 success.dependency.inline_install: "{arg0} paquet(s) installé(s) sur {arg1}."
 success.dependency.remove_dependencies: Dependencies removed successfully
@@ -1145,7 +1179,7 @@ success.git.clone_complete: "Repository {arg0} cloned successfully."
 success.git.sync_pulled: "Repository {arg0} updated successfully."
 success.git.download_extract_release: Release {arg0} downloaded and extracted to {arg1}.
 success.git.download_folder: Folder {arg0} downloaded to {arg1}.
-success.git.release_downloaded: Release {arg0} downloaded successfully.
+success.git.release_downloaded: "{arg0} {arg1} téléchargé et extrait dans {arg2}."
 success.git.verify_prerelease_version: Version {arg0} is a prerelease.
 success.intl.load_locale: "Locale file loaded for language: {arg0}."
 success.intl.set_timezone: Timezone Set.
@@ -1252,7 +1286,7 @@ errors.setup.caddy_hash_password_failed: Failed to hash Caddy user password.
 errors.setup.dashboard_install_failed: "HarmonyUI install failed (exit {arg0}): {arg1}"
 errors.setup.dashboard_install_failed_no_detail: "HarmonyUI install failed (exit {arg0})."
 errors.dashboard.command_failed: "{arg0} failed (exit {arg1}): {arg2}"
-errors.dashboard.cli_missing: "Required CLI not found on PATH (with PNPM_HOME): {arg0} — run zenfw workspace::node::upgrade_version for node"
+errors.dashboard.cli_missing: "Outil requis introuvable dans le PATH : {arg0}"
 errors.dashboard.chown_failed: "Failed to chown HarmonyUI tree at {arg0}"
 errors.dashboard.harmony_path_not_found: "HarmonyUI path not found: {arg0}"
 errors.dashboard.runtime_dir_create_failed: "Failed to create dashboard runtime dir {arg0}: {arg1}"
@@ -1417,6 +1451,7 @@ messages.setup.locale_region_persist_failed: "Failed to persist locale.region={a
 messages.setup.caddy_jwt_fallback: Using fallback JWT secret for Caddy.
 messages.setup.caddy_using_tls_internal: "Using internal TLS for domain: {arg0}"
 messages.setup.caddy_using_tls_public: "Using public TLS for domain: {arg0}"
+warnings.setup.caddy_cookie_domain_sync_failed: Impossible de synchroniser COOKIE_DOMAIN pour Caddy (les cookies du portail d’auth peuvent échouer).
 messages.setup.cli_starting: Starting Krate setup.
 messages.setup.install_declined: Installation annulée.
 messages.setup.prompt_mode: Installation interactive ; /root/krate.conf est ignoré.
@@ -1433,6 +1468,7 @@ messages.setup.finalizing: Finalizing setup.
 messages.setup.harmonyui_app_env_prod: Setting HarmonyUI APP_ENV to production.
 messages.setup.harmonyui_cache_clear: Clearing HarmonyUI cache.
 messages.setup.harmonyui_cache_clear_prod: Clearing HarmonyUI cache for production.
+messages.setup.harmonyui_composer_no_dev: Suppression des paquets Composer de développement HarmonyUI.
 messages.setup.harmonyui_db_settings: Applying HarmonyUI database settings.
 messages.setup.harmonyui_first_user: Creating first HarmonyUI user.
 messages.setup.harmonyui_fixtures: Loading HarmonyUI fixtures.
@@ -1473,7 +1509,7 @@ messages.setup.phase_configure_journald: Configuring systemd-journald.
 messages.setup.phase_configure_php: Configuring PHP.
 messages.setup.php_alternatives_skipped: Could not switch default PHP via update-alternatives (single version or group not registered).
 messages.setup.phase_configure_sendmail: Configuring sendmail.
-messages.setup.phase_detect_provider: Detecting hosting provider.
+messages.setup.phase_detect_provider: Détection de l'hébergeur…
 messages.setup.phase_generate_proxy: Generating reverse proxy configuration.
 messages.setup.phase_generate_system_config: Generating system configuration.
 messages.setup.phase_init_environment: Initializing install environment.
@@ -1484,7 +1520,7 @@ messages.setup.phase_kernel_lpe_mitigations: Applying kernel LPE mitigations.
 messages.setup.phase_secure_ssh: Securing SSH and FTP.
 messages.setup.phase_setup_igpu: Setting up Intel GPU.
 messages.setup.postinstall_user_nonfatal: "Post-install user step failed (non-fatal): {arg0}"
-messages.setup.provider_unknown: Hosting provider could not be determined; using generic profile.
+messages.setup.provider_unknown: Hébergeur non identifié ; profil générique utilisé.
 messages.setup.proxy_user_seed_nonfatal: "Proxy user seed failed (non-fatal): {arg0}"
 messages.setup.raid_builtin_declined: Built-in RAID defaults declined.
 messages.setup.raid_builtin_skipped_unattended: "RAID ignoré : set_raid est actif mais le détail du volume manque (mode --yes)"
@@ -1543,7 +1579,8 @@ messages.setup.vm_reload_shell_hint: Reload your shell or log out to refresh env
 messages.setup.widget_telemetry_timer_enabled: Widget telemetry timer enabled.
 messages.setup.widget_telemetry_timer_enable_failed: Failed to enable widget telemetry timer.
 messages.setup.zenfw_log_level_persist_failed: "Failed to persist zenfw log level: {arg0}"
-messages.setup.update_channel_persist_failed: "Failed to persist update channel: {arg0}"
+messages.setup.update_channel_persist_failed: "Échec de la persistance du canal de mise à jour : {arg0}"
+messages.setup.update_channel_from_license: "Canal de mise à jour défini sur {arg0} d’après la licence active."
 prompts.setup.confirm_install: Continuer avec cette configuration ?
 prompts.setup.enable_raid: "Configurer le RAID pendant l'installation ?"
 prompts.setup.enable_webdav: Activer WebDAV ?
@@ -1551,14 +1588,14 @@ prompts.setup.field_domain: Nom de domaine
 prompts.setup.field_email: E-mail administrateur
 prompts.setup.field_hostname: "Nom d'hôte"
 prompts.setup.field_lang: Langue
-prompts.setup.field_license_key: Clé de licence
+prompts.setup.field_license_key: Entrez votre clé de licence (laissez vide pour l'offre gratuite)
+prompts.setup.field_log_level: Niveau de détail des logs
 prompts.setup.field_password: Mot de passe administrateur
 prompts.setup.field_reboot: "Redémarrer après l'installation"
 prompts.setup.field_username: "Nom d'utilisateur administrateur"
 prompts.setup.raid_builtin_defaults_question: Apply built-in RAID defaults for this provider?
 prompts.setup.raid_create_confirm_question: Create RAID array with the settings above?
 prompts.setup.set_domain: Définir un domaine maintenant ?
-prompts.setup.set_license_key: Saisir une clé de licence ?
 prompts.setup.virtual_machine: Installation dans une machine virtuelle ?
 success.setup.cli_completed: Setup completed successfully.
 success.validate.database_valid: Database name is valid.
@@ -1583,10 +1620,11 @@ errors.dependency.check_failed: APT integrity check failed
 errors.dependency.pin_failed: "Failed to pin package: {arg0}"
 errors.dependency.source_not_found: "APT source not found: {arg0}"
 info.dependency.recovering_locks: Recovering incomplete dpkg configuration.
-info.dependency.updating: Updating APT package lists.
+info.dependency.updating: Mise à jour des listes de paquets APT.
+info.dependency.upgrading: Mise à niveau des paquets installés.
 success.dependency.pinned: "Package pinned: {arg0}"
 success.dependency.sources_added: "Added {arg0} of {arg1} APT source(s)."
-success.dependency.update_complete: APT package lists updated.
+success.dependency.update_complete: Listes de paquets APT mises à jour.
 warnings.dependency.apt_lock_wait_timeout: "Timed out waiting for dpkg/apt lock after {arg0}s"
 
 # Service + dependency keys (setup)
@@ -1596,9 +1634,23 @@ errors.service.start_failed: Failed to start service.
 errors.service.start_timeout: Service did not become active after start.
 errors.service.stop_failed: Failed to stop service.
 errors.service.stop_timeout: Service did not stop within the expected time.
-messages.dependency.apt_platform_grouped_header: Installing platform packages by phase.
-messages.dependency.apt_platform_phase_done: "Phase {arg0} completed in {arg1} ms"
+messages.dependency.apt_platform_grouped_header: Installation des paquets plateforme par phase.
+messages.dependency.apt_platform_phase_start: "Installation de {arg0}…"
+messages.dependency.apt_platform_phase_done: "Installation de {arg0} terminée en {arg1}."
+messages.dependency.apt_platform_phase_failed: "Échec de l'installation de {arg0} après {arg1}."
+errors.dependency.install_failed_detail: "{arg0}"
+messages.dependency.apt_phase.group.core: paquets système de base
+messages.dependency.apt_phase.group.services: services système
+messages.dependency.apt_phase.group.python: runtime Python
+messages.dependency.apt_phase.group.dev: outils de compilation
+messages.dependency.apt_phase.group.php: runtime PHP
+messages.dependency.apt_phase.section.packages: paquets de distribution
+messages.dependency.apt_phase.section.overlay: paquets overlay plateforme
 messages.service.manage_started: "{arg0} service {arg1}"
+success.service.started: "Service {arg0} démarré"
+success.service.stopped: "Service {arg0} arrêté"
+success.service.restarted: "Service {arg0} redémarré"
+success.service.reloaded: "Service {arg0} rechargé"
 success.dependency.no_apt_packages: "No APT packages required for {arg0}."
 success.dependency.installed: "{arg0} dependencies installed."
 success.dependency.upgraded: System packages upgraded.
@@ -1630,6 +1682,8 @@ info.dashboard.php_fpm_reloaded: "Reloaded PHP-FPM service {arg0}"
 warnings.dashboard.php_fpm_reload_failed: "Échec du reload PHP-FPM {arg0} (poursuite sans restart)."
 info.dashboard.caddy_reloaded: "Caddy rechargé après PHP-FPM ({arg0})"
 warnings.dashboard.caddy_reload_failed: "Échec du reload Caddy après PHP-FPM ({arg0}) ; HarmonyUI peut renvoyer 502 jusqu’au reload de Caddy."
+info.dashboard.krate_unit_restarted: "Unité Krate {arg0} redémarrée après la mise à jour système (réparation ou rafraîchissement PHP)"
+warnings.dashboard.krate_unit_restart_failed: "Échec du redémarrage de l’unité Krate {arg0} après la mise à jour système (poursuite)"
 warnings.dashboard.system_update_check_failed: "Dashboard system update check failed (non-fatal): {arg0}"
 warnings.software.backup_files_changed: "Archive de sauvegarde conservée malgré des fichiers modifiés pendant le tar : {arg0}"
 warnings.software.restore_chown_failed: "Restauration de {arg0} réussie mais impossible de rétablir le propriétaire : {arg1}"
@@ -1778,13 +1832,27 @@ info.pull.caddy_updating: "Mise à jour de Caddy depuis la dernière release cad
 info.pull.caddy_fragments_updating: "Synchronisation des fragments Caddy empaquetés vers /etc/caddy..."
 info.pull.caddy_restarting: "Redémarrage de Caddy pour appliquer le nouveau binaire et les fragments..."
 info.pull.php_fix: "Le runtime PHP {arg0} diffère du pin catalogue {arg1} ; exécution de zen fix php…"
+info.pull.toolchain_align: "Alignement de la toolchain {arg0} : installé {arg1}, pin catalogue {arg2}…"
 info.pull.forcing_install: "Réinstallation forcée de {arg0} (--force)."
 info.pull.backing_up: "Sauvegarde de l'état système KRATE vers {arg0}..."
 info.pull.backup_created: "Sauvegarde système écrite : {arg0}"
 info.pull.restoring: "Restauration de l'état système KRATE depuis {arg0}..."
 info.pull.restore_reload: "Rechargez Caddy et PHP-FPM s'ils servaient HarmonyUI pendant la restauration."
+warnings.pull.install_retry_configure: "L'installation du paquet a bloqué sur un configure dpkg ; réparation des conffiles puis nouvel essai…"
+warnings.pull.toolchain_align_failed: "Impossible d'aligner la toolchain {arg0} (exit {arg1}) ; poursuite."
 success.pull.completed: "KRATE mis à jour vers {arg0}."
 success.pull.restored: "État système KRATE restauré depuis {arg0}."
+success.pull.toolchain_aligned: "Toolchain {arg0} alignée sur le pin catalogue {arg1}."
+success.toolchain.already_aligned: "La toolchain {arg0} correspond déjà au pin catalogue {arg1}."
+success.toolchain.skipped_missing: "La toolchain {arg0} n'est pas installée ; hôte inchangé (pin catalogue {arg1})."
+success.toolchain.updated: "Toolchain {arg0} mise à jour de {arg1} vers {arg2}."
+errors.toolchain.pin_missing: "Pin catalogue manquant pour la toolchain {arg0}."
+errors.toolchain.php_ensure_failed: "Échec de l'installation des paquets PHP pour la version {arg0}."
+errors.toolchain.php_configure_failed: "Échec de la configuration PHP géré {arg0}."
+errors.toolchain.php_probe_failed: "Sonde PHP-FPM échouée sur le socket {arg0} ; restauration effectuée."
+errors.toolchain.composer_needs_php: "La mise à jour de Composer nécessite un binaire PHP CLI."
+errors.toolchain.install_failed: "Échec d'installation de la toolchain {arg0} : {arg1}"
+errors.toolchain.version_mismatch: "La toolchain {arg0} est toujours en {arg2} après installation (attendu {arg1})."
 prompts.pull.confirm_beta: "Passer sur le canal pré-release (beta) ? [y/N] : "
 errors.pull.unknown_action: "Action pull inconnue : {arg0}"
 errors.pull.unsupported_os: "Cet OS n’est pas une cible KRATE supportée ({arg0}) ; mise à jour depuis le paquet impossible."
@@ -1805,6 +1873,7 @@ errors.pull.dashboard_update_failed: "HarmonyUI dashboard update failed (exit {a
 errors.pull.caddy_update_failed: "Mise à jour Caddy depuis caddy-builds échouée (exit {arg0}). Le .deb KRATE est installé ; réessayer : sudo zenfw dependency::external::install caddy"
 errors.pull.caddy_fragments_failed: "Sync des fragments Caddy échoué (exit {arg0}). Réessayer : sudo zenfw domain::caddy::sync_templates && sudo systemctl daemon-reload && sudo systemctl restart caddy"
 errors.pull.caddy_restart_failed: "Redémarrage Caddy échoué (exit {arg0}). Réessayer : sudo systemctl daemon-reload && sudo systemctl restart caddy"
+errors.pull.toolchain_align_failed: "Échec d'alignement de la toolchain {arg0} (exit {arg1})."
 errors.pull.beta_cancelled: "Pre-release update cancelled."
 errors.pull.update_delayed: "La mise à jour {arg0} n'est pas encore disponible pour votre licence (délai de {arg1} jour(s)). Réessayez après le {arg2}."
 errors.pull.prerelease_not_licensed: "Les versions préliminaires KRATE nécessitent une licence beta ou développeur."
@@ -1916,3 +1985,4 @@ app.wizarr.description: "Système d'invitation utilisateur pour Plex, Jellyfin, 
 app.x2go.description: "Bureau distant Linux (X2Go) pour sessions graphiques persistantes."
 app.ytdl-sub.description: "Automatise les téléchargements yt-dlp et les métadonnées pour les médiathèques (CLI, sans UI web)."
 app.znc.description: "Bouncer IRC avancé pour rester connecté et historiser les salons."
+prompts.setup.set_license_key: Saisir une clé de licence ?

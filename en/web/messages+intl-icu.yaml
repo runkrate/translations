@@ -1,4 +1,3 @@
-(optional): (optional)
 access_groups.infobox_body: "Create reusable groups that control which installed applications members may open. Assign users to a group to apply the same app access rules without editing each account individually."
 access_groups.infobox_title: "Application access groups"
 access_groups.purpose: "Define which apps a group may use, then assign users to that group."
@@ -154,6 +153,14 @@ app.settings.file.systemd_unit: "Systemd unit file"
 app.settings.load_failed: "Could not load the file."
 app.settings.loading: Loading…
 app.settings.no_targets: "No editable files for this service."
+app.settings.database.open: Browse database
+app.settings.database.title: App database
+app.settings.database.database: Database
+app.settings.database.table: Table
+app.settings.database.empty: No rows.
+app.settings.database.none: No SQLite database found for this app.
+app.settings.database.no_tables: No tables in this database.
+app.settings.database.failed: Could not load database preview.
 app.socket_path: "Socket Path"
 app.sonarr-naacky.description: "Anime-focused fork of Sonarr v4 develop for CJK media."
 app.sonarr.description: "Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort, and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available."
@@ -176,6 +183,9 @@ app.store.actions_menu_aria: "More actions"
 app.store.banner: "Appstore Banner"
 app.store.community.infobox_body: "This app is published in the community catalog, not the official Krate set. Bugs may still be present, and some platform features may be missing or unsupported."
 app.store.community.infobox_title: "Community catalog"
+app.store.shared_client.badge: "Shared client"
+app.store.shared_client.infobox_title: "Shared rTorrent client."
+app.store.shared_client.infobox_body: "rTorrent, ruTorrent, and Flood share one daemon per user. Install the Web UI you want; the daemon is provisioned with it. Ask an administrator if you need this client on another account."
 app.store.entitlement.action_blocked: "Action not included in your license"
 app.store.entitlement.install_blocked: "Installation requires {feature}"
 app.store.entitlement.license_expired: "License has expired"
@@ -488,6 +498,11 @@ playback.view.categorical: Grouped
 playback.view.table: Table
 playback.settings.heading: Automation
 playback.settings.help: "Automate idle pause handling, purge stale transcoder temps, and keep activity history tidy."
+playback.settings.panel.portal: Portal
+playback.settings.panel.capacity: Capacity
+playback.settings.panel.bandwidth: Bandwidth
+playback.settings.panel.data: Data
+playback.settings.panel.access: Access
 playback.settings.open: Settings
 playback.settings.close: Close settings
 playback.settings.load_failed: "Could not load automation settings."
@@ -514,6 +529,9 @@ playback.settings.portal.help: "User profile fuses only the signed-in person’s
 playback.settings.portal.profile: "Fusion profile"
 playback.settings.portal.profile.user: "User profile"
 playback.settings.portal.profile.global: "Global profile"
+playback.settings.portal.vector_recs: "Local vector recommendations"
+playback.settings.portal.vector_recs_help: "Blend on-host title similarity into For You and similar rails when server SimilarItems is thin."
+playback.live.geo_blocked: "Geo blocked"
 playback.settings.genres.heading: "Genre dictionary"
 playback.settings.genres.help: "Merge multilingual genre labels into one chip (e.g. Adventure + Aventure)."
 playback.settings.genres.yaml: "Aliases (YAML)"
@@ -572,8 +590,8 @@ playback.settings.cover_art.preview_empty: "No poster resolved for this id."
 playback.settings.cover_art.preview_error: "Preview failed."
 playback.stremio.unsupported: "Stremio: not supported"
 playback.stremio.unsupported_help: "Stremio does not expose a usable sessions/libraries API for Playback."
-playback.control_center.heading: "Server status"
-playback.control_center.help: "Health and load for discovered media servers."
+playback.control_center.heading: "Control Center"
+playback.control_center.help: "Cockpit for multi-server health, live capacity, broadcast, and stop-all — without opening Plex or Jellyfin."
 playback.control_center.link_users: Users
 playback.control_center.link_devices: Devices
 playback.control_center.link_live_capacity: Live capacity
@@ -679,10 +697,14 @@ playback.settings.household.help: "Soft alerts when one viewer dominates GPU-hea
 playback.settings.household.gpu_monopoly: "Notify when a user exceeds the GPU share threshold"
 playback.settings.household.gpu_percent: "GPU transcode share threshold (%)"
 playback.settings.playbooks.heading: "Playbooks"
-playback.settings.playbooks.help: "Background checks write Activity alerts only — they never stop or kill sessions automatically."
-playback.settings.playbooks.gpu_hot: "GPU hot while transcoding (alert only)"
-playback.settings.playbooks.livetv_torrents: "Live TV while throttle is active (alert only)"
+playback.settings.playbooks.help: "Background checks always write an Activity alert. Choose notify, pause matching sessions, or stop them when a playbook fires."
+playback.settings.playbooks.gpu_hot: "GPU hot while transcoding"
+playback.settings.playbooks.livetv_torrents: "Live TV while throttle is active"
 playback.settings.playbooks.paused_too_long: "Paused too long (pause rules)"
+playback.settings.playbooks.action: "When triggered"
+playback.settings.playbooks.action_notify: "Notify only"
+playback.settings.playbooks.action_pause: "Pause matching sessions"
+playback.settings.playbooks.action_stop: "Stop matching sessions"
 playback.history.gpu_share: "Recent GPU share estimate: {percent}% transcode ({transcode} of {total})"
 playback.history.estimation_help: "Estimated watch time sums credited intervals in the selected period."
 playback.history.estimated_help: "Estimated watch time from history intervals in the filter window."
@@ -725,6 +747,65 @@ users.playback_roles.approve: Approve / deny
 users.playback_roles.saved: Playback request roles updated.
 users.playback_roles.admin_implied: Admins already have full Playback access.
 users.permission_roles.heading: Feature permissions
+users.manage.open: Manage
+users.manage.title: Manage user
+users.manage.profiles: Access profiles
+users.manage.profiles_help: Apply a preset for access group, permissions, Playback roles, and disk quota.
+users.manage.profile.seedbox: Seedbox
+users.manage.profile.media: Media
+users.manage.profile.admin_lite: Admin lite
+users.manage.profiles_applying: Applying profile…
+users.manage.profiles_applied: Access profile applied
+users.manage.permissions: Permissions
+users.manage.permissions_help: Changes save automatically.
+users.manage.admin_implied: Admins inherit every permission.
+users.manage.quota: Disk quota
+users.manage.quota_limit: Quota limit
+users.manage.quota_save: Save quota
+users.manage.playback: Playback roles
+users.manage.simulate: Simulate view
+users.manage.simulate_help: Open the dashboard as this user (switch user). Exit from the banner.
+users.manage.simulate_unavailable: Simulation is not available for this account.
+users.manage.access: Access
+users.manage.access_help: Suspend blocks login and revokes sessions. An end date blocks login after that UTC time.
+users.manage.access_valid_until: Access valid until (UTC)
+users.manage.access_save: Save end date
+users.manage.access_clear: Clear end date
+users.manage.suspend: Suspend
+users.manage.unsuspend: Unsuspend
+users.quick_actions: Quick actions
+users.quick_actions.expiry: Access end date
+users.status.suspended: Suspended
+users.status.expires: "Expires {date} UTC"
+users.list.empty_title: No users yet
+users.list.empty_help: Create an account to start managing access, quotas, and sessions.
+users.list.empty_cta: Create user
+users.list.error_title: Could not complete the last action
+users.disk_quota.load_failed: Quota unavailable
+users.suspend.success: User suspended; sessions revoked.
+users.create.max_users_reached: "Licensed user limit reached. New accounts cannot be created."
+users.unsuspend.success: User unsuspended.
+users.expiry.saved: Access end date saved.
+users.expiry.cleared: Access end date cleared.
+users.expiry.invalid: Invalid access end date.
+users.permission_matrix.title: Permission matrix
+users.permission_matrix.nav: Permissions
+users.permission_matrix.link: Open permission matrix
+users.permission_matrix.purpose: See and edit assignable permission roles across all users.
+users.permission_matrix.help: Toggle permissions per user. Changes save automatically. Admins inherit every permission.
+users.permission_matrix.filter: Filter users
+users.permission_matrix.filter_placeholder: Username…
+users.permission_matrix.back: Back to users
+users.permission_matrix.col_user: User
+users.permission_matrix.col_actions: Actions
+users.permission_matrix.save_row: Save row
+users.permission_matrix.admin: Admin
+users.permission_matrix.admin_locked: All permissions implied
+users.permission_matrix.autosave: Changes save automatically
+users.permission_matrix.save_failed: Save failed
+users.permission_matrix.empty: No users found.
+users.permission_matrix.saving: Saving…
+users.permission_matrix.saved: Saved
 users.permission_roles.users_manage: Manage users
 users.permission_roles.settings_system: System settings
 users.permission_roles.firewall_view: View firewall
@@ -1044,6 +1125,48 @@ firewall.fail2ban.ban_ok: IP banned.
 firewall.fail2ban.ban_failed: "Could not ban IP."
 firewall.fail2ban.ip: IP address
 firewall.fail2ban.select_jail: Select a jail
+firewall.fail2ban.detail: Jail settings
+firewall.fail2ban.recommendations: Recommendations
+firewall.fail2ban.offenders: Offenders (cross-jail)
+firewall.fail2ban.ledger: Ban history
+firewall.fail2ban.ledger_unavailable: Fail2ban log is not readable on this host.
+firewall.fail2ban.ledger_at: When
+firewall.fail2ban.ledger_action: Action
+firewall.fail2ban.actions: Actions
+firewall.fail2ban.reco_open: Open
+firewall.fail2ban.matrix: Jail matrix
+firewall.fail2ban.matrix_status: Status
+firewall.fail2ban.matrix_last_ban: Last ban
+firewall.fail2ban.matrix_active: Active
+firewall.fail2ban.matrix_inactive: Inactive
+firewall.fail2ban.allowlist: Trusted IPs
+firewall.fail2ban.allowlist_help: "Addresses and networks that Fail2ban will never ban (for example your office or home). Changes apply immediately to active jails."
+firewall.fail2ban.allowlist_cidrs: IP / CIDR list
+firewall.fail2ban.allowlist_save: Save allowlist
+firewall.fail2ban.allowlist_ok: Allowlist updated.
+firewall.fail2ban.allowlist_failed: "Could not update allowlist."
+firewall.fail2ban.allowlist_saving: Saving…
+firewall.fail2ban.allowlist_source: Loaded from
+firewall.fail2ban.allowlist_source_config: host config
+firewall.fail2ban.allowlist_source_client: live jails
+firewall.fail2ban.allowlist_source_none: none yet
+firewall.fail2ban.allowlist_meta_runtime: Applies right away; may need a package or config sync to survive a full Fail2ban restart.
+firewall.fail2ban.allowlist_readonly: "This allowlist cannot be edited here on this host."
+firewall.fail2ban.open_access_logs: "Sign-in activity"
+firewall.fail2ban.open_access_logs_help: "Review HarmonyUI sign-in events in the Event log before deciding to ban."
+firewall.fail2ban.deep_link_ban_hint: "IP {ip} was copied from the Event log. Choose a jail, then ban — or review the matrix and ledger first."
+firewall.fail2ban.jail.sshd.label: SSH login
+firewall.fail2ban.jail.sshd.help: Blocks repeated SSH authentication failures.
+firewall.fail2ban.jail.recidive.label: Repeat offenders
+firewall.fail2ban.jail.recidive.help: Re-bans IPs that keep getting banned across other jails.
+firewall.fail2ban.jail.caddy-404.label: HTTP 404 flood
+firewall.fail2ban.jail.caddy-404.help: Blocks IPs that hammer unknown URLs on the reverse proxy.
+firewall.fail2ban.jail.caddy-probe.label: Web probe / scanner
+firewall.fail2ban.jail.caddy-probe.help: "Blocks scanners hitting sensitive paths (.env, admin panels, exploits)."
+firewall.fail2ban.copy_path_hint: Click to copy filter path
+firewall.fail2ban.copy_name_hint: Click to copy jail name
+firewall.fail2ban.copy_path_ok: "Copied {path}"
+firewall.fail2ban.copy_path_failed: Could not copy path.
 vpn.title: VPN Control
 vpn.purpose: "Manage WireGuard system peers, gateway enrollment, and app-scoped routes."
 vpn.error.heading: "VPN status unavailable"
@@ -1097,6 +1220,18 @@ vpn.job.queued: "Queued…"
 vpn.job.done: "VPN job finished"
 vpn.job.failed: "VPN job failed"
 vpn.peers.col.traffic: Traffic
+vpn.peers.col.handshake: Handshake
+vpn.peers.col.allowed_ips: Allowed IPs
+vpn.peers.handshake_never: Never
+vpn.peers.handshake_just_now: Just now
+vpn.peers.selected_prefix: "Selected peer:"
+vpn.peers.select_hint: Click a peer to focus its traffic sparkline and map pin.
+vpn.geo.legend: Handshake freshness
+vpn.geo.legend_fresh: Fresh (≤3m)
+vpn.geo.legend_aging: Aging
+vpn.geo.legend_stale: Stale
+vpn.geo.legend_never: Never / unknown
+vpn.geo.map_empty: Peer endpoints appear here after geo lookup.
 vpn.routes.stage: "Stage only"
 vpn.routes.stage_hint: "Prepare the tunnel before the app is installed (useful for Plex)."
 vpn.routes.stage_candidate: "stage before install"
@@ -1142,8 +1277,8 @@ vpn.gateway.enrolled: "User enrolled"
 vpn.gateway.revoke: Revoke
 vpn.gateway.mode: Mode
 vpn.gateway.empty: "No enrolled users."
-vpn.routes.title: "App-scoped routing"
-vpn.routes.hint: "Bind any installed app instance to a VPN peer independently (e.g. rtorrent under VPN, jellyfin not). Uses a network namespace + optional kill switch. The active system peer cannot be reused for a route."
+vpn.routes.title: "App VPN"
+vpn.routes.hint: "Bind each installed app instance to its own WireGuard peer (stage before install, enable/disable, optional kill switch and port-forward). Not a host-wide on/off."
 vpn.routes.app: App
 vpn.routes.user: User
 vpn.routes.instance: "App instance"
@@ -1205,6 +1340,12 @@ vpn.selfservice.no_metrics: "No live peer metrics yet."
 vpn.selfservice.routes: "Routed apps"
 vpn.selfservice.routes_empty: "No app routes for your user."
 vpn.selfservice.ask_admin: "Ask an admin to enroll your user on Settings → VPN Control."
+app.webui.disable: "Disable public WebUI"
+app.webui.enable: "Enable public WebUI"
+app.webui.error.generic: "Could not update public WebUI"
+app.webui.error.not_eligible: "This app cannot toggle its public WebUI"
+app.webui.toast.disabled: "Public WebUI disabled"
+app.webui.toast.enabled: "Public WebUI enabled"
 app.wireguard.manage.menu: "Manage VPN…"
 app.wireguard.wizard.intro: "WireGuard VPN for this host. Choose server or client mode; port, CIDR, DNS and endpoint are optional. After install, use Manage VPN for peer configs."
 app.wireguard.wizard.download_hint: "Your admin must enroll your linux username before a .conf is available."
@@ -1223,8 +1364,9 @@ forms.general.help.netInterface: "The network interface to use for network reque
 forms.general.help.rootUrl: "The URL of your Krate instance."
 forms.general.help.siteDescription: "A brief description of your Krate instance."
 forms.general.help.siteName: "The name of your Krate instance."
-forms.group.help.name: "The name of the new group."
+forms.group.help.name: "Pick a name that is not reserved by official groups (Full, Standard, Restricted, Media)."
 forms.group.label.name: "Group Name"
+forms.group.placeholder.name: "e.g. Media team"
 forms.login.enter_details: "Enter Login Details"
 forms.logs.level_alert: Alert
 forms.logs.level_all: All
@@ -1481,7 +1623,10 @@ license.feature.custom_access_groups: Custom access groups
 license.feature.backups: Backups
 license.feature.certificates: Certificates
 license.feature.advanced_metrics: Advanced metrics
+license.feature.api_control: API Control
+license.feature.assets: Assets
 license.feature.mfa: "MFA (TOTP & passkeys)"
+license.feature.delete_protection: Delete Protection
 license.features_heading: "Activated Features"
 license.flash.api_unreachable: "The license API is unreachable from this host. Check outbound HTTPS to api.runkrate.com, then retry."
 license.flash.change_failed: "License change failed."
@@ -1527,6 +1672,10 @@ license.validity: Validity
 logs.access.infobox_body: "Search sign-in events stored locally: successful and failed web logins and failed API-key authentication. For raw service log files (sshd, Caddy, apps), use Application Logs instead."
 logs.access.infobox_title: "HarmonyUI access audit log"
 logs.access.purpose: "HarmonyUI sign-in audit trail (web login and API key failures)."
+logs.access.firewall_bridge_help: "Suspicious IPs can be reviewed and banned from Firewall → Fail2ban. Click an IP or Ban to open the ban form prefilled."
+logs.access.open_firewall: "Open Firewall / Fail2ban"
+logs.access.ban_ip: Ban
+logs.access.ban_ip_title: "Open Firewall and prepare a Fail2ban ban for this IP"
 logs.application.infobox_body: "Tail a log file path or a systemd journal unit with live refresh and line filtering. Use this to diagnose runtime errors outside the HarmonyUI audit database."
 logs.application.infobox_title: "Service and application logs"
 logs.application.purpose: "Tail log files or systemd journals for apps and services."
@@ -1618,6 +1767,12 @@ monitoring.mounts_details: Size
 monitoring.mounts_kind_physical: "Physical disk"
 monitoring.mounts_kind_virtual: "Virtual disk"
 monitoring.mounts_kind_remote: "Remote mount"
+monitoring.mounts_manage_cloud: "Manage cloud"
+monitoring.mounts_manage_cloud_help: "Open rclone cloud settings for this remote mount."
+monitoring.mounts_open_app_store: "App Store"
+monitoring.mounts_open_app_store_help: "Find rclone in the App Store to manage cloud mounts."
+monitoring.mounts_open_downloads: Downloads
+monitoring.mounts_open_downloads_help: "Open Downloads."
 monitoring.processes: Processes
 monitoring.processes_cpu: CPU%
 monitoring.processes_empty: "No process data."
@@ -1697,6 +1852,8 @@ monitoring.weather.not_configured: "Weather location is not configured."
 monitoring.weather.wind: Wind
 monitoring.widget_flip_hint: "Hover the card for details"
 network.download_speed: "Download Speed"
+network.down_short: Down
+network.up_short: Up
 network.general: Network
 network.interface: Interface
 network.ip_address: "IP Address"
@@ -1709,11 +1866,18 @@ network.upload_speed: "Upload Speed"
 notification.center.empty: "No new notifications."
 notification.center.title: "Notification Center"
 notification.center.open: Open
+notification.center.dismiss: Dismiss
+notification.center.mark_all_read: Mark all read
+notification.center.dispatches: Recent alert dispatches
+notification.center.dispatches_loading: Loading…
+notification.center.dispatches_empty: No alert dispatches yet.
+notification.center.view_history: View delivery history
 notification.center.pending_users.title: "Pending account activations"
 notification.center.pending_users.body: "{count} user(s) waiting for validation in Users."
 notification.center.announcements.title: "Compose announcement"
 notification.center.announcements.body: "Publish a banner for users from Announcements."
 registration.confirm_email_subject: "Please confirm your email address"
+registration.max_users_reached: "This instance has reached its licensed user limit. New accounts cannot be created."
 service.child: "Child Service"
 service.name: "Service Name"
 service.parent: "Parent Service"
@@ -1723,6 +1887,8 @@ settings.access_groups.all_except_monitoring: "Full catalog except monitoring ap
 settings.access_groups.app_count: "{count, plural, one {# app} other {# apps}}"
 settings.access_groups.apps_heading: "Included apps"
 settings.access_groups.categories: "Catalog categories"
+settings.access_groups.categories_help: "Members can install and use catalog apps from these categories."
+settings.access_groups.edit_help: "Adjust catalog categories and Playback requests permissions for this group."
 settings.access_groups.no_apps: "No catalog apps match the selected categories."
 settings.access_groups.no_categories: "No categories"
 settings.access_groups.official_badge: "Official group"
@@ -1740,6 +1906,100 @@ settings.app_listing.enable: "Show apps outside my access group (preview)"
 settings.app_listing.enable_hint: "When enabled, unauthorized categories appear blurred. When disabled, they are hidden."
 settings.available_mounts: "Available mounts"
 settings.backdrop.use_blur: "Use blur backdrop"
+settings.appearance: Appearance
+settings.appearance.intro: "Theme, card density, card chrome, and seasonal logo overlays for your account."
+settings.appearance.saved: "Appearance saved."
+settings.appearance.save_failed: "Could not save appearance."
+settings.appearance.theme: Theme
+settings.appearance.theme.light: Light
+settings.appearance.theme.dark: Dark
+settings.appearance.density: App card density
+settings.appearance.density_help: "Compact packs more apps into the dashboard grid."
+settings.appearance.density.comfortable: Comfortable
+settings.appearance.density.compact: Compact
+settings.appearance.card_chrome: Cards
+settings.appearance.card_chrome.auto: Auto
+settings.appearance.card_chrome.glass: Glass
+settings.appearance.card_chrome.solid: Solid
+settings.appearance.card_chrome_help: "Auto uses glass when you have a wallpaper, and solid cards on a plain background. Glass and Solid override that."
+settings.appearance.card_corners: "Card corners"
+settings.appearance.card_corners.rounded: "Rounded"
+settings.appearance.card_corners.square: "Square"
+settings.appearance.card_corners_help: "Rounded uses soft corners on dashboard widgets and cards; Square uses sharper corners."
+settings.appearance.seasonal.christmas: Christmas
+settings.appearance.seasonal.halloween: Halloween
+settings.appearance.seasonal.none: Off
+settings.appearance.seasonal_help: "Adds a light overlay (hat, spider web) on app icons for your account without changing the logo files."
+settings.appearance.seasonal: "Seasonal logos"
+settings.assets.title: Assets
+settings.assets.purpose: "Manage brand images, logos, avatars, local files, app backup archives, and time-limited share links."
+settings.assets.error.generic: "Asset request failed."
+settings.assets.brand.heading: Brand
+settings.assets.brand.help: "Active logo, favicon, splash, store banner, and backdrop. Upload or reset each slot here."
+settings.assets.brand.reset_confirm: "Reset this brand image to the default?"
+settings.assets.brand.reset_failed: "Failed to reset the brand image."
+settings.assets.brand.reset: "Brand image reset to default."
+settings.assets.brand.upload_failed: "Failed to update the brand image."
+settings.assets.brand.uploaded: "Brand image updated."
+settings.assets.brand.slot.logo: Logo
+settings.assets.brand.slot.favicon: Favicon
+settings.assets.brand.slot.splash: Splash
+settings.assets.brand.slot.store_banner: "Store banner"
+settings.assets.brand.slot.backdrop: Backdrop
+settings.assets.library.heading: "Logos & avatars"
+settings.assets.library.help: "Instance image library under uploads/custom. Upload, preview, delete, or create a share link."
+settings.assets.library.category: Category
+settings.assets.library.category.brand: Logos
+settings.assets.library.category.avatar: Avatars
+settings.assets.library.category.appstore: "Store banners"
+settings.assets.library.category.splashscreen: Splashscreens
+settings.assets.library.category.background: Backdrops
+settings.assets.library.file: Image
+settings.assets.library.empty: "No custom library images yet."
+settings.assets.library.file_required: "Choose an image to upload."
+settings.assets.library.upload_failed: "Failed to upload library image."
+settings.assets.library.uploaded: "Library image uploaded."
+settings.assets.library.delete_confirm: "Delete this library image?"
+settings.assets.library.delete_failed: "Failed to delete library image."
+settings.assets.library.deleted: "Library image deleted."
+settings.assets.avatars.heading: "User avatars"
+settings.assets.avatars.help: "Current avatar assignment for each account."
+settings.assets.avatars.user: User
+settings.assets.avatars.preview: Preview
+settings.assets.avatars.filename: File
+settings.assets.avatars.default: Default
+settings.assets.avatars.empty: "No user avatars found."
+settings.assets.local.heading: "Local files"
+settings.assets.local.help: "Controlled instance asset store for downloadable files (not a general file manager)."
+settings.assets.local.file: File
+settings.assets.local.empty: "No local assets stored yet."
+settings.assets.local.file_required: "Choose a file to upload."
+settings.assets.local.upload_failed: "Failed to upload local asset."
+settings.assets.local.uploaded: "Local asset uploaded."
+settings.assets.local.delete_confirm: "Delete this local asset?"
+settings.assets.local.delete_failed: "Failed to delete local asset."
+settings.assets.local.deleted: "Local asset deleted."
+settings.assets.local.column.name: Name
+settings.assets.local.column.size: Size
+settings.assets.local.column.actions: Actions
+settings.assets.backups.heading: "App backups"
+settings.assets.backups.help: "Unified list of application backup archives. Restore from the Backups page."
+settings.assets.backups.open_restore: "Open Backups"
+settings.assets.backups.restore_link: Restore
+settings.assets.backups.column.restore: Restore
+settings.assets.backups.empty: "No application backup archives found."
+settings.assets.share.heading: "Share links"
+settings.assets.share.help: "Create a signed, time-limited download URL for a brand, library, or local asset. Use Share on any asset above."
+settings.assets.share.note: "Share links are download-only URLs for this instance. They do not move packages between hosts."
+settings.assets.share.action: Share
+settings.assets.share.ttl: "Link lifetime"
+settings.assets.share.copied: "Share link copied to clipboard."
+settings.assets.share.created: "Share link created."
+settings.assets.share.failed: "Failed to create share link."
+settings.assets.hub_heading: "Related"
+settings.assets.hub_help: "Jump to Downloads or profile mount paths."
+settings.assets.hub_downloads: Downloads
+settings.assets.hub_mounts: "Profile · Mounts"
 settings.brand_identity: "Brand Identity"
 settings.datacap.cycle_day_label: "Billing day (1–28)"
 settings.datacap.direction_both: "Both (RX + TX)"
@@ -1771,10 +2031,12 @@ settings.install_path: "Install Path"
 settings.logo: Logo
 settings.logs.absolute_path_hint: "Use an absolute path on this server (e.g. /var/log/nginx/error.log). File reads run via the zen CLI (same NOPASSWD as app installs); only .log and .log.N paths are accepted."
 settings.logs.empty_access_logs: "No access/audit events are stored yet in the Krate database."
-settings.logs.journal_hint: "Uses zen service log (journalctl) for this unit — same NOPASSWD zen rules as the App Store. Auto-refresh repeats the snapshot. Log level in Options still filters lines in the browser."
+settings.logs.journal_hint: "Could not read the journal for this systemd unit. Check that the unit name is correct and the service has recent log output."
 settings.logs.journal_unit_toggle: "Systemd unit (journalctl)"
 settings.logs.placeholder_file: /var/log/nginx/error.log
 settings.logs.placeholder_journal: "radarr@trevor or radarr@trevor.service"
+settings.logs.empty_hint: "Select an installed application or enter a unit / file path, then fetch logs."
+settings.logs.inspector: "Log inspector"
 settings.logs.type.app.manage.add: "App install requested"
 settings.logs.type.app.manage.remove: "App removal requested"
 settings.logs.type.auth.api.failure: "API key auth failure"
@@ -1803,17 +2065,20 @@ settings.pin.error.updating: "Error updating pinned apps."
 settings.pin.no_apps: "No pinned apps available."
 settings.platform.flash_apply_error: "Site settings were saved but platform options could not be applied. Ensure krate-harmony-worker is running and zen NOPASSWD is installed, then try again."
 settings.platform.apt_auto_upgrade: "Auto-upgrade app packages"
-settings.platform.apt_auto_upgrade_help: "When installing or updating apps, refresh APT indexes and upgrade the app’s already-installed packages (zenfw.apt.auto_upgrade in zenfw.conf.local)."
-settings.platform.intro: "Controls zenfw console verbosity, automatic app package upgrades, CLI language, and server timezone (also synced to PHP date.timezone)."
+settings.platform.apt_auto_upgrade_help: "Refresh package indexes and upgrade an app’s installed packages when that app is installed or updated."
+settings.platform.intro: "Host options and the background units that keep this dashboard running."
 settings.platform.locale_region: "Region / timezone"
 settings.platform.locale_region_help: "One setting syncs the machine timezone (timedatectl) and PHP date.timezone in 99-krate.ini."
+settings.platform.options: Host options
+settings.platform.options_help: "Logging, language, timezone, and package upgrade behavior."
+settings.platform.purpose: "Host options and background units for this dashboard."
 settings.platform.timezone: Timezone
-settings.platform.timezone_help: "One setting syncs the machine timezone (timedatectl) and PHP date.timezone in 99-krate.ini."
-settings.platform.title: "Platform (zen / system)"
-settings.platform.zen_language: "zenfw language"
-settings.platform.zen_language_help: "Language for zen and zenfw CLI messages. New languages appear when {lang}/cli/messages.yaml is installed under share/translations."
+settings.platform.timezone_help: "Applies to the server clock and PHP date/time."
+settings.platform.title: Platform
+settings.platform.zen_language: Language
+settings.platform.zen_language_help: "Language used by zen and zenfw CLI messages."
 settings.platform.zen_verbose_log: "Verbose zen logging"
-settings.platform.zen_verbose_log_help: "Writes detailed zen/zenfw output when enabled (zenfw.log.level=verbose in zenfw.conf.local)."
+settings.platform.zen_verbose_log_help: "Show detailed zen/zenfw output in logs."
 settings.rclone.used: "Is Rclone Used ?"
 settings.security: "Security Settings"
 settings.shell: Shell
@@ -1873,12 +2138,106 @@ settings.shell.user_title: "Shell policy — {username}"
 settings.shell.user_warning_not_writable: "/etc/lshell.d/ is not writable by the web user. Re-run setup or set root:www-data mode 2775."
 settings.shell.warning_not_writable: "/etc/lshell.conf is not writable by the web user. Re-run setup or set root:www-data mode 660."
 settings.shell.warning_template_only: "/etc/lshell.conf is not readable by the web user. The editor shows the install template until permissions are fixed."
+settings.services.action.disable: Disable
+settings.services.action.enable: Enable
+settings.services.action.reload: Reload
+settings.services.action.restart: Restart
+settings.services.action.start: Start
+settings.services.action.stop: Stop
+settings.services.col.actions: Actions
+settings.services.col.enabled: Enabled
+settings.services.col.name: Service
+settings.services.col.state: State
+settings.services.column.jobs: Jobs
+settings.services.column.jobs_help: Oneshot units run by a timer or started manually. Idle between runs is expected.
+settings.services.column.services: Services
+settings.services.column.services_help: Long-running workers and the support daemon. Linked chips jump to the related timer or peer.
+settings.services.column.timers: Timers
+settings.services.column.timers_help: Schedulers that trigger matching oneshot jobs. Use the chips to open the paired job.
+settings.services.enabled.no: No
+settings.services.enabled.yes: Yes
+settings.services.empty_group: No units in this column.
+settings.services.heading: Background units
+settings.services.help: "Manage the background services and timers that keep this dashboard running."
+settings.services.kind.oneshot: Job
+settings.services.kind.service: Service
+settings.services.kind.timer: Timer
+settings.services.purpose: "Background services and timers for this dashboard."
+
+settings.services.relation.feeds: Feeds {name}
+settings.services.relation.needs: Needs {name}
+settings.services.relation.reads_from: Reads from {name}
+settings.services.relation.triggered_by: Run by {name}
+settings.services.relation.triggers: Triggers {name}
+settings.services.restart_core: Restart essential workers
+settings.services.restart_core_confirm: "Restart all essential workers now? The Mercure hub will restart first."
+settings.services.state.active: Active
+settings.services.state.failed: Failed
+settings.services.state.inactive: Inactive
+settings.services.state.missing: Not installed
+settings.services.status.action_failed: Service action failed.
+settings.services.status.action_ok: "{action} completed for {id}."
+settings.services.status.load_failed: Could not load background services.
+settings.services.status.loading: Loading background services…
+settings.services.status.ready: Status refreshed.
+settings.services.status.restart_core_failed: Could not restart essential workers.
+settings.services.status.restart_core_ok: Essential workers restarted.
+settings.services.status.restarting_core: Restarting essential workers…
+settings.services.status.working: "Running {action} on {id}…"
+settings.services.summary.active: Active
+settings.services.summary.failed: Failed
+settings.services.summary.inactive: Inactive
+settings.services.title: Background units
+settings.services.unit.app_status_mercure: App status Mercure publisher
+settings.services.unit.app_status_mercure_help: Publishes per-user app status topics over Mercure.
+settings.services.unit.app_statusd: App status daemon
+settings.services.unit.app_statusd_help: Writes the app-status snapshot used by Fleet and the dashboard.
+settings.services.unit.downloads_mercure: Downloads Mercure publisher
+settings.services.unit.downloads_mercure_help: Publishes per-user downloads snapshots over Mercure for the dashboard widget.
+settings.services.unit.harmony_worker: Harmony worker
+settings.services.unit.harmony_worker_help: Messenger consumer for App Store and detached zen jobs.
+settings.services.unit.mercure: Mercure hub
+settings.services.unit.mercure_help: Real-time hub for telemetry and app-status topics.
+settings.services.unit.playback_history: Playback history timer
+settings.services.unit.playback_history_help: Schedules the playback history oneshot when enabled in Playback settings.
+settings.services.unit.playback_history_job: Playback history job
+settings.services.unit.playback_history_job_help: Oneshot run by the history timer (harmony:playback:history).
+settings.services.unit.playback_maintain: Playback maintain timer
+settings.services.unit.playback_maintain_help: Schedules the playback maintain oneshot.
+settings.services.unit.playback_maintain_job: Playback maintain job
+settings.services.unit.playback_maintain_job_help: Oneshot run by the maintain timer (harmony:playback:maintain).
+settings.services.unit.playback_throttle: Playback throttle timer
+settings.services.unit.playback_throttle_help: Schedules the playback throttle oneshot.
+settings.services.unit.playback_throttle_job: Playback throttle job
+settings.services.unit.playback_throttle_job_help: Oneshot run by the throttle timer (harmony:playback:throttle).
+settings.services.unit.support: Remote support
+settings.services.unit.support_help: Audited support session daemon (start/stop only from this page).
+settings.services.unit.telemetry_mercure: Telemetry Mercure publisher
+settings.services.unit.telemetry_mercure_help: Publishes widget telemetry snapshots over Mercure.
+settings.services.unit.widget_monitord: Widget telemetry daemon
+settings.services.unit.widget_monitord_help: Writes the widget telemetry snapshot for the dashboard.
 settings.smtp: "Email"
 settings.smtp.flash.saved: "Email settings were saved successfully."
 settings.smtp.flash.save_failed: "Could not save email settings. Check that krate-harmony-worker is running, then retry."
 settings.smtp.flash.test_failed: "Could not send the test email. Check the transport settings and try again."
 settings.smtp.flash.test_sendmail_timeout: "Local sendmail timed out (often blocked outbound TCP/25). Switch to SMTP/SMTPS with a relay, or ensure the MTA can deliver."
 settings.smtp.flash.test_sent: "Test email sent successfully. Check the inbox for the signed-in account."
+settings.smtp.templates.title: Email templates
+settings.smtp.templates.help: "Pick a template, then preview placeholders, send a test to your admin email, or edit the stored copy. Transport test stays in the buttons below."
+settings.smtp.templates.welcome: Welcome
+settings.smtp.templates.password_reset: Password reset
+settings.smtp.templates.registration_confirm: Registration confirm
+settings.smtp.templates.registration_confirm_body_note: "Body uses the built-in confirmation HTML template (only the subject is customizable)."
+settings.smtp.templates.preview: Preview
+settings.smtp.templates.send_test: Send test
+settings.smtp.templates.edit: Edit
+settings.smtp.templates.select_label: Template
+settings.smtp.delivery_log: Delivery log
+settings.smtp.delivery_at: When
+settings.smtp.delivery_kind: Kind
+settings.smtp.delivery_to: To
+settings.smtp.delivery_subject: Subject
+settings.smtp.delivery_status: Status
 settings.smtp.flash.test_sent_local: "Test message accepted by local sendmail (queued). Actual delivery still needs outbound port 25 or an SMTP relay."
 settings.smtp.infobox_body: "Configure the mailer HarmonyUI uses for account verification, password reset, and notifications. Save transport settings, then send a test email to confirm authentication and delivery."
 settings.smtp.infobox_title: "Outgoing email"
@@ -1959,6 +2318,17 @@ system.update.changelog_subtitle: "Release notes for the version currently runni
 system.update.changelog_view_next: "View update changelog ({version})"
 system.update.changelog_when_available: "Check for updates to see the changelog when a new version is available."
 system.update.channel: Channel
+system.update.channel_heading: Update channel
+system.update.channel_help: "Choose stable (main) or beta releases. The beta channel is limited to Beta and Dev licenses; other licenses stay on main (automatic fallback)."
+system.update.channel_main: Main (stable)
+system.update.channel_main_note: "Main tracks stable releases recommended for production hosts."
+system.update.channel_beta: Beta
+system.update.channel_beta_note: "Earlier builds. Beta and Dev licenses only; Free/Pro fall back to Main."
+system.update.channel_save: Save channel
+system.update.channel_saving: Saving channel…
+system.update.channel_saved: Update channel saved.
+system.update.channel_failed: Failed to save update channel.
+system.update.channel_invalid: Choose main or beta.
 system.update.check_error_title: "KRATE update check failed"
 system.update.checking: "Checking for updates…"
 system.update.confirm: "Update now"
@@ -2019,9 +2389,29 @@ terminal.unlock.expires: "Unlocked · ~{minutes} min left"
 terminal.unlock.reconnect: Reconnect
 terminal.unlock.required: "Terminal is locked. Unlock with your password first."
 terminal.unlock.locked_idle: "Terminal locked after inactivity."
-
+terminal.unlock.reattach_hint: "Unlock is still valid — connect to open a fresh shell, or reconnect after a disconnect without entering your password again."
+terminal.unlock.reconnect_banner: "Shell disconnected. Reconnect while unlock is active, or end the session to lock again."
+terminal.users_link: Users
+terminal.sessions.title: Active shells
+terminal.sessions.help: Your web terminal sessions on this host (user, start directory, idle time).
+terminal.sessions.empty: No terminal sessions right now.
+terminal.sessions.loading: Loading sessions…
+terminal.sessions.user: User
+terminal.sessions.cwd: cwd
+terminal.sessions.idle: "Idle {seconds}"
+terminal.sessions.idle_active: Active
+terminal.sessions.alive: Alive
+terminal.sessions.dead: Stopped
+terminal.sessions.attach: Reconnect
+terminal.sessions.signal: SIGTERM
+terminal.sessions.kill: Kill
 terminal.kill: End session
 terminal.kill.done: "Terminal session ended."
+terminal.kill.confirm: "End this terminal session and lock the console?"
+terminal.signal.term: SIGTERM
+terminal.signal.term_help: Send SIGTERM to the shell helper (gentle stop).
+terminal.signal.term_done: "SIGTERM sent to the terminal session."
+terminal.signal.kill: Kill
 terminal.clipboard.toolbar: Clipboard
 terminal.clipboard.copy: Copy
 terminal.clipboard.cut: Cut
@@ -2178,6 +2568,7 @@ user.auth.back_to_login: "Back to login"
 user.auth.forgot_password: "Forgot Password ?"
 user.auth.login: Login
 user.auth.logout: Logout
+user.auth.logout_confirm: Sign out of this session?
 user.auth.no_account: "Don't have an account yet?"
 user.auth.register: "Create an account"
 user.auth.register_admin: "An administrator will approve the account before you can sign in."
@@ -2197,6 +2588,10 @@ user.preferences.flash.validation_error: "Some preferences could not be saved. P
 user.preferences.flash.zen_language_override_failed: "Your interface language was saved, but the CLI language override could not be updated."
 user.profile.my: "My Profile"
 user.profile.change_password: "Change your password"
+user.security.heading: "Security"
+user.security.open: "Account security"
+user.security.page_title: "Account security"
+user.security.purpose: "Change your password, manage two-factor authentication and passkeys, and review signed-in sessions."
 user.registered_at: "Registered At"
 user.registration_ip: "Registration IP"
 user.routing.site_host_missing: "Set the site root URL in General settings or DOMAIN in Caddy (/etc/caddy/environment) before enabling subdomain routing."
@@ -2319,6 +2714,8 @@ user.vault.copy: Copy
 user.vault.entry.master: "KRATE master password"
 user.vault.error_password_required: "Password is required."
 user.vault.heading: "Password vault"
+user.vault.hint_app_settings: "App settings on the dashboard"
+user.vault.hint_downloads: "Used for Downloads"
 user.vault.infobox_body: "View passwords stored for your account and installed applications. Values stay hidden until you confirm with your HarmonyUI login password."
 user.vault.infobox_title: "Saved credentials"
 user.vault.intro: "View passwords stored for your account and installed applications. Values stay hidden until you confirm with your login password."
@@ -2346,7 +2743,8 @@ user.widgets.cancel: Cancel
 user.widgets.catalog_type.alerts: Alerts
 user.widgets.catalog_type.backups: Backups
 user.widgets.catalog_type.calendar: Calendar
-user.widgets.catalog_type.clients: Clients
+user.widgets.catalog_type.clients: "Downloads"
+user.widgets.catalog_type.fleet: Fleet
 user.widgets.catalog_type.clock: Clock
 user.widgets.catalog_type.cpu: CPU
 user.widgets.catalog_type.datacap: "Data cap"
@@ -2368,7 +2766,7 @@ user.widgets.catalog_type.uptime: Uptime
 user.widgets.catalog_type.vpn: VPN
 user.widgets.catalog_type.weather: Weather
 user.widgets.column_width: "{count, plural, =1 {1 col.} other {# cols}}"
-user.widgets.columns_hint: "Width on one row of the dashboard grid (6 columns per row on large screens)"
+user.widgets.columns_hint: "Width on one row of the dashboard grid (10 columns per row on large screens)"
 user.widgets.custom_widgets_heading: "Individual widgets"
 user.widgets.custom_widgets_intro: "When Custom is selected, tick the widgets to show on your home dashboard."
 user.widgets.dashboard_order.hint: "Move items up/down to change placement order on dashboard."
@@ -2385,12 +2783,12 @@ user.widgets.dashboard_order.title: "Reorder dashboard widgets"
 user.widgets.dashboard_row2_summary: "More widgets"
 user.widgets.display_heading: "Dashboard display"
 user.widgets.flash_csrf: "Your session expired. Please try again."
-user.widgets.flash_grid_overflow: "This selection does not fit in at most two dashboard rows (6 columns per row on large screens). Remove widgets or pick narrower widths."
+user.widgets.flash_grid_overflow: "This selection does not fit in at most two dashboard rows (10 columns per row on large screens). Remove widgets or pick narrower widths."
 user.widgets.flash_none_selected: "Select at least one widget."
 user.widgets.flash_saved: "Dashboard widgets updated."
 user.widgets.flash_status_navbar_purged: "Clock, weather and calendar card widgets were removed because the status bar is enabled."
 user.widgets.heading: "Dashboard widgets"
-user.widgets.hint_grid_overflow: "Use at most two rows of 6 columns (wide widgets count as 3). Adjust your selection."
+user.widgets.hint_grid_overflow: "Use at most two rows of 10 columns (wide widgets count as 3). Adjust your selection."
 user.widgets.hint_none_selected: "Select at least one widget."
 user.widgets.grid_preview: "Dashboard preview"
 user.widgets.grid_preview_empty: "Select widgets to preview how they fit on the home grid."
@@ -2422,7 +2820,7 @@ user.widgets.row2_collapsible: "Collapse extra widgets into a dropdown"
 user.widgets.row2_collapsible_help: "When enabled, widgets beyond the first row are hidden behind a dropdown on the dashboard. When disabled, all widgets are always visible."
 user.widgets.save: "Save selection"
 user.widgets.selector_heading: "Widgets to show"
-user.widgets.selector_intro: "Tick the widgets to show. The home dashboard fits at most two rows of 6 columns (wide widgets use 3)."
+user.widgets.selector_intro: "Tick the widgets to show. The home dashboard fits at most two rows of 10 columns (wide widgets use 3)."
 user.widgets.status_navbar: "Show weather, date and clock in the top bar"
 user.widgets.status_navbar.aria: "Weather, date and time"
 user.widgets.status_navbar.calendar_aria: Date
@@ -2488,7 +2886,19 @@ playback.throttle.overheadPercent: "Stream safety margin (%)"
 playback.throttle.fallbackStreamMbps: "Unknown stream bitrate (Mbps)"
 playback.throttle.restoreDelaySeconds: "Hold after playback ends (seconds)"
 playback.throttle.include_lan: "Also reserve bandwidth for LAN streams"
+playback.throttle.session_weights_help: "Optional multipliers on reserved stream bitrate by locality (default 1). Higher WAN weight reserves more upload for remote viewers."
+playback.throttle.session_weight_lan: LAN reservation weight
+playback.throttle.session_weight_wan: WAN reservation weight
 playback.throttle.clients: "Clients to manage"
+playback.throttle.weight: Weight
+playback.throttle.client_weights_help: "Optional priority between selected clients (default 1). Higher weight gets a larger share of the remaining budget."
+playback.throttle.quiet_hours.enabled: Quiet hours
+playback.throttle.quiet_hours.help: "During this window, use quieter upload and download budgets while throttle is on. Does not block remote sessions."
+playback.throttle.quiet_hours.start: Start hour (0–23)
+playback.throttle.quiet_hours.end: End hour (0–23)
+playback.throttle.quiet_hours.uploadMbps: Quiet upload budget (Mbps)
+playback.throttle.quiet_hours.downloadMbps: Quiet download budget (Mbps)
+playback.automation.reason.quiet_hours: Quiet-hours budgets active
 playback.throttle.status.disabled: Throttle off
 playback.throttle.status.disabled_help: Intelligent throttling is disabled.
 playback.throttle.status.active: Throttle active
@@ -2862,6 +3272,11 @@ playback.settings.capacity.open_live: "Open Live capacity"
 playback.settings.capacity.gpu_warn: "GPU warn %"
 playback.settings.capacity.gpu_critical: "GPU critical %"
 playback.settings.capacity.hw_slot_warn: "HW transcoder slot capacity"
+playback.settings.capacity.admission_action: "When capacity is saturated"
+playback.settings.capacity.admission_notify: "Notify only"
+playback.settings.capacity.admission_stop_heaviest: "Stop heaviest transcode"
+playback.settings.capacity.admission_stop_newest: "Stop newest transcode"
+playback.settings.capacity.admission_help: "Fires when HW transcoder slots are full or GPU is critical with an active transcode. Notify leaves streams running; stop actions free one slot."
 playback.history.continuity_tip: "Tip: Continuity can recommend a better copy when a stream is transcoding."
 playback.mirror.error.mirror_invalid: "Mirror request was invalid."
 playback.mirror.error.mirror_upstream: "Upstream media server rejected the mirror."
@@ -3004,13 +3419,27 @@ security.passkey.error_origin: "This browser refused the passkey. Use HTTPS and 
 security.passkey.error_insecure: "Passkeys need HTTPS. This page is not secure (HTTP) — open the site with https:// and a domain name."
 security.passkey.error_ip: "Passkeys cannot use a raw IP address. Open the site with its HTTPS domain name (not 37.x.x.x)."
 security.passkey.error_domain_required: "Passkeys require a configured public domain name (HTTPS). Configure DNS/certificates first."
+security.passkey.inventory_title: Registered devices
+security.passkey.inventory_help: Name, last used, and revoke for each passkey.
+security.passkey.gate_title: Passkeys need a public HTTPS domain
+security.passkey.gate_help: Passkeys stay unavailable until this host uses a real domain name with TLS (not a raw IP or localhost).
+security.passkey.gate_cta: Open certificates
+security.passkey.gate_admin: Ask an admin with certificate access to configure DNS and TLS first.
 monitoring.health.label: "Host health"
 monitoring.health.grade_healthy: "Healthy"
 monitoring.health.grade_degraded: "Degraded"
+monitoring.health.grade_warning: "Warning"
 monitoring.health.grade_critical: "Critical"
 monitoring.health.grade_unknown: "Unknown"
 monitoring.health.detail: "CPU {cpu}% · RAM {ram}% · Disk {disk}% · {alerts, plural, =0 {no alerts} one {# alert} other {# alerts}}"
 monitoring.health.fetch_failed: "Could not load host health score."
+monitoring.health.explain: "Why this score"
+monitoring.health.factors_none: "No active penalties — host looks healthy."
+monitoring.health.open_rule: "Open rule"
+monitoring.health.factor.cpu: "CPU usage"
+monitoring.health.factor.ram: "Memory usage"
+monitoring.health.factor.disk: "Disk usage"
+monitoring.health.factor.telemetry_missing: "Telemetry unavailable"
 settings.notifications: "Notifications"
 settings.notifications.purpose: "Host notification rules for CPU, disk, and SMART via email or Discord."
 settings.notifications.intro: "When enabled, the host timer evaluates rules about every minute and notifies configured channels (with cooldown). Requires advanced metrics."
@@ -3023,6 +3452,12 @@ settings.notifications.last_run.none: "No dispatch yet."
 settings.notifications.test.email: "Test email"
 settings.notifications.test.discord: "Test Discord"
 settings.notifications.test.all: "Test enabled channels"
+settings.notifications.broadcast: Broadcast to all channels
+settings.notifications.broadcast_force: Bypass quiet hours
+settings.notifications.broadcast.empty: Enter a title or detail before broadcasting.
+settings.notifications.broadcast.confirm: Send this message to all enabled channels?
+settings.notifications.broadcast.ok: Broadcast sent to enabled channels.
+settings.notifications.broadcast.failed: Broadcast failed.
 settings.notifications.test.ok: "Test notification sent."
 settings.notifications.test.failed: "Test notification failed."
 settings.notifications.enabled: "Enable notifications"
@@ -3042,8 +3477,25 @@ settings.notifications.smart_failed: "Notify on SMART failed"
 settings.notifications.smart_unknown: "Notify on SMART unknown"
 settings.notifications.flash.saved: "Notification rules saved."
 troubleshooting.section.diagnostics: "Diagnostics bundle"
-troubleshooting.section.diagnostics_help: "Download a zip with license overview, support status, readable logs, and Caddy snippets (secrets redacted) for support tickets."
+troubleshooting.section.diagnostics_help: "Choose what to pack (all on by default), then download a zip for support tickets. Secrets in Caddy env are redacted."
+troubleshooting.diagnostics.switches_help: "Toggle sections to include in the zip. Suggested items for the current host health stay checked when you open this page."
+troubleshooting.diagnostics.select_suggested: "Select suggested"
+troubleshooting.diagnostics.select_all: "Select all"
 troubleshooting.diagnostics.download: "Download diagnostics zip"
+troubleshooting.diagnostics.busy: "Building diagnostics zip…"
+troubleshooting.diagnostics.inclusion.manifest: "Bundle manifest"
+troubleshooting.diagnostics.inclusion.license_overview: "License overview (sanitized)"
+troubleshooting.diagnostics.inclusion.support_status: "Support session status"
+troubleshooting.diagnostics.inclusion.host_health: "Host health score snapshot"
+troubleshooting.diagnostics.inclusion.hardware_inventory: "Hardware inventory snapshot"
+troubleshooting.diagnostics.inclusion.fail2ban_status: "Fail2ban status + ledger"
+troubleshooting.diagnostics.copy_blurb: "Copy ticket summary"
+troubleshooting.diagnostics.blurb_copied: "Ticket summary copied"
+troubleshooting.diagnostics.blurb_failed: "Could not copy ticket summary"
+troubleshooting.diagnostics.inclusion.alert_last_run: "Alert dispatch last-run"
+troubleshooting.diagnostics.inclusion.systemd_units: "Relevant systemd unit status"
+troubleshooting.diagnostics.inclusion.application_logs: "Application / job log tails"
+troubleshooting.diagnostics.inclusion.caddy_config: "Caddy config snippets (redacted)"
 troubleshooting.audit_diagnostics_bundle: "Downloaded diagnostics bundle"
 settings.notifications.certificates_enabled: "TLS certificates"
 settings.notifications.certificates_days: "Days before expiry"
@@ -3058,26 +3510,52 @@ app.store.job.cancel_requested: "Cancel requested…"
 app.store.job.cancel_failed: "Could not cancel the job."
 app.store.job.cancelled: "Job cancelled."
 app.store.job.already_running: "A job is already running for this app."
+app.store.job.stage.queued: "Queued"
+app.store.job.stage.preparing: "Preparing"
+app.store.job.stage.downloading: "Downloading"
+app.store.job.stage.installing: "Installing"
+app.store.job.stage.finishing: "Finishing"
 command_palette.placeholder: "Type a command or search…"
 command_palette.hint: "↑↓ navigate · Enter open · Esc close"
 command_palette.empty: "No matches"
 command_palette.group.navigation: "Navigation"
 command_palette.group.apps: "Apps"
 command_palette.group.actions: "Actions"
+command_palette.group.frequent: "Frequent"
 command_palette.home: "Dashboard"
 command_palette.open_modal: "Open"
+command_palette.open_downloads: "Open downloads"
+command_palette.open_notifications: "Open notifications"
+command_palette.open_diagnostics: "Troubleshooting · Diagnostics"
+command_palette.open_users: "Open users"
+command_palette.restart_app: "Restart {name}"
+command_palette.restart_hint: "Restart service"
+command_palette.open_bell: "Bell"
 downloads.title: "Downloads"
+dashboard.fleet.label: "Fleet"
+dashboard.fleet.health: "Health: {status}"
+dashboard.fleet.jobs: "{count, plural, =0 {No jobs} one {# job} other {# jobs}}"
+dashboard.fleet.torrents: "{count, plural, =0 {No torrents} one {# torrent} other {# torrents}}"
+dashboard.fleet.open: "Open Fleet"
+dashboard.fleet.downloads: "Downloads"
 downloads.section: "Activity"
 downloads.purpose: "Live speeds and active transfers from your torrent and NZB clients."
 downloads.intro: "Activity from installed download clients (qBittorrent, SABnzbd, NZBGet, and more)."
 downloads.open_fleet: "Open Fleet"
-downloads.torrents.title: "Torrents"
+downloads.torrents.empty_filtered: "No transfers match this filter."
+downloads.transfers.empty_nzb: "No NZB downloads in the queue."
+downloads.transfers.empty_hoster: "No hoster downloads in the queue."
+downloads.torrents.title: "Transfers"
 downloads.torrents.pause: "Pause"
 downloads.torrents.resume: "Resume"
 downloads.torrents.stop: "Stop"
-downloads.torrents.empty: "No torrents yet."
+downloads.torrents.empty: "No transfers yet."
+downloads.torrents.col.progress: "Progress"
+downloads.torrents.col.dl: "DL"
+downloads.torrents.col.ul: "UL"
+downloads.torrents.col.eta: "ETA"
 downloads.torrents.col.name: "Name"
-downloads.torrents.col.state: "State"
+downloads.torrents.col.state: "Status"
 downloads.torrents.col.size: "Size"
 downloads.torrents.col.ratio: "Ratio"
 downloads.torrents.col.peers: "Peers"
@@ -3128,6 +3606,37 @@ downloads.filters.all: "All"
 downloads.filters.active: "Active"
 downloads.filters.idle: "Idle"
 downloads.filters.error: "Errors"
+
+downloads.native.clients_count: "{count, plural, one {# client} other {# clients}}"
+downloads.native.no_transfers: "No transfers to show."
+downloads.native.empty: "No download clients installed."
+downloads.native.open_client: "Open"
+downloads.native.open_apps: "Open dashboard apps"
+downloads.native.show_detail: "Details"
+downloads.native.detail_help: "Live status from installed clients on this host."
+downloads.native.detail_title: "Download clients"
+downloads.native.title: "Downloads"
+downloads.filters.downloading: "Downloading"
+downloads.filters.seeding: "Seeding"
+downloads.filters.paused: "Paused"
+downloads.filters.stopped: "Stopped"
+downloads.intro_fleet: "Live transfers from Fleet, with NZB clients alongside."
+downloads.widget.search: "Search by name"
+downloads.widget.quick_view: "Quick view"
+downloads.widget.show_all: "Show all"
+downloads.widget.collapse: "Collapse"
+downloads.widget.close: "Close"
+downloads.widget.open_page: "Downloads page"
+downloads.widget.active: "{count, plural, =0 {Active: 0} one {Active: #} other {Active: #}}"
+downloads.widget.no_transfers: "No active transfers."
+downloads.widget.fleet_inactive: "Enable Fleet to monitor transfers in this widget."
+downloads.widget.enable_fleet: "Enable Fleet"
+
+fleet.widget.title: "Fleet"
+downloads.widget.queue: "Queue"
+downloads.widget.remaining: "Remaining"
+downloads.widget.eta: "ETA"
+downloads.widget.nzb_active: "{count, plural, one {# NZB} other {# NZB}}"
 downloads.updated.just_now: "Updated just now"
 downloads.updated.seconds: "Updated {count}s ago"
 downloads.updated.minutes: "Updated {count}m ago"
@@ -3136,7 +3645,9 @@ settings.notifications.quiet_hours: Quiet hours
 settings.notifications.quiet_hours_start: Quiet hours start (hour 0–23)
 settings.notifications.quiet_hours_end: Quiet hours end (hour 0–23)
 security.impersonation.switch: Impersonate
-security.impersonation.banner: "You are impersonating {user}."
+security.impersonation.badge: Impersonating
+security.impersonation.banner: "You are viewing the dashboard as {user}."
+security.impersonation.as_admin: "Admin session: {admin}"
 security.impersonation.exit: Exit impersonation
 security.delete_protection.title: Delete Protection
 security.delete_protection.help: Block destructive app removals and large media deletes when enabled.
@@ -3156,11 +3667,64 @@ logs.admin_audit.col.actor: Actor
 logs.admin_audit.col.ip: IP
 logs.admin_audit.col.context: Context
 logs.admin_audit.empty: No audit events yet.
+logs.timeline.title: Event log
+logs.timeline.purpose: Merged host events from admin actions, sign-ins, firewall, notifications, and mail. Search events and ban suspicious IPs.
+logs.timeline.help: Newest events first by default. Click a column header to sort. Filter by source, search the loaded rows, and Ban opens Firewall with the IP ready.
+logs.timeline.filter: Source
+logs.timeline.source.all: All sources
+logs.timeline.source.audit: Admin audit
+logs.timeline.source.access: Sign-in activity
+logs.timeline.source.fail2ban: Firewall ledger
+logs.timeline.source.notifications: Notifications
+logs.timeline.source.mail: Mail delivery
+logs.timeline.col.at: Time
+logs.timeline.col.source: Source
+logs.timeline.col.severity: Severity
+logs.timeline.col.summary: Summary
+logs.timeline.col.detail: Detail
+logs.timeline.col.link: Link
+logs.timeline.col.actions: Actions
+logs.timeline.open: Open
+logs.timeline.ban_ip: Ban
+logs.timeline.ban_ip_title: "Open Firewall and prepare a Fail2ban ban for this IP"
+logs.timeline.open_firewall: "Open Firewall / Fail2ban"
+logs.timeline.load_failed: "Failed to load the event log."
+logs.timeline.loading: Loading…
+logs.timeline.empty: No events yet.
+logs.timeline.export_jsonl: "Export JSONL"
+logs.timeline.export_csv: "Export CSV"
+command_palette.firewall_ledger: Firewall ledger
+command_palette.firewall_jail_matrix: Fail2ban jail matrix
+command_palette.firewall_allowlist: Fail2ban allowlist
+command_palette.firewall_ban_form: Fail2ban ban form
+command_palette.notifications_history: Notifications history
 command_palette.playback_sessions: Playback · Live sessions
+command_palette.playback_intelligence: Playback · Intelligence
 command_palette.host_health: Host health / Delete Protection
+command_palette.raid_storage: RAID storage
+command_palette.bandwidth: Bandwidth / vnStat
 backups.restore.action: Restore
 backups.restore.confirm: Restore this archive over the live application data? The service may restart.
+backups.restore.preview_intro: Restore preview (nothing has been written yet).
+backups.restore.preview_wipe: Live application data will be replaced by this archive.
+backups.restore.preview_restart: The application service will restart as part of restore.
+backups.restore.preview_caddyfrag: A proxy fragment sidecar will be restored with the archive.
+backups.restore.preview_no_caddyfrag: No proxy fragment sidecar was found next to this archive.
+backups.restore.preview_manifest: A backup manifest sidecar is present.
 backups.restore.done: Application backup restored.
+backups.restore.system_done: System backup restored. Services may need a restart.
+backups.restore.confirm_system: "Restore this system archive over live host paths (config, state, web data, proxy)? Services may need a restart afterward."
+backups.restore.done_stages: "Restore finished: {stages}"
+backups.restore.failed_stages: "Restore failed ({stages}): {detail}"
+backups.restore.stage.stop: Stop service
+backups.restore.stage.wipe: Replace live data
+backups.restore.stage.extract: Extract archive
+backups.restore.stage.caddyfrag: Restore proxy fragment
+backups.restore.stage.start: Start service
+backups.restore.stage.restore: Restore
+backups.sidecar.caddyfrag: Proxy fragment
+backups.sidecar.manifest: Manifest
+backups.error.preview_failed: Could not preview this restore.
 backups.create.action: Backup now
 backups.create.running: Creating application backup…
 backups.create.done: Application backup created.
@@ -3170,6 +3734,17 @@ notification.center.disk_quota.title: Disk quota nearly full
 notification.center.disk_quota.body: "You are using {percent}% of your disk quota."
 downloads.torrents.col.path: Path
 downloads.torrents.open_folder: Open folder
+downloads.nzb.title: NZB queue
+downloads.nzb.empty: No NZB downloads in the queue.
+downloads.nzb.col.name: Name
+downloads.nzb.col.client: Client
+downloads.nzb.col.state: State
+downloads.nzb.col.percent: "%"
+downloads.nzb.col.rate: Rate
+downloads.nzb.dashboard: "{count, plural, =0 {No NZB} one {# NZB} other {# NZB}}"
+downloads.nzb.strip: "{count, plural, =0 {NZB / hoster · idle} one {NZB / hoster · # active} other {NZB / hoster · # active}}"
+downloads.torrents.bulk_hint: Select torrents to enable bulk actions.
+downloads.torrents.select_all: Select all
 security.geo_lock.title: Login geo-lock
 security.geo_lock.help: Restrict interactive login (password, passkey, TOTP) to allowed countries. API keys and JWT login are not affected. Empty allowlist with geo-lock enabled blocks all public IPs.
 security.geo_lock.enabled: Enable login geo-lock
@@ -3180,11 +3755,36 @@ security.geo_lock.unknown_allow: Allow (fail-open)
 security.geo_lock.unknown_deny: Deny (fail-closed)
 security.geo_lock.saved: Login geo-lock settings saved.
 security.geo_lock.blocked: Sign-in from your location is not allowed on this host.
+security.geo_lock.summary.countries: Countries
+security.geo_lock.summary.unknown: Unknown
+security.geo_lock.summary.private: Private
+security.geo_lock.summary.denials: Denied logins
+security.sessions.title: Active sessions
+security.sessions.help: Devices signed in to the web panel. Revoke a session to sign it out immediately.
+security.sessions.empty: No sessions recorded yet.
+security.sessions.loading: Loading…
+security.sessions.current: Current
+security.sessions.last_seen: Last seen
+security.sessions.revoke: Revoke
+security.sessions.revoke_confirm: Revoke this session?
+security.sessions.revoke_others: Sign out other devices
+security.sessions.revoke_others_confirm: Revoke all other sessions? You will stay signed in on this device.
+security.sessions.revoke_others_done: "Signed out {count} other session(s)."
+security.sessions.force_logout_title: Force logout other sessions
+security.sessions.force_logout_help: Immediately revoke every other signed-in device while keeping this browser active. The action is audited.
+users.force_logout.confirm: Force logout this user on all devices?
+settings.notifications.history.title: Recent notifications
+settings.notifications.history.empty: No notification history yet.
+settings.notifications.history.loading: Loading…
+settings.notifications.history.force: force quiet
+command_palette.open_downloads_nzb: Downloads · NZB
+playback.settings.geoip.blocked_live: "{count, plural, one {# live session outside allowlist} other {# live sessions outside allowlist}}"
 settings.notifications.channel_webhook: Generic HTTPS webhook
 settings.notifications.webhook_url: Webhook URL (HTTPS JSON POST)
 settings.notifications.test.webhook: Test webhook
 troubleshooting.storage_cockpit.title: Storage health (SMART / RAID)
-troubleshooting.storage_cockpit.help: Read-only view from the host telemetry snapshot. No mdadm management from this panel.
+troubleshooting.storage_cockpit.help: Live view from the host telemetry snapshot, including RAID rebuild progress when available.
+troubleshooting.storage_cockpit.help_manage: Licensed hosts can also create and format software RAID arrays below.
 troubleshooting.storage_cockpit.smart: SMART disks
 troubleshooting.storage_cockpit.pools: RAID / ZFS / Btrfs
 troubleshooting.storage_cockpit.loading: Loading snapshot…
@@ -3192,22 +3792,85 @@ troubleshooting.storage_cockpit.updated: Updated from telemetry snapshot.
 troubleshooting.storage_cockpit.empty_smart: No SMART disks in snapshot.
 troubleshooting.storage_cockpit.empty_pools: No RAID/ZFS/Btrfs pools in snapshot.
 troubleshooting.hardware_lite.thermals: Thermals
+troubleshooting.hardware_inventory.title: "Hardware health"
+troubleshooting.hardware_inventory.help: "Platform, CPU, memory, fans, voltages, disk temps, ECC, and writeback from sysfs/proc (read-only)."
+troubleshooting.hardware_inventory.fetch_failed: Could not load hardware inventory.
+troubleshooting.hardware_inventory.product: Product
+troubleshooting.hardware_inventory.cpu_mem: "CPU / memory"
+troubleshooting.hardware_inventory.fans: Fans
+troubleshooting.hardware_inventory.vuln_name: Vulnerability
+troubleshooting.hardware_inventory.vuln_state: State
+troubleshooting.hardware_inventory.vulns_empty: No vulnerability sysfs entries.
+troubleshooting.hardware_inventory.throttle_events: Throttle events
+troubleshooting.hardware_inventory.rapl_yes: RAPL present
+troubleshooting.hardware_inventory.rapl_no: RAPL absent
 troubleshooting.hardware_lite.help: Read-only sensors from the telemetry snapshot (no fan RPM inventory yet).
 troubleshooting.hardware_lite.sensor: Sensor
 troubleshooting.hardware_lite.kind: Kind
 troubleshooting.hardware_lite.temp: Temp
 troubleshooting.hardware_lite.empty_thermals: No thermal sensors in snapshot.
-troubleshooting.bandwidth_history.title: Bandwidth history (24h)
-troubleshooting.bandwidth_history.help: Rolling totals from persisted NIC samples (vnStat-lite).
+troubleshooting.bandwidth_history.title: Bandwidth history
+troubleshooting.bandwidth_history.help: Prefers vnStat day/month totals when installed; otherwise rolling 24h NIC samples.
 troubleshooting.bandwidth_history.loading: Loading bandwidth history…
 troubleshooting.bandwidth_history.updated: Updated from persisted samples.
 troubleshooting.bandwidth_history.summary: "{interface}: ↓ {rx} · ↑ {tx} ({hours}h window)"
+troubleshooting.bandwidth_history.summary_period: "{interface}: ↓ {rx} · ↑ {tx} ({period})"
+troubleshooting.bandwidth_history.period_day: Day
+troubleshooting.bandwidth_history.period_hour: Hour
+troubleshooting.bandwidth_history.chart: Bandwidth series
+troubleshooting.bandwidth_history.scrub: Scrub
+troubleshooting.bandwidth_history.period_month: Month
+troubleshooting.bandwidth_history.month_unavailable: Month totals need vnStat on the host.
+troubleshooting.bandwidth_history.source_vnstat: "Source: vnStat JSON."
+troubleshooting.bandwidth_history.source_samples: "Source: persisted 24h NIC samples."
+troubleshooting.raid_manage.title: Software RAID
+troubleshooting.raid_manage.help: Detect candidate disks, create an mdadm array, then format and mount it. Destructive actions are audited.
+troubleshooting.raid_manage.detect: Detect disks
+troubleshooting.raid_manage.create: Create array
+troubleshooting.raid_manage.format: Format & mount
+troubleshooting.raid_manage.level: Level
+troubleshooting.raid_manage.name: Array name
+troubleshooting.raid_manage.filesystem: Filesystem
+troubleshooting.raid_manage.mount_point: Mount point
+troubleshooting.raid_manage.device: Device
+troubleshooting.raid_manage.empty_devices: No candidate disks.
+troubleshooting.raid_manage.detecting: Detecting disks…
+troubleshooting.raid_manage.detect_ok: "{count} candidate disk(s)."
+troubleshooting.raid_manage.creating: Creating array…
+troubleshooting.raid_manage.formatting: Formatting…
+troubleshooting.raid_manage.confirm_create: Create RAID array? Member disks will be wiped.
+troubleshooting.raid_manage.confirm_format: Format and mount the RAID device? Existing data on the array will be erased.
+troubleshooting.raid_manage.job_started: "Job {id} started…"
+troubleshooting.raid_manage.job_done: RAID job finished.
+troubleshooting.raid_manage.job_failed: RAID job failed.
+troubleshooting.quick_actions.title: Quick actions
+troubleshooting.quick_actions.help: Free page cache and optionally reboot the host. Both actions are audited.
+troubleshooting.quick_actions.optimize: Free memory caches
+troubleshooting.quick_actions.reboot: Reboot host
+troubleshooting.confirm.host_optimize: Drop filesystem caches (sync + drop_caches)? Running workloads keep their memory.
+troubleshooting.confirm.host_reboot: Reboot this host now? Active sessions will be interrupted.
+troubleshooting.modal.host_optimize_title: Free memory caches
+troubleshooting.modal.host_reboot_title: Reboot host
+troubleshooting.running.host_optimize: Freeing memory caches…
+troubleshooting.running.host_reboot: Scheduling host reboot…
+monitoring.mounts_sync_mounted: Mounted
+monitoring.mounts_sync_online: Online
+monitoring.mounts_sync_help: Remote mount visible in telemetry (no live rclone transfer stats).
 monitoring.bandwidth_history.fetch_failed: Failed to load bandwidth history.
 firewall.quick_harden.apply: Quick Harden
-firewall.quick_harden.help: "Re-apply declared firewall rules (zen firewall::apply). One-shot; no interactive conflict resolver."
+firewall.quick_harden.help: "Re-apply declared firewall rules (zen firewall::apply). Overlapping ports across instances are highlighted below."
 firewall.quick_harden.running: Applying firewall rules…
 firewall.quick_harden.ok: Firewall rules applied.
 firewall.quick_harden.failed: Firewall apply failed.
+firewall.conflicts.heading: Port conflicts detected
+firewall.conflicts.help: "Several instances declare overlapping ports on the same protocol. Open the Caddy proxy editor or apps settings for each instance, then review highlighted rows before applying rules."
+firewall.conflicts.badge: Conflict
+firewall.conflicts.item: "{port}/{proto} — {instances}"
+firewall.conflicts.item_range: "{port}-{port_end}/{proto} — {instances}"
+firewall.conflicts.item_prefix: "{port}/{proto} —"
+firewall.conflicts.item_range_prefix: "{port}-{port_end}/{proto} —"
+firewall.conflicts.open_proxy: Edit Caddy proxy
+firewall.conflicts.open_apps: Open apps settings
 settings.notifications.webhook_urls: HTTPS webhook URLs (one per line)
 settings.notifications.section.compose: Compose test message
 settings.notifications.compose.title: Title
@@ -3215,6 +3878,9 @@ settings.notifications.compose.title_placeholder: Optional custom title
 settings.notifications.compose.detail: Detail
 settings.notifications.compose.detail_placeholder: Optional custom detail for the next test send
 downloads.browse_files: Browse files
+downloads.open_browse_index: Open download index
+downloads.files: Files
+dashboard.fleet.files: Files
 app.settings.file.proxy_caddy: Edit Caddy proxy
 app.settings.proxy_auth.toggle: Toggle Caddy web-login
 app.settings.proxy_auth.enable: Enable Caddy web-login
@@ -3234,3 +3900,185 @@ playback.settings.geoip.unknown_deny: Deny (fail-closed)
 playback.settings.geoip.action: Blocked session action
 playback.settings.geoip.action_flag: Flag only
 playback.settings.geoip.action_stop: Stop session
+api_control.title: API Control
+api_control.purpose: "Instance API keys, Sandbox recipes, and a safe place to automate without touching production."
+api_control.intro: "Rotate Read and Write keys for automation. Use Sandbox recipes below (health, Playback sessions, App VPN routes) with copy-as-curl against a cloned database — host-mutating calls stay blocked there."
+api_control.keys.title: Instance API keys
+api_control.keys.help: "Read keys may only call GET/HEAD. Write keys can call any allowed API method. Keys are shown once at rotate time."
+api_control.keys.bound_admin: "Bound admin account: {username}."
+api_control.keys.read: Read key
+api_control.keys.write: Write key
+api_control.keys.configured: Configured
+api_control.keys.missing: Not set
+api_control.keys.created: "Created {date}"
+api_control.keys.never: Never created
+api_control.keys.rotate: Rotate
+api_control.keys.clear: Clear
+api_control.keys.reveal_once: "Copy the plaintext key immediately after rotate — it is not stored in clear text."
+api_control.keys.copy: Copy key
+api_control.keys.copy_missing: Rotate the key in this session first.
+api_control.keys.session_plaintext: Plaintext key is available in this browser session.
+api_control.sandbox.title: API Sandbox
+api_control.sandbox.help: "Requests include X-Krate-Sandbox and run against a cloned sandbox database. Host-mutating APIs are blocked."
+api_control.sandbox.status_ready: Sandbox database is ready (cloned from live).
+api_control.sandbox.status_missing: Sandbox database missing — reset to clone from live.
+api_control.sandbox.reset: Reset sandbox DB
+api_control.sandbox.reset_confirm: "Reset the API Sandbox database? This replaces it with a fresh clone of the live database."
+api_control.sandbox.reset_ok: Sandbox database reset from live.
+api_control.sandbox.method: Method
+api_control.sandbox.path: Path
+api_control.sandbox.body: JSON body
+api_control.sandbox.auth: Authentication
+api_control.sandbox.auth_session: Current admin session
+api_control.sandbox.auth_read: Instance Read key
+api_control.sandbox.auth_write: Instance Write key
+api_control.sandbox.auth_hint: "Read/Write auth uses the plaintext from the last rotate in this browser tab (sessionStorage). All sandbox calls still use the cloned database."
+api_control.sandbox.send: Send request
+api_control.sandbox.save: Bookmark
+api_control.sandbox.tag: OpenAPI tag
+api_control.sandbox.endpoint: Operation
+api_control.sandbox.endpoint_placeholder: Pick OpenAPI operation…
+api_control.sandbox.tag_all: All tags
+api_control.sandbox.scope_read: Suggested auth — Read key (GET/HEAD/OPTIONS).
+api_control.sandbox.scope_write: Suggested auth — Write key (mutating method).
+api_control.sandbox.copy_curl: Copy as curl
+api_control.sandbox.curl_empty: Send a request first.
+api_control.sandbox.favorites: Favorites
+api_control.sandbox.history: Recent calls
+api_control.sandbox.history_empty: No recent calls.
+api_control.sandbox.fav_remove: Remove favorite
+api_control.sandbox.need_rotate: Rotate that key first (plaintext stays in this browser session).
+api_control.sandbox.err_read_only: Read key cannot call mutating methods — switch to Write key.
+api_control.sandbox.err_forbidden: This route is forbidden for instance API keys.
+api_control.sandbox.err_host_blocked: Host-mutating endpoint — blocked in API Sandbox.
+api_control.sandbox.openapi_unavailable: OpenAPI catalog unavailable — using a short fallback list.
+api_control.sandbox.response: Response
+api_control.sandbox.empty: "Response will appear here."
+settings.logs.installed_app: Installed application
+settings.logs.installed_app_placeholder: "Select an installed app (fills systemd unit)…"
+settings.logs.live_stream_start: Live stream
+settings.logs.live_stream_stop: Stop stream
+settings.logs.export: Export
+settings.logs.purge: Purge file
+settings.logs.purge_confirm: Truncate this log file? This cannot be undone.
+settings.logs.timeline: Event log
+settings.logs.timeline_all: All sources
+settings.logs.timeline_audit: Admin audit
+settings.logs.timeline_app: App log
+settings.email_templates.heading: Email templates
+settings.email_templates.help: "Customize welcome, password-reset, and registration-confirm subjects/bodies. Placeholders: {username}, {email}, {site_name}, {root_url}, and {reset_url} for password reset."
+settings.password_reset_email.subject: Password reset subject
+settings.password_reset_email.subject_help: "Leave empty to use the default subject."
+settings.password_reset_email.body: Password reset body
+settings.password_reset_email.body_help: "Optional. When set, replaces the default HTML template. Include {reset_url}."
+settings.registration_confirm_email.subject: Registration confirm subject
+settings.registration_confirm_email.subject_help: "Subject for the email-activation confirmation message. Leave empty for the translated default."
+troubleshooting.health_hub.title: "Host health hub"
+troubleshooting.health_hub.help: "One story from score to factors to timeline to a diagnostics zip — without leaving Troubleshooting."
+troubleshooting.health_hub.loading: Loading…
+troubleshooting.health_hub.factors: "Score factors"
+troubleshooting.health_hub.open_timeline: "Open event log"
+troubleshooting.health_hub.download_diagnostics: "Download diagnostics"
+troubleshooting.health_hub.factor_timeline: Event log
+troubleshooting.health_hub.diagnostics_guided: "Suggested zip sections match the factors dragging the score down."
+command_palette.why_score_low: "Why is my score low?"
+command_palette.playback_control_center: "Playback · Control Center"
+command_palette.app_vpn: "App VPN · Routes"
+command_palette.api_recipes: "API Sandbox · Recipes"
+playback.control_center.demo_title: "60-second demo"
+playback.control_center.demo_step_servers: "Review multi-server health and capacity here."
+playback.control_center.demo_step_live: "Jump to Live sessions — stop or message viewers without opening Plex/Jellyfin."
+playback.control_center.demo_step_policy: "Geo allowlist blocks show as badges on Live sessions; broadcast and stop-all sit above."
+vpn.routes.badge: "App VPN"
+vpn.routes.product_callout: "Each row is a user app egress tunnel — stage before install, enable, then confirm peer handshake and geo without SSH. Playback discovery already reads vpn::route."
+vpn.routes.via_geo: via
+api_control.sandbox.badge: Sandbox
+api_control.sandbox.vs_live: "not Live"
+api_control.sandbox.recipes_title: Recipes
+api_control.sandbox.recipes_help: "Load a documented call, then Send in Sandbox or Copy as curl for automation."
+api_control.sandbox.recipe.health: "Host health score"
+api_control.sandbox.recipe.playback: "Playback live sessions"
+api_control.sandbox.recipe.vpn: "App VPN route status"
+api_control.sandbox.recipe.firewall: "Firewall apply (worker)"
+api_control.sandbox.recipe.me: "Who am I (session)"
+api_control.sandbox.recipe.loaded: "Recipe loaded — Send to try in Sandbox, or Copy as curl."
+api_control.sandbox.recipe.firewall_note: "Host-mutating — Sandbox will block the send; copy-as-curl still works for Live with a write key."
+troubleshooting.hardware_inventory.platform: Platform
+troubleshooting.hardware_inventory.cpu: CPU
+troubleshooting.hardware_inventory.memory: Memory
+troubleshooting.hardware_inventory.temps: Temperature
+troubleshooting.hardware_inventory.dimm_temps: DIMM temperatures
+troubleshooting.hardware_inventory.vulns_detail: Vulnerability detail
+troubleshooting.hardware_inventory.writeback: Writeback cleanup
+troubleshooting.hardware_inventory.sampled_now: Sampled
+troubleshooting.hardware_inventory.type: Type
+troubleshooting.hardware_inventory.type_virtual: Virtual guest
+troubleshooting.hardware_inventory.type_bare_metal: Physical server
+troubleshooting.hardware_inventory.type_unknown: Unknown
+troubleshooting.hardware_inventory.system_vendor: System vendor
+troubleshooting.hardware_inventory.family_chassis: Family / chassis
+troubleshooting.hardware_inventory.board_vendor: Board vendor
+troubleshooting.hardware_inventory.board: Motherboard
+troubleshooting.hardware_inventory.board_rev: Board revision
+troubleshooting.hardware_inventory.bios: BIOS
+troubleshooting.hardware_inventory.bios_date: BIOS date
+troubleshooting.hardware_inventory.firmware: Firmware release
+troubleshooting.hardware_inventory.model: Model
+troubleshooting.hardware_inventory.microcode: Microcode
+troubleshooting.hardware_inventory.microcode_early: early-loaded
+troubleshooting.hardware_inventory.energy_profile: Power profile
+troubleshooting.hardware_inventory.profile: Profile
+troubleshooting.hardware_inventory.turbo_on: Turbo on
+troubleshooting.hardware_inventory.turbo_off: Turbo off
+troubleshooting.hardware_inventory.cores: Cores
+troubleshooting.hardware_inventory.cores_online: online
+troubleshooting.hardware_inventory.throttle_core: Core
+troubleshooting.hardware_inventory.throttle_package: Package
+troubleshooting.hardware_inventory.throttle_not_exposed: Not exposed
+troubleshooting.hardware_inventory.throttle_window: Active window
+troubleshooting.hardware_inventory.vulns_summary: Vulnerabilities
+troubleshooting.hardware_inventory.vuln_mitigated: mitigated
+troubleshooting.hardware_inventory.vuln_vulnerable: vulnerable
+troubleshooting.hardware_inventory.vuln_unknown: unknown
+troubleshooting.hardware_inventory.kernel_dumps: Kernel dumps
+troubleshooting.hardware_inventory.since_boot: since boot
+troubleshooting.hardware_inventory.mem_visible: Visible total
+troubleshooting.hardware_inventory.mem_installed: Installed
+troubleshooting.hardware_inventory.mem_corrupted: Corrupted
+troubleshooting.hardware_inventory.ecc_firmware: ECC (firmware)
+troubleshooting.hardware_inventory.ecc_counters: ECC counters
+troubleshooting.hardware_inventory.ecc_ce: CE
+troubleshooting.hardware_inventory.ecc_ue: UE
+troubleshooting.hardware_inventory.ecc_not_exposed: Not exposed
+troubleshooting.hardware_inventory.modules: Modules
+troubleshooting.hardware_inventory.modules_populated: Populated
+troubleshooting.hardware_inventory.none: None
+troubleshooting.hardware_inventory.unknown: unknown
+troubleshooting.hardware_inventory.writeback_clear: Clear
+troubleshooting.hardware_inventory.writeback_drained: Drained
+troubleshooting.hardware_inventory.writeback_livelock: Livelock
+troubleshooting.hardware_inventory.writeback_busy: Busy
+troubleshooting.hardware_inventory.writeback_unsupported: Unsupported
+troubleshooting.hardware_inventory.writeback_unknown: Unknown
+troubleshooting.hardware_inventory.wb_dying: Dying cgroups
+troubleshooting.hardware_inventory.wb_inodes: Cached inodes
+troubleshooting.hardware_inventory.wb_ext4: ext4 inode cache
+troubleshooting.hardware_inventory.wb_cached_mem: Cached memory
+troubleshooting.hardware_inventory.gap.virtual_guest: Virtual guest
+troubleshooting.hardware_inventory.gap.no_temp_sensors: No temperature sensors
+troubleshooting.hardware_inventory.gap.ecc_not_exposed: ECC counters not exposed
+troubleshooting.hardware_inventory.gap.no_throttle_counters: No throttle counters
+troubleshooting.hardware_inventory.gap.dmi_limited: DMI detail limited
+troubleshooting.hardware_inventory.disk_temps: Disk temperatures
+troubleshooting.hardware_inventory.sensors: Sensors
+troubleshooting.hardware_inventory.sensors_help: "Sortable hwmon table (temp / fan / voltage) with chip labels, max, and critical thresholds."
+troubleshooting.hardware_inventory.sensors_empty: No hwmon sensors exposed on this host.
+troubleshooting.hardware_inventory.sensor_kind: Kind
+troubleshooting.hardware_inventory.sensor_chip: Chip
+troubleshooting.hardware_inventory.sensor_label: Label
+troubleshooting.hardware_inventory.sensor_value: Value
+troubleshooting.hardware_inventory.sensor_max: Max
+troubleshooting.hardware_inventory.sensor_crit: Crit
+troubleshooting.hardware_inventory.kind_temp: Temp
+troubleshooting.hardware_inventory.kind_fan: Fan
+troubleshooting.hardware_inventory.kind_voltage: Voltage
