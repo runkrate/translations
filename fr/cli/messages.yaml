@@ -1985,3 +1985,4 @@ app.wizarr.description: "Système d'invitation utilisateur pour Plex, Jellyfin, 
 app.x2go.description: "Bureau distant Linux (X2Go) pour sessions graphiques persistantes."
 app.ytdl-sub.description: "Automatise les téléchargements yt-dlp et les métadonnées pour les médiathèques (CLI, sans UI web)."
 app.znc.description: "Bouncer IRC avancé pour rester connecté et historiser les salons."
+prompts.setup.set_license_key: Saisir une clé de licence ?

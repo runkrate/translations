@@ -1985,3 +1985,4 @@ app.wizarr.description: "User invitation system for Plex, Jellyfin, Emby and rel
 app.x2go.description: "Remote desktop via X2Go (apt x2goserver; no web UI — connect with an X2Go client over SSH)."
 app.ytdl-sub.description: "Automate yt-dlp downloads and metadata for media libraries (CLI; no web UI)."
 app.znc.description: "Advanced IRC bouncer with optional webadmin (git master; per-user datadir)."
+prompts.setup.set_license_key: Enter a license key?

@@ -1,4 +1,3 @@
-(optional): (optional)
 access_groups.infobox_body: "Create reusable groups that control which installed applications members may open. Assign users to a group to apply the same app access rules without editing each account individually."
 access_groups.infobox_title: "Application access groups"
 access_groups.purpose: "Define which apps a group may use, then assign users to that group."

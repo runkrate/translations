@@ -1,4 +1,3 @@
-(optionnel): (optionnel)
 access_groups.infobox_body: "Créez des groupes réutilisables qui contrôlent quelles applications installées les membres peuvent ouvrir. Assignez des utilisateurs à ces groupes pour appliquer l’accès."
 access_groups.infobox_title: "Groupes d'accès aux applications"
 access_groups.purpose: "Définir quelles apps un groupe peut utiliser, puis y assigner des utilisateurs."
