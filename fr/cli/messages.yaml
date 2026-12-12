@@ -618,6 +618,7 @@ errors.set.invalid_timezone: "Invalid timezone: {arg0}. Use an IANA zone like Eu
 errors.set.timezone_set_failed: "Failed to set system timezone to {arg0}."
 errors.set.invalid_update_channel: "Canal de mise à jour invalide : {arg0}. Utilisez main ou beta."
 errors.set.invalid_apt_auto_upgrade: "Valeur apt-auto-upgrade invalide : {arg0}. Utilisez true ou false."
+errors.set.invalid_analytics_enabled: "Valeur analytics-enabled invalide : {arg0}. Utilisez true ou false."
 errors.set.update_channel_not_licensed: "Le canal beta nécessite une licence beta ou développeur."
 errors.set.missing_value: "Missing value for setting: {arg0}"
 errors.set.update_failed: "Failed to update setting {arg0}: {arg1}"
@@ -1498,6 +1499,8 @@ messages.setup.license_refresh_timer_enabled: License refresh timer enabled.
 messages.setup.license_refresh_timer_enable_failed: Failed to enable license refresh timer.
 messages.setup.license_fallback_timer_enabled: Local-free API retry timer enabled.
 messages.setup.license_fallback_timer_enable_failed: Failed to enable local-free API retry timer.
+messages.setup.analytics_timer_enabled: Minuterie d’envoi analytics activée.
+messages.setup.analytics_timer_enable_failed: Échec de l’activation de la minuterie d’envoi analytics.
 messages.setup.modernize_apt_sources: Modernizing APT sources.
 messages.setup.modernize_apt_sources_done: APT sources modernized.
 messages.setup.openssh_hold_failed: Failed to hold OpenSSH packages during platform upgrade.
