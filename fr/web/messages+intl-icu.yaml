@@ -54,6 +54,11 @@ app.byparr.description: "Successeur communautaire de FlareSolverr basé sur Camo
 app.caddyfile_path: "Chemin du fichier Caddy"
 app.categories: Catégories
 app.category: Catégorie
+app.check_updates: "Vérifier les mises à jour"
+app.check_updates.busy: "Vérification…"
+app.check_updates.toast.available: "Une mise à jour est disponible"
+app.check_updates.toast.failed: "Impossible de rafraîchir la version de l'application"
+app.check_updates.toast.ok: "Informations de version mises à jour"
 app.checkrr.description: "Analyse les fichiers multimédias de la bibliothèque pour détecter la corruption ; peut les remplacer via Sonarr/Radarr."
 app.clients: Clients
 app.config_path: "Chemin de configuration"

@@ -54,6 +54,11 @@ app.byparr.description: "Community successor to FlareSolverr based on Camoufox /
 app.caddyfile_path: "Caddyfile Path"
 app.categories: Categories
 app.category: Category
+app.check_updates: "Check for updates"
+app.check_updates.busy: "Checking…"
+app.check_updates.toast.available: "An update is available"
+app.check_updates.toast.failed: "Could not refresh the app version"
+app.check_updates.toast.ok: "Version information updated"
 app.checkrr.description: "Scans library files for corrupt media; can replace via Sonarr/Radarr."
 app.clients: Clients
 app.config_path: "Config Path"
