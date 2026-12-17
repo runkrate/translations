@@ -1688,6 +1688,7 @@ warnings.dashboard.caddy_reload_failed: "Échec du reload Caddy après PHP-FPM (
 info.dashboard.krate_unit_restarted: "Unité Krate {arg0} redémarrée après la mise à jour système (réparation ou rafraîchissement PHP)"
 warnings.dashboard.krate_unit_restart_failed: "Échec du redémarrage de l’unité Krate {arg0} après la mise à jour système (poursuite)"
 warnings.dashboard.system_update_check_failed: "Dashboard system update check failed (non-fatal): {arg0}"
+warnings.dashboard.schema_update_nonfatal: "doctrine:schema:update a échoué après les migrations (exit {arg0}) ; poursuite car les migrations font foi"
 warnings.software.backup_files_changed: "Archive de sauvegarde conservée malgré des fichiers modifiés pendant le tar : {arg0}"
 warnings.software.restore_chown_failed: "Restauration de {arg0} réussie mais impossible de rétablir le propriétaire : {arg1}"
 success.proxy.user_added: "Proxy user {arg0} added."

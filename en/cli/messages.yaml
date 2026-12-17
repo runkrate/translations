@@ -1688,6 +1688,7 @@ warnings.dashboard.caddy_reload_failed: "Failed to reload Caddy after PHP-FPM ({
 info.dashboard.krate_unit_restarted: "Restarted Krate unit {arg0} after system update (heal or PHP refresh)"
 warnings.dashboard.krate_unit_restart_failed: "Failed to restart Krate unit {arg0} after system update (continuing)"
 warnings.dashboard.system_update_check_failed: "Dashboard system update check failed (non-fatal): {arg0}"
+warnings.dashboard.schema_update_nonfatal: "doctrine:schema:update failed after migrations (exit {arg0}); continuing because migrations are authoritative"
 warnings.software.backup_files_changed: "Backup archive kept despite tar reporting files changed: {arg0}"
 warnings.software.restore_chown_failed: "Restored {arg0} but could not restore ownership: {arg1}"
 success.proxy.user_added: "Proxy user {arg0} added."
