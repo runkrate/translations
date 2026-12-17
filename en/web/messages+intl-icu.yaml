@@ -211,6 +211,7 @@ app.store.license_banner.quota: "{current} of {max} apps installed"
 app.store.license_banner.title: "License limits apply"
 app.store.license_banner.upgrade_link: "View license"
 app.store.nav.sources: Sources
+app.store.category_available: "{count, plural, =0 {No available apps} =1 {1 available app} other {# available apps}}"
 app.store.quota.apps_label: "apps installed"
 app.store.quota.installed: "Installed apps"
 app.store.settings.hide_restricted: "Hide license-restricted apps"
