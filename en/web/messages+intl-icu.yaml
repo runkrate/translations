@@ -173,8 +173,9 @@ app.sonarr4k.description: "Sonarr4K is a standalone Sonarr clone for the 4K UHD 
 app.sportarr.description: "Sports PVR for Usenet and torrents — like Sonarr/Radarr, for sports events."
 app.source: Source
 app.source.community-apps: Community
+app.source.core-apps: Core
 app.source.custom-apps: Custom
-app.source.official-apps: Official
+app.source.official-apps: Core
 app.ssl_port: "SSL Port"
 app.subdomain: Subdomain
 app.store: "App Store"
@@ -1607,10 +1608,13 @@ license.expires_in: "Expires in: {days} days"
 license.feature.announce: Announcements
 license.feature.apps.community.free: "Community free apps"
 license.feature.apps.community.pro: "Community Pro apps"
+license.feature.apps.core.free: "Core free apps"
+license.feature.apps.core.pro: "Core Pro apps"
 license.feature.apps.official.free: "Official free apps"
 license.feature.apps.official.pro: "Official Pro apps"
 license.feature.beta_features: "Beta Features"
 license.feature.community_apps: "Community Apps"
+license.feature.core_apps: "Core Apps"
 license.feature.custom_apps: "Custom Apps"
 license.feature.firewall: Firewall
 license.feature.vpn: "VPN Control"
