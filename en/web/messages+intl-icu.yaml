@@ -175,7 +175,6 @@ app.source: Source
 app.source.community-apps: Community
 app.source.core-apps: Core
 app.source.custom-apps: Custom
-app.source.official-apps: Core
 app.ssl_port: "SSL Port"
 app.subdomain: Subdomain
 app.store: "App Store"
@@ -1610,8 +1609,6 @@ license.feature.apps.community.free: "Community free apps"
 license.feature.apps.community.pro: "Community Pro apps"
 license.feature.apps.core.free: "Core free apps"
 license.feature.apps.core.pro: "Core Pro apps"
-license.feature.apps.official.free: "Official free apps"
-license.feature.apps.official.pro: "Official Pro apps"
 license.feature.beta_features: "Beta Features"
 license.feature.community_apps: "Community Apps"
 license.feature.core_apps: "Core Apps"
@@ -1619,7 +1616,6 @@ license.feature.custom_apps: "Custom Apps"
 license.feature.firewall: Firewall
 license.feature.vpn: "VPN Control"
 license.feature.multi_user_management: "Multi User Management"
-license.feature.official_apps: "Official Apps"
 license.feature.playback: Playback
 license.feature.priority_support: "Priority Support"
 license.feature.troubleshooting: Troubleshooting
