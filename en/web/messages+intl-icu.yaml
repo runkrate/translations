@@ -1941,7 +1941,7 @@ settings.assets.title: Assets
 settings.assets.purpose: "Manage brand images, logos, avatars, local files, app backup archives, and time-limited share links."
 settings.assets.error.generic: "Asset request failed."
 settings.assets.brand.heading: Brand
-settings.assets.brand.help: "Active logo, favicon, splash, store banner, and backdrop. Upload or reset each slot here."
+settings.assets.brand.help: "Active logo, favicon, splash, and backdrop. Upload or reset each slot here."
 settings.assets.brand.reset_confirm: "Reset this brand image to the default?"
 settings.assets.brand.reset_failed: "Failed to reset the brand image."
 settings.assets.brand.reset: "Brand image reset to default."
@@ -1950,14 +1950,12 @@ settings.assets.brand.uploaded: "Brand image updated."
 settings.assets.brand.slot.logo: Logo
 settings.assets.brand.slot.favicon: Favicon
 settings.assets.brand.slot.splash: Splash
-settings.assets.brand.slot.store_banner: "Store banner"
 settings.assets.brand.slot.backdrop: Backdrop
 settings.assets.library.heading: "Logos & avatars"
 settings.assets.library.help: "Instance image library under uploads/custom. Upload, preview, delete, or create a share link."
 settings.assets.library.category: Category
 settings.assets.library.category.brand: Logos
 settings.assets.library.category.avatar: Avatars
-settings.assets.library.category.appstore: "Store banners"
 settings.assets.library.category.splashscreen: Splashscreens
 settings.assets.library.category.background: Backdrops
 settings.assets.library.file: Image
