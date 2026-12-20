@@ -21,6 +21,7 @@ lifecycle.action.reset: "Resetting {arg0}"
 
 lifecycle.error.app_password_policy: "Application password does not meet {arg0} requirements (min {arg1} characters)."
 lifecycle.error.binary_slot_not_found: "{arg0}: no binary slot found in catalog (channel: {arg1})."
+lifecycle.error.binary_slot_locked: "{arg0}: binary slot {arg1} is locked and cannot be installed."
 lifecycle.error.requirement.unknown_user: "Unknown user '{arg0}'."
 lifecycle.error.requirement.software_required: "Please install {arg0} first: zen software add {arg1} {arg0}"
 lifecycle.error.requirement.missing_services: "Please install {arg0} first: zen software add {arg1} <app_id>"

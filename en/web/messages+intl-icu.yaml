@@ -49,7 +49,9 @@ app.available_media_centers: "Your Available Media Centers"
 app.backup_path: "Backup Path"
 app.bazarr.description: "Companion to Sonarr and Radarr that finds and downloads subtitles for your TV shows and movies."
 app.branch: Branch
-app.branch.vendor_hint: "main installs the older packaged build; beta installs the newest."
+app.branch.beta: beta
+app.branch.stable: stable
+app.branch.vendor_hint: "stable installs a normal release; beta installs a pre-release."
 app.branch_beta: Beta
 app.byparr.description: "FlareSolverr-compatible proxy that loads pages in a patched Firefox and returns the page, cookies, and user agent."
 app.caddyfile_path: "Caddyfile Path"
@@ -242,6 +244,7 @@ app.update_now: "Update now"
 app.use_socket: "Use socket"
 app.version: Version
 app.versions: Versions
+app.versions.hint: "Choose any packaged version that is still allowed. A locked version cannot be installed."
 app.web_port: "Web Port"
 app.whisparr-eros.description: "Adult movie and scene collection manager for Usenet and BitTorrent."
 app.whisparr.description: "Adult movie collection manager for Usenet and BitTorrent, focused on studios."

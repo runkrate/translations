@@ -21,6 +21,7 @@ lifecycle.action.reset: "Réinitialisation de {arg0}"
 
 lifecycle.error.app_password_policy: "Application password does not meet {arg0} requirements (min {arg1} characters)."
 lifecycle.error.binary_slot_not_found: "{arg0}: no binary slot found in catalog (channel: {arg1})."
+lifecycle.error.binary_slot_locked: "{arg0} : le slot binaire {arg1} est verrouillé et ne peut pas être installé."
 lifecycle.error.requirement.unknown_user: "Unknown user '{arg0}'."
 lifecycle.error.requirement.software_required: "Veuillez installer {arg0} avant : zen software add {arg1} {arg0}"
 lifecycle.error.requirement.missing_services: "Veuillez installer {arg0} avant : zen software add {arg1} <app_id>"

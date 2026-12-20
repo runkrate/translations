@@ -49,7 +49,9 @@ app.available_media_centers: "Vos centres multimédias disponibles"
 app.backup_path: "Chemin de sauvegarde"
 app.bazarr.description: "Complément de Sonarr et Radarr qui recherche et télécharge les sous-titres de vos séries et films."
 app.branch: Branche
-app.branch.vendor_hint: "main installe la version empaquetée la plus ancienne ; beta installe la plus récente."
+app.branch.beta: beta
+app.branch.stable: stable
+app.branch.vendor_hint: "stable installe une release normale ; beta installe une préversion."
 app.branch_beta: Bêta
 app.byparr.description: "Proxy compatible FlareSolverr qui charge les pages dans un Firefox modifié et renvoie la page, les cookies et l'agent utilisateur."
 app.caddyfile_path: "Chemin du fichier Caddy"
@@ -242,6 +244,7 @@ app.update_now: "Mettre à jour"
 app.use_socket: "Utiliser socket"
 app.version: Version
 app.versions: Versions
+app.versions.hint: "Choisissez n’importe quelle version empaquetée encore autorisée. Une version verrouillée ne peut pas être installée."
 app.web_port: "Port Web"
 app.whisparr-eros.description: "Gestionnaire de collection de films et de scènes pour adultes, pour Usenet et BitTorrent."
 app.whisparr.description: "Gestionnaire de collection de films pour adultes, pour Usenet et BitTorrent, orienté studios."
