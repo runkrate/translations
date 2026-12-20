@@ -188,7 +188,7 @@ app.subdomain: Sous-domaine
 app.store: "App Store"
 app.store.catalog_refresh: "Rafraîchir le catalogue"
 app.store.catalog_refresh_busy: "Rafraîchissement…"
-app.store.catalog_refresh_failed: "Impossible de rafraîchir le catalogue d'applications."
+app.store.catalog_refresh_failed: "Impossible de rafraîchir les catalogues."
 app.store.access.action_blocked: "Action non autorisée pour votre groupe d'accès."
 app.store.access.category_denied: "Non disponible pour votre groupe d'accès."
 app.store.access.no_group: "Aucun groupe d'accès assigné à votre compte."
