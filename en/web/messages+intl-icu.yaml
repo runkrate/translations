@@ -232,6 +232,7 @@ app.transmission.description: "Transmission daemon vendor binary at /'{'user'}'/
 app.type: Type
 app.unpackerr.description: "Unpackerr is a modern replacement for the Unpack plugin for rTorrent. It monitors your download directory for new torrents and extracts them automatically."
 app.update_available: "Update available"
+app.update_available_version: "Update available: {version}"
 app.update_notification.body: "A newer version of {app} is ready. Update from the dashboard or launch it here."
 app.update_notification.title: "Update available for {app}"
 app.update_now: "Update now"

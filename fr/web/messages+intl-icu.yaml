@@ -232,6 +232,7 @@ app.transmission.description: "Démon Transmission à /'{'user'}'/transmission v
 app.type: Type
 app.unpackerr.description: "Unpackerr est un remplacement moderne du plugin Unpack pour rTorrent. Il surveille votre répertoire de téléchargement pour les nouveaux torrents et les extrait automatiquement."
 app.update_available: "Mise à jour disponible"
+app.update_available_version: "Mise à jour disponible : {version}"
 app.update_notification.body: "Une version plus récente de {app} est prête. Mettez à jour depuis le tableau de bord ou lancez-la ici."
 app.update_notification.title: "Mise à jour disponible pour {app}"
 app.update_now: "Mettre à jour"
