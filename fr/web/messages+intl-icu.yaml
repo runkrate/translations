@@ -49,6 +49,7 @@ app.available_media_centers: "Vos centres multimédias disponibles"
 app.backup_path: "Chemin de sauvegarde"
 app.bazarr.description: "Complément de Sonarr et Radarr qui recherche et télécharge les sous-titres de vos séries et films."
 app.branch: Branche
+app.branch.vendor_hint: "main installe la version empaquetée la plus ancienne ; beta installe la plus récente."
 app.branch_beta: Bêta
 app.byparr.description: "Proxy compatible FlareSolverr qui charge les pages dans un Firefox modifié et renvoie la page, les cookies et l'agent utilisateur."
 app.caddyfile_path: "Chemin du fichier Caddy"
@@ -84,6 +85,7 @@ app.kapowarr.description: "Construit et gère une bibliothèque de comics : ajou
 app.kometa.description: "Outil en ligne de commande qui met à jour les métadonnées, collections et playlists sur Plex, Jellyfin ou Emby."
 app.labelarr.description: "Ajoute les mots-clés TMDb aux films et séries Plex, sous forme de labels ou de genres."
 app.libtorrent: libtorrent
+app.libtorrent.hint: "Bibliothèque BitTorrent utilisée par qBittorrent. v2 est le choix par défaut ; v1 sert aux trackers qui exigent encore libtorrent 1.2."
 app.lidarr.description: "Gestionnaire de collection musicale pour Usenet et BitTorrent qui surveille les artistes, récupère, trie et renomme les albums."
 app.lingarr.description: "Traduit les fichiers de sous-titres des films et séries gérés par Radarr et Sonarr."
 app.link.documentation: "Documentation officielle"
