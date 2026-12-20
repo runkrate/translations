@@ -172,8 +172,11 @@ app.sonarr.description: "Sonarr is a PVR for Usenet and BitTorrent users. It can
 app.sonarr4k.description: "Sonarr4K is a standalone Sonarr clone for the 4K UHD profiles. It is a means to handle multiple Sonarr instances, while keeping UHD content separate from general content."
 app.sportarr.description: "Sports PVR for Usenet and torrents — like Sonarr/Radarr, for sports events."
 app.source: Source
+app.source.community: Community
 app.source.community-apps: Community
+app.source.core: Core
 app.source.core-apps: Core
+app.source.custom: Custom
 app.source.custom-apps: Custom
 app.ssl_port: "SSL Port"
 app.subdomain: Subdomain
@@ -197,7 +200,7 @@ app.store.entitlement.license_expired: "License has expired"
 app.store.entitlement.license_unavailable: "License file is unavailable"
 app.store.entitlement.quota_full: "App limit reached ({current}/{max})"
 app.store.entitlement.tier_pro_required: "This app requires a Pro license"
-app.store.tier.pro_badge: "Pro catalog app"
+app.store.tier.pro_badge: "Pro app"
 app.store.filter.all: All
 app.store.filter.available: Available
 app.store.filter.license_blocked: "License required"
