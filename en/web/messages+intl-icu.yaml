@@ -87,7 +87,7 @@ app.kapowarr.description: "Builds and manages a comic library: add volumes, down
 app.kometa.description: "Command-line tool that updates metadata, collections, and playlists on Plex, Jellyfin, or Emby."
 app.labelarr.description: "Adds TMDb keywords to Plex movies and shows as labels or genres."
 app.libtorrent: libtorrent
-app.libtorrent.hint: "BitTorrent library used by qBittorrent. v2 is the default; v1 is for trackers that still require libtorrent 1.2."
+app.libtorrent.hint: "BitTorrent library used by qBittorrent. v2 is the default. v1 is for trackers that still require libtorrent 1.2, and can suit disk-cache use on hard disks. Switching from v2 to v1 is refused while v2-only or hybrid torrents remain."
 app.lidarr.description: "Music collection manager for Usenet and BitTorrent that monitors artists and grabs, sorts, and renames albums."
 app.lingarr.description: "Translates subtitle files for movies and shows managed by Radarr and Sonarr."
 app.link.documentation: "Official Documentation"

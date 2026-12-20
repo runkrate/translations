@@ -172,6 +172,7 @@ lifecycle.error.prefetcharr.cargo_rustup_ensure_failed: "{arg0}: cargo/rustup en
 lifecycle.error.pyload.pyload_web_blueprint_not_found: "{arg0}: pyLoad web blueprint not found."
 lifecycle.error.pyload.unable_to_allow_login_page_assets: "{arg0}: unable to allow login page assets."
 lifecycle.error.pyload.uv_pip_install_pyload_ng_from_failed: "{arg0}: uv pip install pyload-ng from {arg1} failed."
+lifecycle.error.qbittorrent.libtorrent_v1_incompatible: "qbittorrent: cannot switch {arg0} to libtorrent v1 while v2-only or hybrid torrents are present."
 lifecycle.error.quasarr.console_script_missing_after_uv_sync: "{arg0}: .venv/bin/quasarr missing after uv sync."
 lifecycle.error.quasarr.routes_patch_missing_in_storage_setup_hostnames_py: "{arg0}: routes patch missing in storage/setup/hostnames.py."
 lifecycle.error.quasarr.subpath_patch_missing_import_json_in_html_templates_py: "{arg0}: subpath patch missing import json in html_templates.py."
@@ -184,6 +185,8 @@ lifecycle.error.reiverr.unable_to_enable_node_web_api_types: "{arg0}: unable to 
 lifecycle.error.requestrr.missing_extracted_release_layout: "{arg0}: missing {arg1} (extracted release layout)."
 lifecycle.error.resilio-sync.failed_to_obtain_rslsync_apt_cdn: "{arg0}: failed to obtain rslsync (apt + CDN)."
 lifecycle.error.resilio-sync.rslsync_missing_at_rslsync: "{arg0}: rslsync missing at {arg1}/rslsync."
+lifecycle.error.rtorrent.rutorrent_too_old: "rtorrent: ruTorrent {arg1} for {arg0} is too old for this rTorrent version (5.3.9 minimum)."
+lifecycle.error.rtorrent.rutorrent_update_failed: "rtorrent: ruTorrent update failed for {arg0} before switching to rTorrent {arg1}."
 lifecycle.error.shared.cmake_install_failed: "{arg0}: cmake install failed."
 lifecycle.error.shared.dotnet_install_sh_failed_for_channel: "{arg0}: dotnet-install.sh failed for channel {arg1}."
 lifecycle.error.shared.dotnet_missing: "{arg0}: dotnet missing."
@@ -747,6 +750,8 @@ errors.user.check_creation_privileges: User creation requires root privileges
 errors.user.check_group_privileges: Group modification requires root privileges
 errors.user.check_length_numeric: Length must be a valid number
 errors.user.check_password_length: Password length must be between 8 and 128 characters
+errors.user.already_exists: "User '{arg0}' already exists."
+errors.user.case_collision: "Cannot create '{arg0}': account '{arg1}' already exists with a different spelling."
 errors.user.check_user_duplicate: User '{arg0}' already exists
 errors.user.check_user_existence: User '{arg0}' does not exist
 errors.user.check_user_id: "User ID not found: {arg0}."
