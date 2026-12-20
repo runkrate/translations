@@ -171,7 +171,7 @@ app.settings.database.empty: No rows.
 app.settings.database.none: No SQLite database found for this app.
 app.settings.database.no_tables: No tables in this database.
 app.settings.database.failed: Could not load database preview.
-app.socket_path: "Socket Path"
+app.socket_path: "Socket"
 app.sonarr-naacky.description: "Anime-focused Sonarr fork for CJK media, with season searches that use alternate titles."
 app.sonarr.description: "TV series collection manager for Usenet and BitTorrent that monitors, downloads, sorts, and renames episodes."
 app.sonarr4k.description: "Second Sonarr instance for 4K series, kept separate from the main Sonarr library."

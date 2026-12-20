@@ -171,7 +171,7 @@ app.settings.database.empty: Aucune ligne.
 app.settings.database.none: Aucune base SQLite trouvée pour cette app.
 app.settings.database.no_tables: Aucune table dans cette base.
 app.settings.database.failed: Impossible de charger l’aperçu de la base.
-app.socket_path: "Chemin du socket"
+app.socket_path: "Socket"
 app.sonarr-naacky.description: "Fork de Sonarr orienté anime et médias CJK, avec des recherches de saisons qui utilisent les titres alternatifs."
 app.sonarr.description: "Gestionnaire de collection de séries pour Usenet et BitTorrent qui surveille, télécharge, trie et renomme les épisodes."
 app.sonarr4k.description: "Seconde instance Sonarr pour les séries 4K, séparée de la bibliothèque Sonarr principale."
