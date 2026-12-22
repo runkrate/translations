@@ -130,6 +130,8 @@ lifecycle.error.filebrowser.users_add_failed_see_filebrowser_cli_output_with_std
 lifecycle.error.flaresolverr.probe_api_did_not_become_ready_on: "{arg0}: probe: API did not become ready on {arg1}."
 lifecycle.error.flaresolverr.probe_request_get_hetzner_com_did_not_return_statu_c2a58737: "{arg0}: probe: request.get(hetzner.com) did not return status ok (check Chromium/Xvfb)."
 lifecycle.error.flexget.uv_pip_install_flexget_failed: "{arg0}: uv pip install flexget failed."
+lifecycle.error.flexget.web_password_did_not_become_set: "{arg0}: le mot de passe web n'a pas été défini."
+lifecycle.error.flexget.web_ui_did_not_become_ready: "{arg0}: l'interface web n'est pas devenue prête."
 lifecycle.error.jackett.jackett_missing_config_file_after_startup: "jackett: missing config file after startup: {arg0}."
 lifecycle.error.janitorr.bootjar_output_missing_under_build_libs: "{arg0}: bootJar output missing under build/libs."
 lifecycle.error.janitorr.gradlew_bootjar_failed: "{arg0}: ./gradlew bootJar failed."
