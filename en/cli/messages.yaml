@@ -40,7 +40,7 @@ lifecycle.warning.release_fallback_using_branch: "Using git branch '{arg0}' (bet
 lifecycle.warning.release_fallback_using_stable: "Using the latest stable GitHub download (beta fallback)."
 lifecycle.hint.quasarr.flaresolverr_url: "In the Quasarr setup UI, set FlareSolverr URL to: {arg0}"
 lifecycle.hint.quasarr.ui_url: "Quasarr web UI: {arg0}"
-lifecycle.hint.airsonic.delete_factory_admin: "{arg0}: factory admin password was scrambled; delete user \"admin\" in Settings → Users."
+lifecycle.hint.airsonic.delete_factory_admin: "{arg0}: factory admin:admin credential was removed. The admin user remains because Airsonic does not allow deleting it."
 lifecycle.hint.audiobookshelf.build_wait: "Building the Audiobookshelf web client for {arg0}. This step can take several minutes and may appear idle."
 lifecycle.hint.shelfmark.build_wait: "Building the Shelfmark runtime and web client for {arg0}. This step can take several minutes and may appear idle."
 lifecycle.error.shelfmark.python_provision_failed: "{arg0}: Python environment provisioning failed."
@@ -241,6 +241,7 @@ lifecycle.error.airsonic.auth_failed: "{arg0}: auth failed for {arg1}: {arg2}."
 lifecycle.error.airsonic.create_update_failed: "{arg0}: create/update {arg1} failed: {arg2}."
 lifecycle.error.airsonic.grant_admin_failed: "{arg0}: grant ADMIN failed: {arg1}."
 lifecycle.error.airsonic.scramble_admin_failed: "{arg0}: scramble admin failed: {arg1}."
+lifecycle.error.airsonic.remove_factory_cred_failed: "{arg0}: could not remove the factory admin:admin credential."
 lifecycle.error.labelarr.not_elf_binary: "{arg0}: downloaded asset is not an ELF binary."
 # --- end generated handler lifecycle messages ---
 errors.backup.create_backup: Create Failed.

@@ -40,7 +40,7 @@ lifecycle.warning.release_fallback_using_branch: "Utilisation de la branche git 
 lifecycle.warning.release_fallback_using_stable: "Utilisation de la dernière version GitHub stable (repli beta)."
 lifecycle.hint.quasarr.flaresolverr_url: "In the Quasarr setup UI, set FlareSolverr URL to: {arg0}"
 lifecycle.hint.quasarr.ui_url: "Quasarr web UI: {arg0}"
-lifecycle.hint.airsonic.delete_factory_admin: "{arg0} : le mot de passe du compte factory admin a été invalidé ; supprimez l'utilisateur « admin » dans Paramètres → Utilisateurs."
+lifecycle.hint.airsonic.delete_factory_admin: "{arg0} : l'identifiant d'usine admin:admin a été retiré. L'utilisateur admin reste présent, car Airsonic n'autorise pas sa suppression."
 lifecycle.hint.audiobookshelf.build_wait: "Compilation du client web Audiobookshelf pour {arg0}. Cette étape peut durer plusieurs minutes et sembler figée."
 lifecycle.hint.shelfmark.build_wait: "Compilation de l'environnement et du client web Shelfmark pour {arg0}. Cette étape peut durer plusieurs minutes et sembler figée."
 lifecycle.error.shelfmark.python_provision_failed: "{arg0} : échec de la préparation de l'environnement Python."
@@ -241,6 +241,7 @@ lifecycle.error.airsonic.auth_failed: "{arg0} : authentification échouée pour 
 lifecycle.error.airsonic.create_update_failed: "{arg0} : création/mise à jour de {arg1} échouée : {arg2}."
 lifecycle.error.airsonic.grant_admin_failed: "{arg0} : attribution ADMIN échouée : {arg1}."
 lifecycle.error.airsonic.scramble_admin_failed: "{arg0} : invalidation du mot de passe admin échouée : {arg1}."
+lifecycle.error.airsonic.remove_factory_cred_failed: "{arg0} : impossible de retirer l'identifiant d'usine admin:admin."
 lifecycle.error.labelarr.not_elf_binary: "{arg0} : l'asset téléchargé n'est pas un binaire ELF."
 # --- end generated handler lifecycle messages ---
 errors.backup.create_backup: Create Failed.
