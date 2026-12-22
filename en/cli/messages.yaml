@@ -112,6 +112,8 @@ lifecycle.error.calibre.python_modules_missing_after_venv_install: "{arg0}: Cali
 lifecycle.error.calibre.uv_venv_pip_install_calibreweb_failed: "{arg0}: uv venv / pip install calibreweb failed."
 lifecycle.error.calibre.web_ui_did_not_become_ready: "{arg0}: Calibre-Web did not become ready on port {arg1}."
 lifecycle.error.cleanuparr.cleanuparr_binary_not_found_in_release_asset: "{arg0}: Cleanuparr binary not found in release asset."
+lifecycle.error.cleanuparr.listen_port_missing: "{arg0}: Cleanuparr listen port is missing."
+lifecycle.error.cleanuparr.web_ui_did_not_become_ready: "{arg0}: Cleanuparr web UI did not become ready on port {arg1}."
 lifecycle.error.cross-seed.cross_seed_cli_missing_at: "{arg0}: cross-seed CLI missing at {arg1}."
 lifecycle.error.cross-seed.cross_seed_gen_config_failed: "{arg0}: cross-seed gen-config failed."
 lifecycle.error.cross-seed.node_js_runtime_missing_at: "{arg0}: Node.js runtime missing at {arg1}."
