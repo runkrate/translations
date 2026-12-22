@@ -707,6 +707,8 @@ errors.software.reset_start_failed: "Failed to restart the service after resetti
 errors.software.plex_entitlement_required: "{arg0}: Plex Pass claim requires the plex license feature."
 errors.software.username_required: "Username is required for {arg0} {arg1}."
 errors.software.unknown_app: "Unknown application: {arg0}."
+errors.software.not_installed: "{arg0} is not installed for {arg1}."
+errors.software.already_installed: "{arg0} is already installed for {arg1}."
 errors.software.validation_port_type: Invalid port type specified for {arg0}.
 errors.software.validation_request_command: Request Command Not Available.
 errors.software.version_probe_failed: "Could not determine the runtime version of {arg0}."
