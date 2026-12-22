@@ -2045,11 +2045,11 @@ settings.general.purpose: "Site branding (name, logos), monthly data cap, and pl
 settings.gravatar.enable: "Enable Gravatar"
 settings.install_path: "Install Path"
 settings.logo: Logo
-settings.logs.absolute_path_hint: "Use an absolute path on this server (e.g. /var/log/nginx/error.log). File reads run via the zen CLI (same NOPASSWD as app installs); only .log and .log.N paths are accepted."
+settings.logs.absolute_path_hint: "Use an absolute path on this server (e.g. /var/log/caddy/caddy.log). File reads run via the zen CLI (same NOPASSWD as app installs); only .log and .log.N paths are accepted."
 settings.logs.empty_access_logs: "No access/audit events are stored yet in the Krate database."
 settings.logs.journal_hint: "Could not read the journal for this systemd unit. Check that the unit name is correct and the service has recent log output."
 settings.logs.journal_unit_toggle: "Systemd unit (journalctl)"
-settings.logs.placeholder_file: /var/log/nginx/error.log
+settings.logs.placeholder_file: /var/log/caddy/caddy.log
 settings.logs.placeholder_journal: "radarr@trevor or radarr@trevor.service"
 settings.logs.empty_hint: "Select an installed application or enter a unit / file path, then fetch logs."
 settings.logs.inspector: "Log inspector"

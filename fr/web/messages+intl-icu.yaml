@@ -2045,11 +2045,11 @@ settings.general.purpose: "Identité du site (nom, logos), quota data mensuel, e
 settings.gravatar.enable: "Activer Gravatar"
 settings.install_path: "Chemin d'installation"
 settings.logo: Logo
-settings.logs.absolute_path_hint: "Indiquez un chemin absolu sur ce serveur (ex. /var/log/nginx/error.log). La lecture passe par le CLI zen (mêmes droits NOPASSWD que les installs d’apps) ; seuls les chemins .log et .log.N sont acceptés."
+settings.logs.absolute_path_hint: "Indiquez un chemin absolu sur ce serveur (ex. /var/log/caddy/caddy.log). La lecture passe par le CLI zen (mêmes droits NOPASSWD que les installs d’apps) ; seuls les chemins .log et .log.N sont acceptés."
 settings.logs.empty_access_logs: "Aucun événement d'accès/audit n'est encore stocké dans la base KRATE."
 settings.logs.journal_hint: "Impossible de lire le journal de cette unité systemd. Vérifiez le nom de l’unité et que le service a produit des logs récents."
 settings.logs.journal_unit_toggle: "Unité systemd (journalctl)"
-settings.logs.placeholder_file: /var/log/nginx/error.log
+settings.logs.placeholder_file: /var/log/caddy/caddy.log
 settings.logs.placeholder_journal: "radarr@trevor ou radarr@trevor.service"
 settings.logs.empty_hint: "Choisissez une application installée ou saisissez une unité / un chemin, puis chargez les logs."
 settings.logs.inspector: "Inspecteur de logs"
