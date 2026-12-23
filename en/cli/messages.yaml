@@ -162,6 +162,8 @@ lifecycle.error.midarr.radarr_or_sonarr_sibling_missing: "{arg0}: install Radarr
 lifecycle.error.midarr.radarr_port_or_api_key_is_unavailable: "{arg0}: Radarr port or API key is unavailable."
 lifecycle.error.midarr.sonarr_port_or_api_key_is_unavailable: "{arg0}: Sonarr port or API key is unavailable."
 lifecycle.error.muxarr.dotnet_publish_muxarr_web_failed: "{arg0}: dotnet publish Muxarr.Web failed."
+lifecycle.error.muxarr.ffmpeg_8_1_or_newer_is_required: "{arg0}: ffmpeg 8.1 or newer is required."
+lifecycle.error.muxarr.ffmpeg_portable_install_failed: "{arg0}: portable ffmpeg install failed."
 lifecycle.error.muxarr.muxarr_web_publish_output_missing: "{arg0}: Muxarr.Web publish output missing."
 lifecycle.error.muxarr.web_ui_did_not_become_ready: "{arg0}: Muxarr web UI did not become ready."
 lifecycle.error.mylar3.web_ui_did_not_become_ready: "{arg0}: Mylar3 web UI did not become ready."
