@@ -147,6 +147,7 @@ lifecycle.error.lingarr.dotnet_publish_lingarr_server_failed: "{arg0}: dotnet pu
 lifecycle.error.lingarr.lingarr_client_missing_after_clone: "{arg0}: Lingarr.Client missing after clone."
 lifecycle.error.lingarr.lingarr_server_publish_output_missing: "{arg0}: Lingarr.Server publish output missing."
 lifecycle.error.listenarr.listenarr_api_missing_after_release_extract: "{arg0}: Listenarr.Api missing after release extract."
+lifecycle.error.maintainerr.canvas_native_module_missing: "{arg0} : le module natif canvas est absent après la compilation."
 lifecycle.error.maintainerr.failed_to_stage_ui_into: "{arg0}: Failed to stage UI into {arg1}."
 lifecycle.error.maintainerr.server_dist_main_js_missing_after_turbo_build: "{arg0}: server dist/main.js missing after turbo build."
 lifecycle.error.medusa.uv_sync_failed_falling_back_to_requirements_txt: "{arg0}: uv sync failed; falling back to requirements.txt."
