@@ -163,6 +163,8 @@ lifecycle.error.midarr.radarr_port_or_api_key_is_unavailable: "{arg0}: Radarr po
 lifecycle.error.midarr.sonarr_port_or_api_key_is_unavailable: "{arg0}: Sonarr port or API key is unavailable."
 lifecycle.error.muxarr.dotnet_publish_muxarr_web_failed: "{arg0}: dotnet publish Muxarr.Web failed."
 lifecycle.error.muxarr.muxarr_web_publish_output_missing: "{arg0}: Muxarr.Web publish output missing."
+lifecycle.error.muxarr.web_ui_did_not_become_ready: "{arg0}: Muxarr web UI did not become ready."
+lifecycle.error.mylar3.web_ui_did_not_become_ready: "{arg0}: Mylar3 web UI did not become ready."
 lifecycle.error.nextcloud.extract_of_nextcloud_prerelease_failed: "{arg0}: extract of Nextcloud prerelease failed."
 lifecycle.error.nextcloud.failed_to_download: "{arg0}: failed to download {arg1}."
 lifecycle.error.nextcloud.failed_to_fetch_nextcloud_stable_release: "{arg0}: failed to fetch Nextcloud stable release ({arg1})."
