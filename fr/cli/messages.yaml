@@ -158,6 +158,7 @@ lifecycle.error.kapowarr.web_ui_did_not_become_ready: "{arg0} : l'interface web 
 lifecycle.error.kavita.kavita_binary_missing_after_extract: "{arg0}: Kavita binary missing after extract."
 lifecycle.error.komga.admin_account_was_not_claimed: "{arg0} : le compte administrateur n'a pas été créé."
 lifecycle.error.komga.java_21_runtime_missing: "{arg0} : le runtime OpenJDK 21 est manquant."
+lifecycle.error.komga.java_25_runtime_missing: "{arg0} : le runtime OpenJDK 25 est manquant."
 lifecycle.error.komga.server_did_not_become_ready: "{arg0} : le serveur n'est pas devenu prêt."
 lifecycle.error.kometa.no_requirements_txt_pyproject_toml_in: "{arg0}: no requirements.txt / pyproject.toml in {arg1}."
 lifecycle.error.lingarr.dotnet_publish_lingarr_server_failed: "{arg0}: dotnet publish Lingarr.Server failed."
