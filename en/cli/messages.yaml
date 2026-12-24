@@ -184,6 +184,8 @@ lifecycle.error.novnc.xvnc_binary_missing_after_apt_install: "{arg0}: Xvnc binar
 lifecycle.error.nzbhydra2.nzbhydra2wrapperpy3_py_not_found_in_release_asset: "{arg0}: nzbhydra2wrapperPy3.py not found in release asset."
 lifecycle.error.ombi.ombi_binary_not_found_in_release_asset: "{arg0}: Ombi binary not found in release asset."
 lifecycle.error.plex.missing_template: "{arg0}: missing template {arg1}."
+lifecycle.error.posterr.request_module_install_failed: "{arg0}: unable to install the request Node module."
+lifecycle.error.posterr.web_ui_did_not_become_ready: "{arg0}: Posterr web UI did not become ready."
 lifecycle.error.prefetcharr.binary_missing_at_bin_prefetcharr: "{arg0}: binary missing at {arg1}/bin/prefetcharr."
 lifecycle.error.prefetcharr.cargo_build_release_failed: "{arg0}: cargo build --release failed."
 lifecycle.error.prefetcharr.cargo_rustup_ensure_failed: "{arg0}: cargo/rustup ensure failed."
