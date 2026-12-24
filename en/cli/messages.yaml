@@ -276,6 +276,7 @@ lifecycle.error.tunarr.tunarr_binary_missing_after_extract: "{arg0}: tunarr bina
 lifecycle.error.unmanic.cloned_source_install_failed: "{arg0}: cloned source install failed."
 lifecycle.error.unmanic.frontend_build_failed: "{arg0}: frontend build failed."
 lifecycle.error.unmanic.frontend_submodule_missing: "{arg0}: frontend submodule is missing."
+lifecycle.error.unmanic.git_history_missing: "{arg0}: cloned source git history is missing release tags."
 lifecycle.error.unmanic.pypi_wheel_failed_wrapping_cloned_source: "{arg0}: PyPI wheel failed; wrapping cloned source."
 lifecycle.error.unmanic.uv_venv_requirements_failed: "{arg0}: uv venv / requirements failed."
 lifecycle.error.wizarr.missing: "{arg0}: missing {arg1}."
