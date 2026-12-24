@@ -222,6 +222,7 @@ lifecycle.error.resilio-sync.failed_to_obtain_rslsync_apt_cdn: "{arg0}: failed t
 lifecycle.error.resilio-sync.rslsync_missing_at_rslsync: "{arg0}: rslsync missing at {arg1}/rslsync."
 lifecycle.error.rtorrent.rutorrent_too_old: "rtorrent: ruTorrent {arg1} for {arg0} is too old for this rTorrent version (5.3.9 minimum)."
 lifecycle.error.rtorrent.rutorrent_update_failed: "rtorrent: ruTorrent update failed for {arg0} before switching to rTorrent {arg1}."
+lifecycle.error.seerr.web_ui_did_not_become_ready: "{arg0}: Seerr web UI did not become ready."
 lifecycle.error.shared.cmake_install_failed: "{arg0}: cmake install failed."
 lifecycle.error.shared.dotnet_install_sh_failed_for_channel: "{arg0}: dotnet-install.sh failed for channel {arg1}."
 lifecycle.error.shared.dotnet_missing: "{arg0}: dotnet missing."
