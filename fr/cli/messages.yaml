@@ -266,6 +266,8 @@ lifecycle.error.thelounge.web_ui_did_not_become_ready: "{arg0} : l'interface The
 lifecycle.error.trailarr.deno_binary_missing_after_extract: "{arg0} : binaire Deno manquant après extraction."
 lifecycle.error.trailarr.deno_download_failed: "{arg0} : échec du téléchargement de Deno."
 lifecycle.error.trailarr.ytdlp_missing_after_venv_sync: "{arg0} : yt-dlp manquant après la synchronisation du venv."
+lifecycle.error.tracearr.database_migration_failed: "{arg0} : échec de la migration de la base de données."
+lifecycle.error.tracearr.postgresql_unavailable: "{arg0} : PostgreSQL n'est pas disponible."
 lifecycle.error.threadfin.foreground_probe_8s: "{arg0}: foreground probe (8s)."
 lifecycle.error.threadfin.settings_json_was_not_created: "{arg0}: settings.json was not created."
 lifecycle.error.threadfin.unit_is_not_active: "{arg0}: unit is not active."
