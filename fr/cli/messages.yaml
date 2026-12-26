@@ -773,6 +773,7 @@ errors.software.username_required: "Un nom d'utilisateur est requis pour {arg0} 
 errors.software.unknown_app: "Application inconnue : {arg0}."
 errors.software.not_installed: "{arg0} n'est pas installé pour {arg1}."
 errors.software.already_installed: "{arg0} est déjà installé pour {arg1}."
+errors.software.port_digits_empty: La valeur de port ne contient aucun chiffre.
 errors.software.validation_port_type: Invalid port type specified for {arg0}.
 errors.software.validation_request_command: Request Command Not Available.
 errors.software.version_probe_failed: "Could not determine the runtime version of {arg0}."
@@ -1019,6 +1020,7 @@ errors.workspace.create_virtual_environment: Failed Create Venvironment.
 errors.workspace.execute_updates: Some updates failed
 errors.workspace.find_cargo_command: cargo introuvable. Cette commande nécessite cargo ou rustup.
 errors.workspace.find_cmake_command: cmake introuvable. Cette commande nécessite cmake.
+errors.workspace.dotnet_ensure_failed: "Échec de l'installation du SDK .NET canal {arg0}."
 errors.workspace.find_dotnet_command: dotnet introuvable. Cette commande nécessite le SDK .NET.
 errors.workspace.find_make_command: make not found. This command requires make.
 errors.workspace.find_ninja_command: ninja introuvable. Cette commande nécessite ninja-build.
