@@ -1705,6 +1705,8 @@ monitoring.alerts.datacap_high: "Quota data presque atteint"
 monitoring.alerts.datacap_probe_failed: "Impossible de lire le compteur de quota."
 monitoring.alerts.fail2ban_down: "Fail2ban n’est pas actif"
 monitoring.alerts.smart_failed: "SMART en échec sur {name}"
+monitoring.alerts.kernel_controls: Des contrôles d’élévation de privilèges du noyau demandent une action
+monitoring.alerts.kernel_fixes: Le paquet noyau est en retard sur les correctifs d’élévation de privilèges listés
 monitoring.alerts.smart_unknown: "SMART inconnu sur {name}"
 monitoring.alerts.storage_btrfs: "Problème Btrfs sur {name}"
 monitoring.alerts.storage_raid: "Problème RAID sur {name}"
@@ -3916,7 +3918,7 @@ troubleshooting.audit_kernel_cleanup: Nettoyage des restes du noyau custom deman
 troubleshooting.error.kernel_not_custom: Le noyau en cours n'est pas un noyau custom.
 troubleshooting.error.kernel_cleanup_unavailable: Le nettoyage n'est disponible qu'après un démarrage sur le noyau de la distribution, s'il reste des fichiers custom.
 troubleshooting.mitigations.title: Correctifs d’élévation de privilèges du noyau
-troubleshooting.mitigations.help: Cette carte vérifie si le noyau de distribution installé contient déjà une courte liste de correctifs d’élévation de privilèges. Les lignes CPU liées aux canaux auxiliaires sont indiquées à part dans Santé matérielle.
+troubleshooting.mitigations.help: Un correctif d’élévation de privilèges du noyau demande encore une action. Les lignes CPU liées aux canaux auxiliaires restent dans Santé matérielle.
 troubleshooting.mitigations.status_ok: "Le noyau {version} contient les correctifs d’élévation de privilèges listés."
 troubleshooting.mitigations.status_open: "{count} contrôle(s) demandent encore une action."
 troubleshooting.mitigations.status_kernel: "Le noyau {version} est en retard sur les correctifs de distribution listés pour {count} point(s)."

@@ -1705,6 +1705,8 @@ monitoring.alerts.datacap_high: "Data cap nearly exhausted"
 monitoring.alerts.datacap_probe_failed: "Could not read data-cap counter."
 monitoring.alerts.fail2ban_down: "Fail2ban is not running"
 monitoring.alerts.smart_failed: "SMART failed on {name}"
+monitoring.alerts.kernel_controls: Kernel privilege-escalation controls need action
+monitoring.alerts.kernel_fixes: Kernel package is behind listed privilege-escalation fixes
 monitoring.alerts.smart_unknown: "SMART unknown on {name}"
 monitoring.alerts.storage_btrfs: "Btrfs issue on {name}"
 monitoring.alerts.storage_raid: "RAID issue on {name}"
@@ -3917,7 +3919,7 @@ troubleshooting.audit_kernel_cleanup: Custom kernel leftover cleanup requested
 troubleshooting.error.kernel_not_custom: The running kernel is not a custom kernel.
 troubleshooting.error.kernel_cleanup_unavailable: Cleanup is available only after booting the distribution kernel, when custom leftovers remain.
 troubleshooting.mitigations.title: Kernel privilege-escalation fixes
-troubleshooting.mitigations.help: This card checks whether the installed distribution kernel already contains a short list of privilege-escalation fixes. CPU side-channel lines are reported separately under Hardware health.
+troubleshooting.mitigations.help: A kernel privilege-escalation fix still needs attention. CPU side-channel lines stay under Hardware health.
 troubleshooting.mitigations.status_ok: "Kernel {version} includes the listed privilege-escalation fixes."
 troubleshooting.mitigations.status_open: "{count} control(s) still need action."
 troubleshooting.mitigations.status_kernel: "Kernel {version} is behind the listed distribution fixes for {count} issue(s)."
