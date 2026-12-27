@@ -3894,6 +3894,15 @@ troubleshooting.raid_manage.confirm_format: Formater et monter le périphérique
 troubleshooting.raid_manage.job_started: "Tâche {id} démarrée…"
 troubleshooting.raid_manage.job_done: Tâche RAID terminée.
 troubleshooting.raid_manage.job_failed: Tâche RAID en échec.
+troubleshooting.ovh_kernel.title: Noyau OVH
+troubleshooting.ovh_kernel.help: "Cet hôte tourne encore avec un noyau OVH ({release}). Vous pouvez installer le noyau de la distribution et recaler GRUB. Un redémarrage est ensuite nécessaire."
+troubleshooting.ovh_kernel.replace: Remplacer le noyau OVH
+troubleshooting.confirm.ovh_kernel_replace: "Installer le noyau de la distribution et recaler le script GRUB OVH ? Un redémarrage sera nécessaire pour changer de noyau."
+troubleshooting.modal.ovh_kernel_replace_title: Remplacer le noyau OVH
+troubleshooting.running.ovh_kernel_replace: Remplacement du noyau OVH…
+troubleshooting.audit_ovh_kernel_replace: Remplacement du noyau OVH demandé
+troubleshooting.error.ovh_kernel_not_running: Le noyau en cours n'est pas un noyau OVH.
+troubleshooting.error.ovh_kernel_enable_failed: Impossible d'activer le remplacement du noyau OVH.
 troubleshooting.quick_actions.title: Actions rapides
 troubleshooting.quick_actions.help: Libérer le cache pages et éventuellement redémarrer l’hôte. Les deux actions sont auditées.
 troubleshooting.quick_actions.optimize: Libérer les caches mémoire

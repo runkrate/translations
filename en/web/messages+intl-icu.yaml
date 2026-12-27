@@ -3895,6 +3895,15 @@ troubleshooting.raid_manage.confirm_format: Format and mount the RAID device? Ex
 troubleshooting.raid_manage.job_started: "Job {id} started…"
 troubleshooting.raid_manage.job_done: RAID job finished.
 troubleshooting.raid_manage.job_failed: RAID job failed.
+troubleshooting.ovh_kernel.title: OVH kernel
+troubleshooting.ovh_kernel.help: "This host is still running an OVH kernel ({release}). You can install the distribution kernel and retarget GRUB. A reboot is required afterwards."
+troubleshooting.ovh_kernel.replace: Replace OVH kernel
+troubleshooting.confirm.ovh_kernel_replace: "Install the distribution kernel and retarget the OVH GRUB script? A reboot is required to switch kernels."
+troubleshooting.modal.ovh_kernel_replace_title: Replace OVH kernel
+troubleshooting.running.ovh_kernel_replace: Replacing the OVH kernel…
+troubleshooting.audit_ovh_kernel_replace: OVH kernel replacement requested
+troubleshooting.error.ovh_kernel_not_running: The running kernel is not an OVH kernel.
+troubleshooting.error.ovh_kernel_enable_failed: Could not enable OVH kernel replacement.
 troubleshooting.quick_actions.title: Quick actions
 troubleshooting.quick_actions.help: Free page cache and optionally reboot the host. Both actions are audited.
 troubleshooting.quick_actions.optimize: Free memory caches
