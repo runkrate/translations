@@ -2976,7 +2976,6 @@ license.replace_heading: Remplacer la licence
 license.replace_help: Renseignez les informations de la nouvelle licence, puis appliquez le changement.
 license.new_key_label: Nouvelle clé de licence
 license.account_email_label: Email du compte (requis pour les clés payantes)
-license.apply_new: Appliquer la nouvelle licence
 playback.portal.detail.versions: "Versions disponibles"
 playback.portal.detail.credits: "Distribution et équipe"
 playback.portal.detail.copy_id: "Copier l’identifiant"

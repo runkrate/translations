@@ -2977,7 +2977,6 @@ license.replace_heading: Replace license
 license.replace_help: Enter the new license details, then apply the change.
 license.new_key_label: New license key
 license.account_email_label: Account email (required for paid keys)
-license.apply_new: Apply new license
 playback.portal.detail.versions: "Available versions"
 playback.portal.detail.credits: "Cast and crew"
 playback.portal.detail.copy_id: "Copy item ID"
