@@ -2340,6 +2340,7 @@ system.about.updates_krate_cta: "Ouvrir les mises à jour Krate"
 system.about.updates_krate_current: "Version actuelle : {version}"
 system.about.updates_krate_hint: "Ouvrir la page Krate pour vérifier et appliquer les mises à jour plateforme."
 system.about.version.composer: Composer
+system.about.version.kernel: Noyau
 system.about.version.krate: Krate
 system.about.version.php: PHP
 system.about.version.pnpm: pnpm

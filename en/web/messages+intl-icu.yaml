@@ -2341,6 +2341,7 @@ system.about.updates_krate_cta: "Open Krate updates"
 system.about.updates_krate_current: "Current version: {version}"
 system.about.updates_krate_hint: "Open the Krate update page to check and apply platform updates."
 system.about.version.composer: Composer
+system.about.version.kernel: Kernel
 system.about.version.krate: Krate
 system.about.version.php: PHP
 system.about.version.pnpm: pnpm
