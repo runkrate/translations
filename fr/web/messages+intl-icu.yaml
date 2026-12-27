@@ -2367,7 +2367,6 @@ system.update.channel_main: Main (stable)
 system.update.channel_main_note: "Main suit les versions stables recommandées pour les hôtes en production."
 system.update.channel_beta: Bêta
 system.update.channel_beta_note: "Builds plus tôt. Licences Beta et Dev uniquement ; Free/Pro retombent sur Main."
-system.update.channel_save: Enregistrer le canal
 system.update.channel_saving: Enregistrement du canal…
 system.update.channel_saved: Canal de mise à jour enregistré.
 system.update.channel_failed: Échec de l’enregistrement du canal.

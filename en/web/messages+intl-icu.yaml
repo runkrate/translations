@@ -2368,7 +2368,6 @@ system.update.channel_main: Main (stable)
 system.update.channel_main_note: "Main tracks stable releases recommended for production hosts."
 system.update.channel_beta: Beta
 system.update.channel_beta_note: "Earlier builds. Beta and Dev licenses only; Free/Pro fall back to Main."
-system.update.channel_save: Save channel
 system.update.channel_saving: Saving channel…
 system.update.channel_saved: Update channel saved.
 system.update.channel_failed: Failed to save update channel.
