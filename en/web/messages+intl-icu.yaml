@@ -1294,6 +1294,8 @@ vpn.gateway.enroll: Enroll
 vpn.gateway.enrolled: "User enrolled"
 vpn.gateway.revoke: Revoke
 vpn.gateway.mode: Mode
+vpn.gateway.mode_split: Split
+vpn.gateway.mode_full: Full
 vpn.gateway.empty: "No enrolled users."
 vpn.routes.title: "App VPN"
 vpn.routes.hint: "Bind each installed app instance to its own WireGuard peer (stage before install, enable/disable, optional kill switch and port-forward). Not a host-wide on/off."

@@ -1294,6 +1294,8 @@ vpn.gateway.enroll: Inscrire
 vpn.gateway.enrolled: "Utilisateur inscrit"
 vpn.gateway.revoke: Révoquer
 vpn.gateway.mode: Mode
+vpn.gateway.mode_split: Split
+vpn.gateway.mode_full: Complet
 vpn.gateway.empty: "Aucun utilisateur inscrit."
 vpn.routes.title: "VPN par application"
 vpn.routes.hint: "Associez chaque instance installée à son propre peer WireGuard (stage avant install, activation, kill switch et port-forward optionnels). Pas un simple on/off hôte."
