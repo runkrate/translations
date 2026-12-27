@@ -1402,6 +1402,7 @@ errors.setup.limited_shell_dropin_permissions_failed: Could not set root:www-dat
 errors.setup.limited_shell_template_missing: "lshell template not found: {arg0}"
 errors.setup.kernel_mitigations_install_failed: "Failed to install kernel mitigation blacklist: {arg0}"
 errors.setup.kernel_mitigations_template_missing: "Kernel mitigation template not found: {arg0}"
+errors.setup.ovh_kernel_replace_failed: "OVH kernel replacement failed: {arg0}"
 errors.mitigations.usage: "Usage: mitigations::status [--json] or mitigations::apply [--json]"
 errors.mitigations.not_root: "mitigations::apply must run as root."
 errors.mitigations.template_missing: "Mitigation template not found: {arg0}"
@@ -1624,6 +1625,13 @@ messages.setup.phase_install_base_packages: Installing base system packages.
 messages.setup.wait_apt_lock: Waiting for apt/dpkg lock (another package manager may be running).
 messages.setup.phase_install_harmonyui: Installing HarmonyUI.
 messages.setup.phase_kernel_lpe_mitigations: Applying kernel LPE mitigations.
+messages.setup.kernel_mitigations_skipped: "Kernel mitigation controls skipped (zenfw.kernel.mitigation=false)."
+messages.setup.phase_ovh_kernel_replace: Replacing the OVH kernel with the distribution kernel.
+messages.setup.ovh_kernel_skipped: "OVH kernel replacement skipped (zenfw.kernel.ovh_replace=false)."
+messages.setup.ovh_kernel_not_running: The running kernel is not an OVH kernel; replacement skipped.
+messages.setup.ovh_kernel_reboot_needed: Reboot to use the distribution kernel.
+messages.setup.kernel_mitigation_persist_failed: Could not persist zenfw.kernel.mitigation.
+messages.setup.kernel_ovh_replace_persist_failed: Could not persist zenfw.kernel.ovh_replace.
 messages.setup.phase_secure_ssh: Securing SSH and FTP.
 messages.setup.phase_setup_igpu: Setting up Intel GPU.
 messages.setup.postinstall_user_nonfatal: "Post-install user step failed (non-fatal): {arg0}"
@@ -1690,6 +1698,8 @@ messages.setup.update_channel_persist_failed: "Failed to persist update channel:
 messages.setup.update_channel_from_license: "Update channel set to {arg0} from the active license."
 prompts.setup.confirm_install: Proceed with this configuration?
 prompts.setup.enable_raid: Configure RAID during setup?
+prompts.setup.kernel_mitigation: Apply kernel mitigation controls during setup?
+prompts.setup.kernel_ovh_replace: Replace the OVH kernel with the distribution kernel?
 prompts.setup.enable_webdav: Enable WebDAV?
 prompts.setup.field_domain: Domain name
 prompts.setup.field_email: Admin email
