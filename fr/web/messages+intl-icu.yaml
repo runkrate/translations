@@ -398,7 +398,6 @@ backups.schedule.heading: Planning
 backups.schedule.help: "Choisissez les apps, la fréquence des archives dans scheduled/, et combien en conserver. Les clichés d'installation (*_base) ne sont jamais purgés."
 backups.schedule.keep: Conserver les N dernières archives planifiées
 backups.schedule.load_failed: "Impossible de charger le planning."
-backups.schedule.save: Enregistrer le planning
 backups.schedule.save_failed: "Échec de l'enregistrement du planning de sauvegarde."
 backups.schedule.saved: Planning enregistré.
 backups.schedule.saving: Enregistrement…
@@ -2658,7 +2657,6 @@ user.media_connections.open: "Connexions média"
 user.media_connections.hint: "Les clés restent sur votre compte et servent à Playback pour l’enrichissement et les affiches."
 user.media_connections.api_key: "Clé API"
 user.media_connections.client_id: "Client ID"
-user.media_connections.save: "Enregistrer la clé"
 user.media_connections.clear: Effacer
 user.media_connections.saved: "Clé API enregistrée."
 user.media_connections.cleared: "Clé API supprimée."
@@ -2870,7 +2868,6 @@ user.widgets.page_title: "Widgets du tableau de bord"
 user.widgets.purpose: "Choisir la mise en page d'accueil et les widgets affichés."
 user.widgets.row2_collapsible: "Replier les widgets supplémentaires dans un menu déroulant"
 user.widgets.row2_collapsible_help: "Sur grand écran, lorsque cette option est activée, les widgets au-delà de la première rangée sont masqués derrière un menu déroulant. En vue mobile, tous les widgets restent visibles. Lorsqu'elle est désactivée, tous les widgets sont toujours visibles."
-user.widgets.save: "Enregistrer la sélection"
 user.widgets.selector_heading: "Widgets à afficher"
 user.widgets.selector_intro: "Cochez les widgets à afficher. L’accueil tient au plus deux rangées de 10 colonnes (les widgets larges en occupent 3)."
 user.widgets.status_navbar: "Afficher météo, date et horloge dans la barre du haut"

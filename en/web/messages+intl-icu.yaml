@@ -398,7 +398,6 @@ backups.schedule.heading: Schedule
 backups.schedule.help: "Pick apps, how often to archive them into scheduled/, and how many timed archives to keep. Install snapshots (*_base) are never pruned."
 backups.schedule.keep: Keep last N scheduled archives
 backups.schedule.load_failed: "Could not load schedule."
-backups.schedule.save: Save schedule
 backups.schedule.save_failed: "Failed to save the backup schedule."
 backups.schedule.saved: Schedule saved.
 backups.schedule.saving: Saving…
@@ -2659,7 +2658,6 @@ user.media_connections.open: "Media connections"
 user.media_connections.hint: "Keys stay on your account and are used by Playback for enrichment and cover art."
 user.media_connections.api_key: "API key"
 user.media_connections.client_id: "Client ID"
-user.media_connections.save: "Save key"
 user.media_connections.clear: Clear
 user.media_connections.saved: "API key saved."
 user.media_connections.cleared: "API key removed."
@@ -2871,7 +2869,6 @@ user.widgets.page_title: "Dashboard widgets"
 user.widgets.purpose: "Choose your home layout and visible dashboard widgets."
 user.widgets.row2_collapsible: "Collapse extra widgets into a dropdown"
 user.widgets.row2_collapsible_help: "On large screens, when enabled, widgets beyond the first row are hidden behind a dropdown. In the mobile view, every widget stays visible. When disabled, all widgets are always visible."
-user.widgets.save: "Save selection"
 user.widgets.selector_heading: "Widgets to show"
 user.widgets.selector_intro: "Tick the widgets to show. The home dashboard fits at most two rows of 10 columns (wide widgets use 3)."
 user.widgets.status_navbar: "Show weather, date and clock in the top bar"
