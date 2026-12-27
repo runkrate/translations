@@ -3895,15 +3895,27 @@ troubleshooting.raid_manage.confirm_format: Format and mount the RAID device? Ex
 troubleshooting.raid_manage.job_started: "Job {id} started…"
 troubleshooting.raid_manage.job_done: RAID job finished.
 troubleshooting.raid_manage.job_failed: RAID job failed.
-troubleshooting.ovh_kernel.title: OVH kernel
-troubleshooting.ovh_kernel.help: "This host is still running an OVH kernel ({release}). You can install the distribution kernel and retarget GRUB. A reboot is required afterwards."
-troubleshooting.ovh_kernel.replace: Replace OVH kernel
-troubleshooting.confirm.ovh_kernel_replace: "Install the distribution kernel and retarget the OVH GRUB script? A reboot is required to switch kernels."
-troubleshooting.modal.ovh_kernel_replace_title: Replace OVH kernel
-troubleshooting.running.ovh_kernel_replace: Replacing the OVH kernel…
-troubleshooting.audit_ovh_kernel_replace: OVH kernel replacement requested
-troubleshooting.error.ovh_kernel_not_running: The running kernel is not an OVH kernel.
-troubleshooting.error.ovh_kernel_enable_failed: Could not enable OVH kernel replacement.
+troubleshooting.custom_kernel.title: Custom kernel
+troubleshooting.custom_kernel.help: "This host is using a custom kernel ({kind}, {release}). Replacement is done here, after install."
+troubleshooting.custom_kernel.step_replace: "Step 1: install the distribution kernel."
+troubleshooting.custom_kernel.step_reboot: "Step 3: the distribution kernel is installed. Reboot to use it."
+troubleshooting.custom_kernel.step_cleanup: "Step 4: the distribution kernel is running. You can remove leftover custom kernel files."
+troubleshooting.custom_kernel.replace: Replace kernel
+troubleshooting.custom_kernel.reboot: Reboot onto the new kernel
+troubleshooting.custom_kernel.cleanup: Remove leftovers
+troubleshooting.custom_kernel.check_ok: The distribution kernel is installed.
+troubleshooting.confirm.kernel_replace: "Install the distribution kernel in place of the custom kernel? A reboot will be requested afterwards."
+troubleshooting.confirm.kernel_cleanup: "Remove leftover custom kernel packages? The host must already be running the distribution kernel."
+troubleshooting.modal.kernel_replace_title: Replace custom kernel
+troubleshooting.modal.kernel_cleanup_title: Remove custom kernel leftovers
+troubleshooting.running.kernel_replace: Installing the distribution kernel…
+troubleshooting.running.kernel_check: Checking the distribution kernel…
+troubleshooting.running.kernel_cleanup: Removing custom kernel leftovers…
+troubleshooting.audit_kernel_replace: Custom kernel replacement requested
+troubleshooting.audit_kernel_check: Kernel check requested
+troubleshooting.audit_kernel_cleanup: Custom kernel leftover cleanup requested
+troubleshooting.error.kernel_not_custom: The running kernel is not a custom kernel.
+troubleshooting.error.kernel_cleanup_unavailable: Cleanup is available only after booting the distribution kernel, when custom leftovers remain.
 troubleshooting.quick_actions.title: Quick actions
 troubleshooting.quick_actions.help: Free page cache and optionally reboot the host. Both actions are audited.
 troubleshooting.quick_actions.optimize: Free memory caches

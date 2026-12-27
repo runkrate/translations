@@ -3894,15 +3894,27 @@ troubleshooting.raid_manage.confirm_format: Formater et monter le périphérique
 troubleshooting.raid_manage.job_started: "Tâche {id} démarrée…"
 troubleshooting.raid_manage.job_done: Tâche RAID terminée.
 troubleshooting.raid_manage.job_failed: Tâche RAID en échec.
-troubleshooting.ovh_kernel.title: Noyau OVH
-troubleshooting.ovh_kernel.help: "Cet hôte tourne encore avec un noyau OVH ({release}). Vous pouvez installer le noyau de la distribution et recaler GRUB. Un redémarrage est ensuite nécessaire."
-troubleshooting.ovh_kernel.replace: Remplacer le noyau OVH
-troubleshooting.confirm.ovh_kernel_replace: "Installer le noyau de la distribution et recaler le script GRUB OVH ? Un redémarrage sera nécessaire pour changer de noyau."
-troubleshooting.modal.ovh_kernel_replace_title: Remplacer le noyau OVH
-troubleshooting.running.ovh_kernel_replace: Remplacement du noyau OVH…
-troubleshooting.audit_ovh_kernel_replace: Remplacement du noyau OVH demandé
-troubleshooting.error.ovh_kernel_not_running: Le noyau en cours n'est pas un noyau OVH.
-troubleshooting.error.ovh_kernel_enable_failed: Impossible d'activer le remplacement du noyau OVH.
+troubleshooting.custom_kernel.title: Noyau custom
+troubleshooting.custom_kernel.help: "Cet hôte utilise un noyau custom ({kind}, {release}). Le remplacement se fait ici, après l'installation."
+troubleshooting.custom_kernel.step_replace: "Étape 1 : installer le noyau de la distribution."
+troubleshooting.custom_kernel.step_reboot: "Étape 3 : le noyau de la distribution est installé. Redémarrez pour l'utiliser."
+troubleshooting.custom_kernel.step_cleanup: "Étape 4 : le noyau de la distribution est en cours. Vous pouvez retirer les restes du noyau custom."
+troubleshooting.custom_kernel.replace: Remplacer le noyau
+troubleshooting.custom_kernel.reboot: Redémarrer sur le nouveau noyau
+troubleshooting.custom_kernel.cleanup: Retirer les restes
+troubleshooting.custom_kernel.check_ok: Le noyau de la distribution est installé.
+troubleshooting.confirm.kernel_replace: "Installer le noyau de la distribution à la place du noyau custom ? Le redémarrage sera demandé ensuite."
+troubleshooting.confirm.kernel_cleanup: "Retirer les paquets restants du noyau custom ? L'hôte doit déjà tourner sur le noyau de la distribution."
+troubleshooting.modal.kernel_replace_title: Remplacer le noyau custom
+troubleshooting.modal.kernel_cleanup_title: Retirer les restes du noyau custom
+troubleshooting.running.kernel_replace: Installation du noyau de la distribution…
+troubleshooting.running.kernel_check: Vérification du noyau de la distribution…
+troubleshooting.running.kernel_cleanup: Retrait des restes du noyau custom…
+troubleshooting.audit_kernel_replace: Remplacement du noyau custom demandé
+troubleshooting.audit_kernel_check: Vérification du noyau demandée
+troubleshooting.audit_kernel_cleanup: Nettoyage des restes du noyau custom demandé
+troubleshooting.error.kernel_not_custom: Le noyau en cours n'est pas un noyau custom.
+troubleshooting.error.kernel_cleanup_unavailable: Le nettoyage n'est disponible qu'après un démarrage sur le noyau de la distribution, s'il reste des fichiers custom.
 troubleshooting.quick_actions.title: Actions rapides
 troubleshooting.quick_actions.help: Libérer le cache pages et éventuellement redémarrer l’hôte. Les deux actions sont auditées.
 troubleshooting.quick_actions.optimize: Libérer les caches mémoire
