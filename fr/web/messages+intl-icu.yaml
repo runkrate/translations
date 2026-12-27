@@ -2234,6 +2234,8 @@ settings.services.unit.downloads_mercure: Éditeur Mercure des téléchargements
 settings.services.unit.downloads_mercure_help: Publie les instantanés de téléchargements par utilisateur via Mercure pour le widget du tableau de bord.
 settings.services.unit.harmony_worker: Worker Harmony
 settings.services.unit.harmony_worker_help: Consommateur Messenger pour l’App Store et les tâches zen détachées.
+settings.services.unit.terminal_gateway: Passerelle terminal
+settings.services.unit.terminal_gateway_help: Relais WebSocket local entre le navigateur et le shell du terminal web.
 settings.services.unit.mercure: Hub Mercure
 settings.services.unit.mercure_help: Hub temps réel pour la télémétrie et l’état des apps.
 settings.services.unit.playback_history: Timer d’historique Playback
@@ -2417,25 +2419,25 @@ terminal.status.locked: Verrouillé
 terminal.title: Terminal
 terminal.unlock.cancel: Annuler
 terminal.unlock.error_password_required: "Le mot de passe est requis."
-terminal.unlock.help: "Entrez le mot de passe de votre compte pour ouvrir le terminal. Le déverrouillage dure environ 20 minutes d’activité ; fermer ou terminer la session verrouille à nouveau."
+terminal.unlock.help: "Entrez le mot de passe de votre compte pour ouvrir le terminal. Le déverrouillage dure environ 20 minutes d’activité. Quitter la page détache le shell sans le tuer ; terminer la session le ferme et verrouille à nouveau."
 terminal.unlock.open: Déverrouiller le terminal
 terminal.unlock.connect: Connecter
 terminal.unlock.password_label: "Mot de passe du compte"
 terminal.unlock.submit: Déverrouiller et connecter
 terminal.unlock.title: "Déverrouiller le terminal"
 terminal.unlock.unlocked_title: "Terminal déverrouillé"
-terminal.unlock.unlocked_help: "Vous pouvez ouvrir un shell sans ressaisir le mot de passe tant que le déverrouillage n’a pas expiré ou que vous n’avez pas terminé la session."
+terminal.unlock.unlocked_help: "Vous pouvez ouvrir ou rattacher un shell sans ressaisir le mot de passe tant que le déverrouillage n’a pas expiré ou que vous n’avez pas terminé la session."
 terminal.unlock.wrong_password: "Mot de passe incorrect."
 terminal.unlock.hint: "Le mot de passe HarmonyUI confirme votre identité avant d’ouvrir un shell."
 terminal.unlock.expires: "Déverrouillé · ~{minutes} min restantes"
 terminal.unlock.reconnect: Reconnecter
 terminal.unlock.required: "Terminal verrouillé. Déverrouillez d’abord avec votre mot de passe."
 terminal.unlock.locked_idle: "Terminal verrouillé après inactivité."
-terminal.unlock.reattach_hint: "Le déverrouillage est encore valide — connectez-vous pour ouvrir un shell, ou reconnectez après une coupure sans ressaisir le mot de passe."
-terminal.unlock.reconnect_banner: "Shell déconnecté. Reconnectez tant que le déverrouillage est actif, ou terminez la session pour verrouiller à nouveau."
+terminal.unlock.reattach_hint: "Le déverrouillage est encore valide — rattachez le shell en cours, ou reconnectez après une coupure sans ressaisir le mot de passe."
+terminal.unlock.reconnect_banner: "Liaison interrompue. Rattachez le shell tant que le déverrouillage est actif, ou terminez la session pour verrouiller à nouveau."
 terminal.users_link: Utilisateurs
 terminal.sessions.title: Shells actifs
-terminal.sessions.help: Vos sessions terminal web sur cet hôte (utilisateur, répertoire de départ, inactivité).
+terminal.sessions.help: Vos sessions terminal web sur cet hôte. Quitter la page laisse le shell vivant ; rattacher réaffiche l’historique récent.
 terminal.sessions.empty: Aucune session terminal pour le moment.
 terminal.sessions.loading: Chargement des sessions…
 terminal.sessions.user: Utilisateur
@@ -2444,15 +2446,15 @@ terminal.sessions.idle: "Inactif {seconds}"
 terminal.sessions.idle_active: Actif
 terminal.sessions.alive: Vivant
 terminal.sessions.dead: Arrêté
-terminal.sessions.attach: Reconnecter
-terminal.sessions.signal: SIGTERM
+terminal.sessions.attach: Rattacher
+terminal.sessions.signal: Interrompre
 terminal.sessions.kill: Tuer
 terminal.kill: Terminer la session
 terminal.kill.done: "Session terminal terminée."
 terminal.kill.confirm: "Terminer cette session terminal et verrouiller la console ?"
-terminal.signal.term: SIGTERM
-terminal.signal.term_help: Envoyer SIGTERM au helper du shell (arrêt doux).
-terminal.signal.term_done: "SIGTERM envoyé à la session terminal."
+terminal.signal.term: Interrompre
+terminal.signal.term_help: Envoyer Ctrl+C au shell (interrompre la commande en cours).
+terminal.signal.term_done: "Interruption envoyée au shell."
 terminal.signal.kill: Tuer
 terminal.clipboard.toolbar: Presse-papiers
 terminal.clipboard.copy: Copier
