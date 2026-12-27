@@ -3850,9 +3850,9 @@ troubleshooting.hardware_inventory.fetch_failed: Could not load hardware invento
 troubleshooting.hardware_inventory.product: Product
 troubleshooting.hardware_inventory.cpu_mem: "CPU / memory"
 troubleshooting.hardware_inventory.fans: Fans
-troubleshooting.hardware_inventory.vuln_name: Vulnerability
+troubleshooting.hardware_inventory.vuln_name: CPU issue
 troubleshooting.hardware_inventory.vuln_state: State
-troubleshooting.hardware_inventory.vulns_empty: No vulnerability sysfs entries.
+troubleshooting.hardware_inventory.vulns_empty: No CPU side-channel entries.
 troubleshooting.hardware_inventory.throttle_events: Throttle events
 troubleshooting.hardware_inventory.rapl_yes: RAPL present
 troubleshooting.hardware_inventory.rapl_no: RAPL absent
@@ -3916,9 +3916,9 @@ troubleshooting.audit_kernel_check: Kernel check requested
 troubleshooting.audit_kernel_cleanup: Custom kernel leftover cleanup requested
 troubleshooting.error.kernel_not_custom: The running kernel is not a custom kernel.
 troubleshooting.error.kernel_cleanup_unavailable: Cleanup is available only after booting the distribution kernel, when custom leftovers remain.
-troubleshooting.mitigations.title: Kernel mitigation controls
-troubleshooting.mitigations.help: These controls block kernel modules tied to known privilege-escalation paths. They do not change CPU lines that depend on the platform. A distribution kernel that already includes the listed fixes does not need these controls.
-troubleshooting.mitigations.status_ok: The installed kernel includes the listed fixes.
+troubleshooting.mitigations.title: Kernel privilege-escalation fixes
+troubleshooting.mitigations.help: This card checks whether the installed distribution kernel already contains a short list of privilege-escalation fixes. CPU side-channel lines are reported separately under Hardware health.
+troubleshooting.mitigations.status_ok: "Kernel {version} includes the listed privilege-escalation fixes."
 troubleshooting.mitigations.status_open: "{count} control(s) still need action."
 troubleshooting.mitigations.status_kernel: "Kernel {version} is behind the listed distribution fixes for {count} issue(s)."
 troubleshooting.mitigations.usb_busy: USB storage is in use, so those module controls stay available.
@@ -4104,7 +4104,7 @@ troubleshooting.hardware_inventory.cpu: CPU
 troubleshooting.hardware_inventory.memory: Memory
 troubleshooting.hardware_inventory.temps: Temperature
 troubleshooting.hardware_inventory.dimm_temps: DIMM temperatures
-troubleshooting.hardware_inventory.vulns_detail: Vulnerability detail
+troubleshooting.hardware_inventory.vulns_detail: CPU side-channel detail
 troubleshooting.hardware_inventory.writeback: Writeback cleanup
 troubleshooting.hardware_inventory.sampled_now: Sampled
 troubleshooting.hardware_inventory.type: Type
@@ -4132,7 +4132,7 @@ troubleshooting.hardware_inventory.throttle_core: Core
 troubleshooting.hardware_inventory.throttle_package: Package
 troubleshooting.hardware_inventory.throttle_not_exposed: Not exposed
 troubleshooting.hardware_inventory.throttle_window: Active window
-troubleshooting.hardware_inventory.vulns_summary: Vulnerabilities
+troubleshooting.hardware_inventory.vulns_summary: CPU side-channel status
 troubleshooting.hardware_inventory.vuln_mitigated: mitigated
 troubleshooting.hardware_inventory.vuln_vulnerable: vulnerable
 troubleshooting.hardware_inventory.vuln_unknown: unknown

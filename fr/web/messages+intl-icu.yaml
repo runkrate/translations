@@ -3849,9 +3849,9 @@ troubleshooting.hardware_inventory.fetch_failed: Impossible de charger l’inven
 troubleshooting.hardware_inventory.product: Produit
 troubleshooting.hardware_inventory.cpu_mem: "CPU / mémoire"
 troubleshooting.hardware_inventory.fans: Ventilateurs
-troubleshooting.hardware_inventory.vuln_name: Vulnérabilité
+troubleshooting.hardware_inventory.vuln_name: Faille CPU
 troubleshooting.hardware_inventory.vuln_state: État
-troubleshooting.hardware_inventory.vulns_empty: Aucune entrée sysfs de vulnérabilité.
+troubleshooting.hardware_inventory.vulns_empty: Aucune entrée de canal auxiliaire CPU.
 troubleshooting.hardware_inventory.throttle_events: Événements de throttling
 troubleshooting.hardware_inventory.rapl_yes: RAPL présent
 troubleshooting.hardware_inventory.rapl_no: RAPL absent
@@ -3915,9 +3915,9 @@ troubleshooting.audit_kernel_check: Vérification du noyau demandée
 troubleshooting.audit_kernel_cleanup: Nettoyage des restes du noyau custom demandé
 troubleshooting.error.kernel_not_custom: Le noyau en cours n'est pas un noyau custom.
 troubleshooting.error.kernel_cleanup_unavailable: Le nettoyage n'est disponible qu'après un démarrage sur le noyau de la distribution, s'il reste des fichiers custom.
-troubleshooting.mitigations.title: Contrôles de mitigation noyau
-troubleshooting.mitigations.help: Ces contrôles bloquent des modules noyau liés à des élévations de privilèges connues. Ils ne changent pas les lignes CPU qui dépendent de la plateforme. Un noyau de distribution qui contient déjà les correctifs listés n’a pas besoin de ces contrôles.
-troubleshooting.mitigations.status_ok: Le noyau installé contient les correctifs listés.
+troubleshooting.mitigations.title: Correctifs d’élévation de privilèges du noyau
+troubleshooting.mitigations.help: Cette carte vérifie si le noyau de distribution installé contient déjà une courte liste de correctifs d’élévation de privilèges. Les lignes CPU liées aux canaux auxiliaires sont indiquées à part dans Santé matérielle.
+troubleshooting.mitigations.status_ok: "Le noyau {version} contient les correctifs d’élévation de privilèges listés."
 troubleshooting.mitigations.status_open: "{count} contrôle(s) demandent encore une action."
 troubleshooting.mitigations.status_kernel: "Le noyau {version} est en retard sur les correctifs de distribution listés pour {count} point(s)."
 troubleshooting.mitigations.usb_busy: Le stockage USB est utilisé, ces contrôles de modules restent donc disponibles.
@@ -4103,7 +4103,7 @@ troubleshooting.hardware_inventory.cpu: CPU
 troubleshooting.hardware_inventory.memory: Mémoire
 troubleshooting.hardware_inventory.temps: Température
 troubleshooting.hardware_inventory.dimm_temps: Températures DIMM
-troubleshooting.hardware_inventory.vulns_detail: Détail des vulnérabilités
+troubleshooting.hardware_inventory.vulns_detail: Détail des canaux auxiliaires CPU
 troubleshooting.hardware_inventory.writeback: Nettoyage writeback
 troubleshooting.hardware_inventory.sampled_now: Relevé
 troubleshooting.hardware_inventory.type: Type
@@ -4131,7 +4131,7 @@ troubleshooting.hardware_inventory.throttle_core: Cœur
 troubleshooting.hardware_inventory.throttle_package: Package
 troubleshooting.hardware_inventory.throttle_not_exposed: Non exposé
 troubleshooting.hardware_inventory.throttle_window: Fenêtre active
-troubleshooting.hardware_inventory.vulns_summary: Vulnérabilités
+troubleshooting.hardware_inventory.vulns_summary: État des canaux auxiliaires CPU
 troubleshooting.hardware_inventory.vuln_mitigated: atténuées
 troubleshooting.hardware_inventory.vuln_vulnerable: vulnérables
 troubleshooting.hardware_inventory.vuln_unknown: inconnues
