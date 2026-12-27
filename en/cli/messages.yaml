@@ -1416,8 +1416,10 @@ errors.mitigations.install_failed: "Failed to install kernel mitigation controls
 info.mitigations.host: "Host: virt={arg0} kernel={arg1} cpu={arg2} microcode={arg3}"
 info.mitigations.cpu_header: "CPU vulnerabilities"
 info.mitigations.cpu_summary: "CPU summary: mitigated={arg0} unaffected={arg1} platform={arg2} vulnerable={arg3} unknown={arg4}"
+info.mitigations.kernel_header: "Kernel package {arg0} ({arg1})"
+info.mitigations.kernel_row: "{arg0}  {arg1}  {arg2}  fixed={arg3}"
 info.mitigations.lpe_header: "Kernel LPE module controls"
-info.mitigations.lpe_conf_ok: "Control file matches the packaged template."
+info.mitigations.lpe_conf_ok: "Applicable kernel module controls are in place."
 info.mitigations.lpe_row: "{arg0}  build={arg1}  blocked={arg2}  loaded={arg3}"
 info.mitigations.yes: "yes"
 info.mitigations.no: "no"
@@ -1425,6 +1427,8 @@ warnings.mitigations.cmdline_off: "Kernel command line disables CPU mitigations 
 warnings.mitigations.lpe_conf_drift: "Control file is missing or differs from the packaged template."
 warnings.mitigations.initramfs_failed: "Initramfs update after mitigation changes failed."
 warnings.mitigations.lpe_open: "{arg0} kernel LPE module control(s) still need attention."
+warnings.mitigations.kernel_behind: "{arg0} listed kernel issue(s) still need a distribution kernel update."
+warnings.mitigations.usb_busy: "USB storage is in use; USB module controls were left available."
 errors.setup.krate_conf_missing: "/root/krate.conf is missing or unreadable. Copy krate.conf.example or run setup --prompt."
 errors.setup.license_activate_bad_signature: License activation response signature is invalid.
 errors.setup.license_activate_malformed: License activation response is malformed.

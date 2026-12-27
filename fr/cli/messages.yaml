@@ -1416,8 +1416,10 @@ errors.mitigations.install_failed: "Échec d’installation des contrôles de mi
 info.mitigations.host: "Hôte : virt={arg0} noyau={arg1} cpu={arg2} microcode={arg3}"
 info.mitigations.cpu_header: "Vulnérabilités CPU"
 info.mitigations.cpu_summary: "Résumé CPU : mitigated={arg0} unaffected={arg1} platform={arg2} vulnerable={arg3} unknown={arg4}"
+info.mitigations.kernel_header: "Paquet noyau {arg0} ({arg1})"
+info.mitigations.kernel_row: "{arg0}  {arg1}  {arg2}  corrigé={arg3}"
 info.mitigations.lpe_header: "Contrôles des modules LPE du noyau"
-info.mitigations.lpe_conf_ok: "Le fichier de contrôle correspond au modèle empaqueté."
+info.mitigations.lpe_conf_ok: "Les contrôles de modules applicables sont en place."
 info.mitigations.lpe_row: "{arg0}  build={arg1}  bloqué={arg2}  chargé={arg3}"
 info.mitigations.yes: "oui"
 info.mitigations.no: "non"
@@ -1425,6 +1427,8 @@ warnings.mitigations.cmdline_off: "La ligne de commande du noyau désactive les 
 warnings.mitigations.lpe_conf_drift: "Le fichier de contrôle est absent ou différent du modèle empaqueté."
 warnings.mitigations.initramfs_failed: "La mise à jour de l’initramfs après les changements de mitigation a échoué."
 warnings.mitigations.lpe_open: "{arg0} contrôle(s) de module LPE du noyau demandent encore une action."
+warnings.mitigations.kernel_behind: "{arg0} point(s) noyau listé(s) demandent encore une mise à jour du noyau de distribution."
+warnings.mitigations.usb_busy: "Le stockage USB est utilisé ; les contrôles des modules USB restent disponibles."
 errors.setup.krate_conf_missing: "/root/krate.conf est absent ou illisible. Copiez krate.conf.example ou lancez setup --prompt."
 errors.setup.license_activate_bad_signature: La signature de la réponse d’activation de licence est invalide.
 errors.setup.license_activate_malformed: La réponse d’activation de licence est malformée.

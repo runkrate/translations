@@ -3917,9 +3917,20 @@ troubleshooting.audit_kernel_cleanup: Custom kernel leftover cleanup requested
 troubleshooting.error.kernel_not_custom: The running kernel is not a custom kernel.
 troubleshooting.error.kernel_cleanup_unavailable: Cleanup is available only after booting the distribution kernel, when custom leftovers remain.
 troubleshooting.mitigations.title: Kernel mitigation controls
-troubleshooting.mitigations.help: These controls block kernel modules tied to known privilege-escalation paths. They do not change CPU lines that depend on the platform.
-troubleshooting.mitigations.status_ok: The packaged controls are in place.
+troubleshooting.mitigations.help: These controls block kernel modules tied to known privilege-escalation paths. They do not change CPU lines that depend on the platform. A distribution kernel that already includes the listed fixes does not need these controls.
+troubleshooting.mitigations.status_ok: The installed kernel includes the listed fixes.
 troubleshooting.mitigations.status_open: "{count} control(s) still need action."
+troubleshooting.mitigations.status_kernel: "Kernel {version} is behind the listed distribution fixes for {count} issue(s)."
+troubleshooting.mitigations.usb_busy: USB storage is in use, so those module controls stay available.
+troubleshooting.mitigations.cve_row: "{id} · {name} · {state}"
+troubleshooting.mitigations.state_fixed: fixed in this kernel
+troubleshooting.mitigations.state_open: control needed
+troubleshooting.mitigations.state_mitigated: control in place
+troubleshooting.mitigations.state_kernel: kernel update needed
+troubleshooting.mitigations.state_absent: not present on this kernel
+troubleshooting.mitigations.state_unaffected: not affected
+troubleshooting.mitigations.state_skipped: USB storage in use
+troubleshooting.mitigations.state_unknown: unknown
 troubleshooting.mitigations.module_row: "{name} · {build} · blocked {blocked} · loaded {loaded}"
 troubleshooting.mitigations.yes: "yes"
 troubleshooting.mitigations.no: "no"
