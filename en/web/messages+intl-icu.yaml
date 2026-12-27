@@ -4125,6 +4125,7 @@ troubleshooting.hardware_inventory.vulns_summary: Vulnerabilities
 troubleshooting.hardware_inventory.vuln_mitigated: mitigated
 troubleshooting.hardware_inventory.vuln_vulnerable: vulnerable
 troubleshooting.hardware_inventory.vuln_unknown: unknown
+troubleshooting.hardware_inventory.vuln_platform: platform
 troubleshooting.hardware_inventory.kernel_dumps: Kernel dumps
 troubleshooting.hardware_inventory.since_boot: since boot
 troubleshooting.hardware_inventory.mem_visible: Visible total

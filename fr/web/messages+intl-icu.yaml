@@ -4124,6 +4124,7 @@ troubleshooting.hardware_inventory.vulns_summary: Vulnérabilités
 troubleshooting.hardware_inventory.vuln_mitigated: atténuées
 troubleshooting.hardware_inventory.vuln_vulnerable: vulnérables
 troubleshooting.hardware_inventory.vuln_unknown: inconnues
+troubleshooting.hardware_inventory.vuln_platform: plateforme
 troubleshooting.hardware_inventory.kernel_dumps: Vidages du noyau
 troubleshooting.hardware_inventory.since_boot: depuis le boot
 troubleshooting.hardware_inventory.mem_visible: Total visible
