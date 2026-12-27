@@ -3916,6 +3916,18 @@ troubleshooting.audit_kernel_check: Kernel check requested
 troubleshooting.audit_kernel_cleanup: Custom kernel leftover cleanup requested
 troubleshooting.error.kernel_not_custom: The running kernel is not a custom kernel.
 troubleshooting.error.kernel_cleanup_unavailable: Cleanup is available only after booting the distribution kernel, when custom leftovers remain.
+troubleshooting.mitigations.title: Kernel mitigation controls
+troubleshooting.mitigations.help: These controls block kernel modules tied to known privilege-escalation paths. They do not change CPU lines that depend on the platform.
+troubleshooting.mitigations.status_ok: The packaged controls are in place.
+troubleshooting.mitigations.status_open: "{count} control(s) still need action."
+troubleshooting.mitigations.module_row: "{name} · {build} · blocked {blocked} · loaded {loaded}"
+troubleshooting.mitigations.yes: "yes"
+troubleshooting.mitigations.no: "no"
+troubleshooting.mitigations.apply: Apply controls
+troubleshooting.confirm.mitigations_apply: "Install the kernel mitigation controls and unload the matching modules when they are idle?"
+troubleshooting.modal.mitigations_apply_title: Apply mitigation controls
+troubleshooting.running.mitigations_apply: Applying mitigation controls…
+troubleshooting.audit_mitigations_apply: Mitigation control apply requested
 troubleshooting.quick_actions.title: Quick actions
 troubleshooting.quick_actions.help: Free page cache and optionally reboot the host. Both actions are audited.
 troubleshooting.quick_actions.optimize: Free memory caches

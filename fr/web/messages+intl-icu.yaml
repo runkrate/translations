@@ -3915,6 +3915,18 @@ troubleshooting.audit_kernel_check: Vérification du noyau demandée
 troubleshooting.audit_kernel_cleanup: Nettoyage des restes du noyau custom demandé
 troubleshooting.error.kernel_not_custom: Le noyau en cours n'est pas un noyau custom.
 troubleshooting.error.kernel_cleanup_unavailable: Le nettoyage n'est disponible qu'après un démarrage sur le noyau de la distribution, s'il reste des fichiers custom.
+troubleshooting.mitigations.title: Contrôles de mitigation noyau
+troubleshooting.mitigations.help: Ces contrôles bloquent des modules noyau liés à des élévations de privilèges connues. Ils ne changent pas les lignes CPU qui dépendent de la plateforme.
+troubleshooting.mitigations.status_ok: Les contrôles empaquetés sont en place.
+troubleshooting.mitigations.status_open: "{count} contrôle(s) demandent encore une action."
+troubleshooting.mitigations.module_row: "{name} · {build} · bloqué {blocked} · chargé {loaded}"
+troubleshooting.mitigations.yes: oui
+troubleshooting.mitigations.no: non
+troubleshooting.mitigations.apply: Appliquer les contrôles
+troubleshooting.confirm.mitigations_apply: "Installer les contrôles de mitigation noyau et décharger les modules concernés s'ils sont inactifs ?"
+troubleshooting.modal.mitigations_apply_title: Appliquer les contrôles de mitigation
+troubleshooting.running.mitigations_apply: Application des contrôles de mitigation…
+troubleshooting.audit_mitigations_apply: Application des contrôles de mitigation demandée
 troubleshooting.quick_actions.title: Actions rapides
 troubleshooting.quick_actions.help: Libérer le cache pages et éventuellement redémarrer l’hôte. Les deux actions sont auditées.
 troubleshooting.quick_actions.optimize: Libérer les caches mémoire
