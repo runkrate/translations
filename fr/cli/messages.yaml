@@ -697,6 +697,8 @@ errors.set.timezone_set_failed: "Failed to set system timezone to {arg0}."
 errors.set.invalid_update_channel: "Canal de mise à jour invalide : {arg0}. Utilisez main ou beta."
 errors.set.invalid_apt_auto_upgrade: "Valeur apt-auto-upgrade invalide : {arg0}. Utilisez true ou false."
 errors.set.invalid_analytics_enabled: "Valeur analytics-enabled invalide : {arg0}. Utilisez true ou false."
+errors.set.invalid_kernel_mitigation: "Valeur kernel-mitigation invalide : {arg0}. Utilisez true ou false."
+errors.set.invalid_kernel_ovh_replace: "Valeur kernel-ovh-replace invalide : {arg0}. Utilisez true ou false."
 errors.set.update_channel_not_licensed: "Le canal beta nécessite une licence beta ou développeur."
 errors.set.missing_value: "Missing value for setting: {arg0}"
 errors.set.update_failed: "Failed to update setting {arg0}: {arg1}"
@@ -1144,6 +1146,7 @@ messages.request.generate_content: Generating proxy...
 messages.prompt.show_input_error: Invalid input. Please try again.
 messages.prompt.show_reboot_prompt: System reboot required. Reboot now?
 messages.provider.configure_ovh_started: OVH configuration started
+messages.provider.ovh_kernel_disabled: "Le remplacement du noyau OVH est désactivé (zenfw.kernel.ovh_replace=false)."
 messages.provider.configure_started: Provider configuration started
 messages.provider.detect_started: "Détection de l'hébergeur…"
 messages.system.check_dotdot_path: Path starting with ".." detected
@@ -1962,6 +1965,9 @@ info.pull.prerelease_fallback: "Le canal pré-release n'est pas autorisé par la
 info.pull.dashboard_updating: "Mise à jour du tableau de bord HarmonyUI dans {arg0} (build, migrations, scan)..."
 info.pull.dashboard_update_skipped: "Mise à jour HarmonyUI ignorée (non provisionné dans {arg0})."
 info.pull.mitigations_applying: "Application des contrôles de mitigation noyau de cette release..."
+info.pull.mitigations_skipped: "Contrôles de mitigation noyau ignorés (zenfw.kernel.mitigation=false)."
+info.pull.ovh_kernel_applying: "Remplacement du noyau OVH par le noyau de la distribution..."
+info.pull.ovh_kernel_skipped: "Remplacement du noyau OVH ignoré (zenfw.kernel.ovh_replace=false)."
 info.pull.caddy_updating: "Mise à jour de Caddy depuis la dernière release caddy-builds..."
 info.pull.caddy_up_to_date: "Caddy {arg0} correspond déjà à la dernière release caddy-builds."
 info.pull.caddy_fragments_updating: "Synchronisation des fragments Caddy empaquetés vers /etc/caddy..."
@@ -1979,6 +1985,7 @@ info.pull.recovering_package: "Réinstallation du paquet KRATE précédent depui
 warnings.pull.install_retry_configure: "L'installation du paquet a bloqué sur un configure dpkg ; réparation des conffiles puis nouvel essai…"
 warnings.pull.toolchain_align_failed: "Impossible d'aligner la toolchain {arg0} (exit {arg1}) ; poursuite."
 warnings.pull.mitigations_apply_failed: "Impossible d’appliquer les contrôles de mitigation noyau (exit {arg0}) ; poursuite."
+warnings.pull.ovh_kernel_failed: "Impossible de remplacer le noyau OVH (exit {arg0}) ; poursuite."
 success.pull.completed: "KRATE mis à jour vers {arg0}."
 success.pull.restored: "État système KRATE restauré depuis {arg0}."
 success.pull.recovered: "La mise à jour n'est pas allée au bout. L'hôte est revenu sur KRATE {arg0}. Corrigez l'étape en échec, puis relancez zen pull."

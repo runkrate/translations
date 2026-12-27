@@ -697,6 +697,8 @@ errors.set.timezone_set_failed: "Failed to set system timezone to {arg0}."
 errors.set.invalid_update_channel: "Invalid update channel: {arg0}. Use main or beta."
 errors.set.invalid_apt_auto_upgrade: "Invalid apt-auto-upgrade value: {arg0}. Use true or false."
 errors.set.invalid_analytics_enabled: "Invalid analytics-enabled value: {arg0}. Use true or false."
+errors.set.invalid_kernel_mitigation: "Invalid kernel-mitigation value: {arg0}. Use true or false."
+errors.set.invalid_kernel_ovh_replace: "Invalid kernel-ovh-replace value: {arg0}. Use true or false."
 errors.set.update_channel_not_licensed: "The beta update channel requires a beta or developer license."
 errors.set.missing_value: "Missing value for setting: {arg0}"
 errors.set.update_failed: "Failed to update setting {arg0}: {arg1}"
@@ -1144,6 +1146,7 @@ messages.request.generate_content: Generating proxy...
 messages.prompt.show_input_error: Invalid input. Please try again.
 messages.prompt.show_reboot_prompt: System reboot required. Reboot now?
 messages.provider.configure_ovh_started: OVH configuration started
+messages.provider.ovh_kernel_disabled: "OVH kernel replacement is disabled (zenfw.kernel.ovh_replace=false)."
 messages.provider.configure_started: Provider configuration started
 messages.provider.detect_started: "Detecting hosting provider…"
 messages.system.check_dotdot_path: Path starting with ".." detected
@@ -1962,6 +1965,9 @@ info.pull.prerelease_fallback: "Pre-release channel is not licensed; using stabl
 info.pull.dashboard_updating: "Updating HarmonyUI dashboard at {arg0} (build, migrations, scan)..."
 info.pull.dashboard_update_skipped: "HarmonyUI dashboard update skipped (not provisioned at {arg0})."
 info.pull.mitigations_applying: "Applying kernel mitigation controls from this release..."
+info.pull.mitigations_skipped: "Kernel mitigation controls skipped (zenfw.kernel.mitigation=false)."
+info.pull.ovh_kernel_applying: "Replacing the OVH kernel with the distribution kernel..."
+info.pull.ovh_kernel_skipped: "OVH kernel replacement skipped (zenfw.kernel.ovh_replace=false)."
 info.pull.caddy_updating: "Updating Caddy from the latest caddy-builds release..."
 info.pull.caddy_up_to_date: "Caddy {arg0} already matches the latest caddy-builds release."
 info.pull.caddy_fragments_updating: "Syncing packaged Caddy fragments into /etc/caddy..."
@@ -1979,6 +1985,7 @@ info.pull.recovering_package: "Reinstalling the previous KRATE package from rele
 warnings.pull.install_retry_configure: "Package install hit a dpkg configure problem; repairing conffiles and retrying…"
 warnings.pull.toolchain_align_failed: "Could not align toolchain {arg0} (exit {arg1}); continuing."
 warnings.pull.mitigations_apply_failed: "Could not apply kernel mitigation controls (exit {arg0}); continuing."
+warnings.pull.ovh_kernel_failed: "Could not replace the OVH kernel (exit {arg0}); continuing."
 success.pull.completed: "KRATE updated to {arg0}."
 success.pull.restored: "KRATE system state restored from {arg0}."
 success.pull.recovered: "Update did not finish. The host is back on KRATE {arg0}. Fix the failed step, then run zen pull again."
