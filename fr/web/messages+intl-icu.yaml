@@ -213,9 +213,7 @@ app.store.tier.pro_badge: "Application Pro"
 app.store.filter.all: Toutes
 app.store.filter.available: Disponibles
 app.store.filter.license_blocked: "Licence requise"
-app.store.sort.label: Trier
-app.store.sort.name: Nom
-app.store.sort.app: Application
+app.store.filter.app: Application
 app.store.job.done: "Opération sur l'application terminée avec succès."
 app.store.job.reconnected: "✓ Connexion au statut du job rétablie."
 app.store.job.reconnecting: "⏳ Reconnexion au statut du job…"
