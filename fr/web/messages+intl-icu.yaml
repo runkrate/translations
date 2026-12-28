@@ -3997,6 +3997,8 @@ app.settings.theme.unknown: Ce thème n’est pas installé pour cette applicati
 app.settings.theme.unavailable: L’activation de thème n’est pas disponible pour cette application.
 app.settings.theme.activate_failed: Impossible d’activer le thème.
 app.settings.theme.deactivate_failed: Impossible de rétablir l’apparence par défaut.
+app.settings.theme.activate_done: Thème appliqué.
+app.settings.theme.deactivate_done: Apparence par défaut rétablie.
 playback.maintain.run_now: Lancer la maintenance
 playback.maintain.help: Exécute règles de pause, nettoyage transcode et purge d’activité en arrière-plan.
 playback.maintain.running: Démarrage de la maintenance…

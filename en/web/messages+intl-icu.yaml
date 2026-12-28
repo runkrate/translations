@@ -3998,6 +3998,8 @@ app.settings.theme.unknown: That theme is not installed for this application.
 app.settings.theme.unavailable: Theme activation is not available for this application.
 app.settings.theme.activate_failed: Could not activate the theme.
 app.settings.theme.deactivate_failed: Could not restore the default appearance.
+app.settings.theme.activate_done: Theme applied.
+app.settings.theme.deactivate_done: Default appearance restored.
 playback.maintain.run_now: Run maintenance now
 playback.maintain.help: Runs pause rules, transcode cleanup, and activity purge in the background.
 playback.maintain.running: Starting maintenance…
