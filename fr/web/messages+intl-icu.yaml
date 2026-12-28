@@ -3986,9 +3986,13 @@ app.settings.file.proxy_caddy: Éditer le proxy Caddy
 app.settings.proxy_auth.toggle: Basculer le web-login Caddy
 app.settings.proxy_auth.enable: Activer le web-login Caddy
 app.settings.proxy_auth.disable: Désactiver le web-login Caddy
+app.settings.theme.open: Choisir un thème
+app.settings.theme.title: Thème
+app.settings.theme.loading: Chargement des thèmes…
 app.settings.theme.activate: "Activer {name}"
 app.settings.theme.active: "{name} (actif)"
 app.settings.theme.default: Utiliser l’apparence par défaut
+app.settings.theme.default_active: Apparence par défaut (active)
 app.settings.theme.unknown: Ce thème n’est pas installé pour cette application.
 app.settings.theme.unavailable: L’activation de thème n’est pas disponible pour cette application.
 app.settings.theme.activate_failed: Impossible d’activer le thème.

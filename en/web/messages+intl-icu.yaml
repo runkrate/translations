@@ -3987,9 +3987,13 @@ app.settings.file.proxy_caddy: Edit Caddy proxy
 app.settings.proxy_auth.toggle: Toggle Caddy web-login
 app.settings.proxy_auth.enable: Enable Caddy web-login
 app.settings.proxy_auth.disable: Disable Caddy web-login
+app.settings.theme.open: Select theme
+app.settings.theme.title: Theme
+app.settings.theme.loading: Loading themes…
 app.settings.theme.activate: "Activate {name}"
 app.settings.theme.active: "{name} (active)"
 app.settings.theme.default: Use default appearance
+app.settings.theme.default_active: Default appearance (active)
 app.settings.theme.unknown: That theme is not installed for this application.
 app.settings.theme.unavailable: Theme activation is not available for this application.
 app.settings.theme.activate_failed: Could not activate the theme.
