@@ -193,6 +193,8 @@ app.store.catalog_refresh_failed: "Impossible de rafraîchir les catalogues."
 app.store.access.action_blocked: "Action non autorisée pour votre groupe d'accès."
 app.store.access.category_denied: "Non disponible pour votre groupe d'accès."
 app.store.access.no_group: "Aucun groupe d'accès assigné à votre compte."
+app.store.addon.admin_only: "Cette extension ne peut être gérée que par un administrateur."
+app.store.addon.require_parent: "Installez {app} avant d'ajouter cet élément."
 app.store.actions_menu_aria: "Autres actions"
 app.store.banner: "Bannière Appstore"
 app.store.community.infobox_body: "Cette application est publiée dans le catalogue communauté, pas dans le catalogue Core Krate. Des anomalies peuvent encore être présentes, et certaines fonctionnalités de la plateforme peuvent manquer ou ne pas être prises en charge."
@@ -1596,6 +1598,8 @@ group.streaming: Streaming
 group.tools: Outils
 group.transcode: Transcodage
 group.workflow: Flux
+group.extensions: Extensions
+group.themes: Thèmes
 label.profile.avatar: Avatar
 label.profile.backdrop: Arrière-plan
 language.en: English
