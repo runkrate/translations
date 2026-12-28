@@ -3986,6 +3986,13 @@ app.settings.file.proxy_caddy: Éditer le proxy Caddy
 app.settings.proxy_auth.toggle: Basculer le web-login Caddy
 app.settings.proxy_auth.enable: Activer le web-login Caddy
 app.settings.proxy_auth.disable: Désactiver le web-login Caddy
+app.settings.theme.activate: "Activer {name}"
+app.settings.theme.active: "{name} (actif)"
+app.settings.theme.default: Utiliser l’apparence par défaut
+app.settings.theme.unknown: Ce thème n’est pas installé pour cette application.
+app.settings.theme.unavailable: L’activation de thème n’est pas disponible pour cette application.
+app.settings.theme.activate_failed: Impossible d’activer le thème.
+app.settings.theme.deactivate_failed: Impossible de rétablir l’apparence par défaut.
 playback.maintain.run_now: Lancer la maintenance
 playback.maintain.help: Exécute règles de pause, nettoyage transcode et purge d’activité en arrière-plan.
 playback.maintain.running: Démarrage de la maintenance…
