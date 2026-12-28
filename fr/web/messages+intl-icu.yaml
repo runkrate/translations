@@ -74,6 +74,7 @@ app.discover: Découvrir
 app.dispatcharr.description: "Gestionnaire IPTV et guide des programmes auto-hébergé, capable de relayer les chaînes vers Plex, Jellyfin et Emby."
 app.emby.description: "Serveur multimédia personnel pour films, séries, musique et photos, avec applications TV, mobiles et web."
 app.episeerr.description: "Complément de Sonarr qui télécharge les épisodes choisis, prépare les suivants pendant le visionnage et peut supprimer les fichiers déjà vus."
+app.ext-rutorrent-autodl-irssi.description: "Ajoute les contrôles autodl-irssi à ruTorrent pour surveiller les annonces IRC et définir les filtres de téléchargement depuis l'interface web."
 app.fetcharr.description: "Copie les enregistrements Fetch TV suivis dans une bibliothèque Plex et peut programmer des enregistrements depuis son guide TV."
 app.filebrowser.description: "Gestionnaire de fichiers web pour parcourir, téléverser et partager des fichiers, avec un dossier par utilisateur."
 app.flaresolverr.description: "Proxy qui ouvre les pages dans un navigateur pour passer les contrôles Cloudflare et similaires, puis renvoie la page à Jackett ou aux apps *arr."
