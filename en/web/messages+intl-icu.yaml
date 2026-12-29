@@ -2773,6 +2773,8 @@ user.salt: "User Salt"
 user.username: Username
 user.vault.back_to_profile: "Back to profile"
 user.vault.cancel: Cancel
+user.vault.change: Change
+user.vault.column.actions: Actions
 user.vault.column.label: Label
 user.vault.column.password: Password
 user.vault.confirm_password: "Unlock vault"
@@ -2792,10 +2794,10 @@ user.vault.open: "Password Vault"
 user.vault.page_title: "Password vault"
 user.vault.password_label: "Account password"
 user.vault.password_placeholder: "Your password"
-user.vault.purpose: "View saved passwords after confirming your login password."
+user.vault.purpose: "View saved passwords and change application passwords after confirming your login password."
 user.vault.reveal: Unlock
 user.vault.show_passwords: "Reveal passwords"
-user.vault.show_passwords_help: "Turn on the switch and enter your account password to display vault values."
+user.vault.show_passwords_help: "Turn on the switch and enter your account password to display vault values. Change updates the application password and the vault."
 user.vault.toggle_label: Show
 user.vault.unlocked: "Vault unlocked."
 user.vault.unavailable: "Not stored in vault"

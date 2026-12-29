@@ -2772,6 +2772,8 @@ user.salt: "Sel de l'utilisateur"
 user.username: "Nom d'utilisateur"
 user.vault.back_to_profile: "Retour au profil"
 user.vault.cancel: Annuler
+user.vault.change: Changer
+user.vault.column.actions: Actions
 user.vault.column.label: Libellé
 user.vault.column.password: "Mot de passe"
 user.vault.confirm_password: "Déverrouiller le coffre-fort"
@@ -2791,10 +2793,10 @@ user.vault.open: "Coffre-fort"
 user.vault.page_title: Coffre-fort
 user.vault.password_label: "Mot de passe du compte"
 user.vault.password_placeholder: "Votre mot de passe"
-user.vault.purpose: "Afficher les mots de passe enregistrés après confirmation du mot de passe."
+user.vault.purpose: "Afficher les mots de passe enregistrés et changer les mots de passe d’application après confirmation."
 user.vault.reveal: Déverrouiller
 user.vault.show_passwords: "Afficher les mots de passe"
-user.vault.show_passwords_help: "Activez l'interrupteur et saisissez votre mot de passe de compte pour afficher les valeurs du coffre-fort."
+user.vault.show_passwords_help: "Activez l'interrupteur et saisissez votre mot de passe de compte pour afficher les valeurs du coffre-fort. Changer met à jour le mot de passe de l’application et le coffre."
 user.vault.toggle_label: Afficher
 user.vault.unlocked: "Coffre-fort déverrouillé."
 user.vault.unavailable: "Absent du coffre-fort"
