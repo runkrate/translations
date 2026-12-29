@@ -1615,6 +1615,9 @@ license.app_action.reinstall: Réinstaller
 license.app_action.remove: Supprimer
 license.app_action.reset: Réinitialiser
 license.app_action.update: "Mettre à jour"
+license.app_action.password: "Mot de passe"
+license.app_action.apikey: "Clé API"
+license.app_action.port: Port
 license.change: "Changer la licence"
 license.change_placeholder: "Entrez votre clé de licence..."
 license.custom_apps_limit: "Limite apps custom"
