@@ -813,6 +813,8 @@ errors.software.manage_port_invalid: "Port d'écoute invalide {arg0}."
 errors.software.manage_port_in_use: "Le port d'écoute {arg0} est déjà utilisé."
 errors.software.manage_ssl_port_unsupported: "{arg0} n'utilise pas de port d'écoute SSL."
 errors.software.manage_port_ssl_same: "Le port d'écoute et le port SSL doivent être distincts."
+errors.software.manage_key_missing: "Impossible de trouver la clé {arg0} pour {arg1}."
+errors.software.manage_key_write: "Impossible de mettre à jour la clé {arg0} pour {arg1}."
 errors.software.already_installed: "{arg0} est déjà installé pour {arg1}."
 errors.software.port_digits_empty: La valeur de port ne contient aucun chiffre.
 errors.software.validation_port_type: Invalid port type specified for {arg0}.

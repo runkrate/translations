@@ -813,6 +813,8 @@ errors.software.manage_port_invalid: "Invalid listen port {arg0}."
 errors.software.manage_port_in_use: "Listen port {arg0} is already in use."
 errors.software.manage_ssl_port_unsupported: "{arg0} does not use an SSL listen port."
 errors.software.manage_port_ssl_same: "The listen port and SSL port must be different."
+errors.software.manage_key_missing: "Could not find key {arg0} for {arg1}."
+errors.software.manage_key_write: "Could not update key {arg0} for {arg1}."
 errors.software.already_installed: "{arg0} is already installed for {arg1}."
 errors.software.port_digits_empty: Port value contains no digits.
 errors.software.validation_port_type: Invalid port type specified for {arg0}.
