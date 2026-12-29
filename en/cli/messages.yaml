@@ -259,6 +259,7 @@ lifecycle.error.sickchill.uv_pip_install_runtime_requirements_failed: "{arg0}: u
 lifecycle.error.sickchill.web_ui_did_not_become_ready: "{arg0}: SickChill web UI did not become ready."
 lifecycle.error.sickgear.uv_venv_pip_install_requirements_failed: "{arg0}: uv venv / pip install requirements failed."
 lifecycle.error.sickgear.web_ui_did_not_become_ready: "{arg0}: SickGear web UI did not become ready."
+lifecycle.error.stash.setup_did_not_write_config: "{arg0}: setup did not write config.yml."
 lifecycle.error.stremio.download_server_sh_missing_after_zenfw_release_extract: "{arg0}: download_server.sh missing after zenfw release extract."
 lifecycle.error.stremio.node_runtime_missing_at: "{arg0}: node runtime missing at {arg1}."
 lifecycle.error.stremio.server_js_missing_after_download_server_sh: "{arg0}: server.js missing after download_server.sh."
