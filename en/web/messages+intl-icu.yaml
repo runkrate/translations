@@ -3987,6 +3987,9 @@ app.settings.file.proxy_caddy: Edit Caddy proxy
 app.settings.proxy_auth.toggle: Toggle Caddy web-login
 app.settings.proxy_auth.enable: Enable Caddy web-login
 app.settings.proxy_auth.disable: Disable Caddy web-login
+app.settings.proxy_auth.enabled: Caddy web-login is on. Sign in with this account to open the app.
+app.settings.proxy_auth.disabled: Caddy web-login is off.
+app.settings.proxy_auth.failed: Could not update Caddy web-login.
 app.settings.theme.open: Select theme
 app.settings.theme.title: Theme
 app.settings.theme.loading: Loading themes…

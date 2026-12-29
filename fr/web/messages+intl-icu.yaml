@@ -3986,6 +3986,9 @@ app.settings.file.proxy_caddy: Éditer le proxy Caddy
 app.settings.proxy_auth.toggle: Basculer le web-login Caddy
 app.settings.proxy_auth.enable: Activer le web-login Caddy
 app.settings.proxy_auth.disable: Désactiver le web-login Caddy
+app.settings.proxy_auth.enabled: Le web-login Caddy est actif. Connectez-vous avec ce compte pour ouvrir l’application.
+app.settings.proxy_auth.disabled: Le web-login Caddy est désactivé.
+app.settings.proxy_auth.failed: Impossible de mettre à jour le web-login Caddy.
 app.settings.theme.open: Choisir un thème
 app.settings.theme.title: Thème
 app.settings.theme.loading: Chargement des thèmes…
