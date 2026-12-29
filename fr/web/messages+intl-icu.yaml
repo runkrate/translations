@@ -35,6 +35,9 @@ actions.search: Rechercher
 actions.unban: "annuler l'interdiction"
 actions.unpin: "retirer l'épinglage"
 actions.update: "mettre à jour"
+actions.password: "mot de passe"
+actions.apikey: "clé API"
+actions.port: port
 actions.upload: Téléverser
 actions.verify: vérifier
 app.applications: applications
@@ -214,6 +217,14 @@ app.store.filter.all: Toutes
 app.store.filter.available: Disponibles
 app.store.filter.license_blocked: "Licence requise"
 app.store.filter.app: Application
+app.store.manage.password_title: "Changer le mot de passe"
+app.store.manage.password_label: "Nouveau mot de passe"
+app.store.manage.apikey_title: "Régénérer la clé API"
+app.store.manage.apikey_confirm: "Cette action remplace la clé API actuelle. Les clients connectés devront utiliser la nouvelle clé."
+app.store.manage.apikey_current: "Clé actuelle"
+app.store.manage.port_title: "Changer le port d'écoute"
+app.store.manage.port_label: "Port d'écoute"
+app.store.manage.ssl_port_label: "Port d'écoute SSL"
 app.store.job.done: "Opération sur l'application terminée avec succès."
 app.store.job.reconnected: "✓ Connexion au statut du job rétablie."
 app.store.job.reconnecting: "⏳ Reconnexion au statut du job…"

@@ -35,6 +35,9 @@ actions.search: Search
 actions.unban: Unban
 actions.unpin: Unpin
 actions.update: update
+actions.password: password
+actions.apikey: "API key"
+actions.port: port
 actions.upload: Upload
 actions.verify: Verify
 app.applications: Applications
@@ -214,6 +217,14 @@ app.store.filter.all: All
 app.store.filter.available: Available
 app.store.filter.license_blocked: "License required"
 app.store.filter.app: Application
+app.store.manage.password_title: "Change password"
+app.store.manage.password_label: "New password"
+app.store.manage.apikey_title: "Regenerate API key"
+app.store.manage.apikey_confirm: "This replaces the current API key. Connected clients will need the new key."
+app.store.manage.apikey_current: "Current key"
+app.store.manage.port_title: "Change listen port"
+app.store.manage.port_label: "Listen port"
+app.store.manage.ssl_port_label: "SSL listen port"
 app.store.job.done: "App operation finished successfully."
 app.store.job.reconnected: "✓ Job status connection restored."
 app.store.job.reconnecting: "⏳ Reconnecting to job status…"
